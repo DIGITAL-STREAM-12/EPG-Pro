@@ -48,6 +48,7 @@ Anime Visión,Anime Visión,https://media.tvup.cloud/canales/color_lg_6788eca1eb
 Anime Visión Classics,Anime Visión Classics,https://media.tvup.cloud/canales/color_lg_6788ed16eb47e03b4d571b79_1742820515097.png
 Yu-Gi-Oh!,Yu-Gi-Oh!,https://media.tvup.cloud/canales/color_lg_67e67ee2c3fb97fb7204d759_1744374103578.png
 Beyblade,Beyblade,https://media.tvup.cloud/canales/color_lg_68e64dbf30980f47123943bd_1759934147723.png
+Inazuma Eleven,Inazuma Eleven,https://media.tvup.cloud/channels/6b0802b4af94b21595c30f83logoColor_1795703507422.png
 Hollywood,Hollywood,https://media.tvup.cloud/canales/color_lg_5b48767e6fddcd0fa1d473c2_1780297162727.png
 AXN Movies,AXN Movies,https://media.tvup.cloud/canales/color_lg_5afebca7d2fc610babd2b899.png
 XTRM,XTRM,https://media.tvup.cloud/canales/5c93b34396a41e3cdd08be30logoColor.png
@@ -288,7 +289,6 @@ Cooking Panda,Cooking Panda,https://media.tvup.cloud/canales/color_lg_6294d04cff
 Heritage+,Heritage+,https://media.tvup.cloud/canales/color_lg_659d3d524bac394af54b4a0e.png
 Wedo Big Stories,Wedo Big Stories,https://media.tvup.cloud/canales/color_lg_6526c2098c7faec4bfbad910.png
 Xtrem Sports,Xtrem Sports,https://media.tvup.cloud/canales/color_lg_659d3e74224365c4145260ef.png
-Inazuma Eleven,Inazuma Eleven,https://media.tvup.cloud/channels/6b0802b4af94b21595c30f83logoColor_1795703507422.png
 SIC Internacional,SIC Internacional,https://media.tvup.cloud/canales/color_lg_5f901e10c20bc400659bfde9.png
 SIC Noticias,SIC Noticias,https://media.tvup.cloud/canales/color_lg_5f901e511a1838006f56e9af.png
 RTPi,RTPi,https://media.tvup.cloud/canales/color_lg_5db865fc8a834e007359c277_1776788456109.png
