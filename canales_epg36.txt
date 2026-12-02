@@ -1,5 +1,5 @@
 # Fuente: https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/mx.xml
-5dcde437229eff00091b6c30,Pluto TV Cine Estelar,https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1793741871709.png
+5dcde437229eff00091b6c30,Pluto TV Cine Estelar,https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1796073993642.png
 5dcb62e63d4d8f0009f36881,Pluto TV Cine Acción,https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png
 5e972a21ad709d00074195ba,Estrellas de Acción,https://images.pluto.tv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png
 61b793ccf571b80007b7a610,Adrenalina Pura TV,https://images.pluto.tv/channels/61b793ccf571b80007b7a610/colorLogoPNG.png
@@ -96,7 +96,6 @@
 5dd6dc7480e3550009133d4a,Pluto TV Velocidad,https://images.pluto.tv/channels/5dd6dc7480e3550009133d4a/colorLogoPNG.png
 64025592953da40008bf9238,Obsesión por los Autos,https://images.pluto.tv/channels/64025592953da40008bf9238/colorLogoPNG.png
 656e2536fbc15b00084ae29d,Mi Coche Clásico,https://images.pluto.tv/channels/656e2536fbc15b00084ae29d/colorLogoPNG.png
-60e5ea9a9bb4200008376f76,Motorvision TV,https://images.pluto.tv/channels/60e5ea9a9bb4200008376f76/colorLogoPNG.png
 5df265697ec3510009df1ef0,Pluto TV Vida Real,https://images.pluto.tv/channels/5df265697ec3510009df1ef0/colorLogoPNG_1732044810230.png
 6419ab7c9189ce000865a469,COPS,https://images.pluto.tv/channels/6419ab7c9189ce000865a469/colorLogoPNG.png
 5f9992c685a2a80007fa414a,Dog el cazarrecompensas,https://images.pluto.tv/channels/5f9992c685a2a80007fa414a/colorLogoPNG.png
@@ -181,6 +180,7 @@
 5fcea93ffcf94500071c4b2f,Kenan y Kel,https://images.pluto.tv/channels/5fcea93ffcf94500071c4b2f/colorLogoPNG.png
 6495c6ad115d060008bf6b52,PAW Patrol Patrulla de Cachorros,https://images.pluto.tv/channels/6495c6ad115d060008bf6b52/colorLogoPNG_1790867210933.png
 5ddd7cb2cbb9010009b4fe32,Nick Jr. Club,https://images.pluto.tv/channels/5ddd7cb2cbb9010009b4fe32/colorLogoPNG_1748446493242.png
+656e28a2954b020008ed133a,Dora, La Exploradora,https://images.pluto.tv/channels/656e28a2954b020008ed133a/colorLogoPNG.png
 619d5e6a093e7c0007489211,Baby Shark TV,https://images.pluto.tv/channels/619d5e6a093e7c0007489211/colorLogoPNG.png
 5dcde2ac4bc6c500094ab45b,Pluto TV Junior,https://images.pluto.tv/channels/5dcde2ac4bc6c500094ab45b/colorLogoPNG.png
 5f4d3d06fb60d8000781fce8,El Reino Infantil,https://images.pluto.tv/channels/5f4d3d06fb60d8000781fce8/colorLogoPNG.png
