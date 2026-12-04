@@ -1,2 +1,147 @@
-# Fuente: https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-15UCR/master/epg_quinceucr.xml
-quinceucr.cr,Quince UCR,
+# Fuente: https://raw.githubusercontent.com/DIGITAL-STREAM-12/EPG-Plus/master/epg.xml
+Repretel 4,Canal 4 de Costa Rica,
+Repretel 6,Canal 6 de Costa Rica,
+Teletica,Canal 7 de Costa Rica (Teletica),
+Multimedios 8,Canal Multimedios (Costa Rica),
+Repretel 11,Canal 11 de Costa Rica,
+Sinart 13 CR,Canal 13 de Costa Rica,
+Extra TV 42,Canal Extra TV 42 de Costa Rica,
+FUTV,Canal FUTV,
+A&amp;E CR,Canal A&amp;E (Costa Rica),
+AMC CR,Canal AMC (Costa Rica),
+AMC Series CR,Canal AMC Series (Costa Rica),
+Animal Planet CR,Canal Animal Planet (Costa Rica),
+AXN CR,Canal AXN (Costa Rica),
+Boomerang,Canal Boomerang (Costa Rica),
+Cartoon Network,Canal Cartoon Network (Costa Rica),
+Cartoonito CR,Canal Cartoonito (Costa Rica),
+Cinecanal CR,Canal Cinecanal (Costa Rica),
+Cinemax CR,Canal Cinemax (Costa Rica),
+Comedy Central CR,Canal Comedy Central (Costa Rica),
+Discovery Ch CR,Canal Discovery Channel (Costa Rica),
+Discovery H&amp;H CR,Canal Discovery Home &amp; Health (Costa Rica),
+Discovery ID CR,Canal Investigation Discovery (Costa Rica),
+Discovery Kids CR,Canal Discovery Kids (Costa Rica),
+Disney Ch CR,Canal Disney Channel (Costa Rica),
+Disney Junior CR,Canal Disney Junior (Costa Rica),
+Disney XD CR,Canal Disney XD (Costa Rica),
+Canal E! CR,Canal E! Entertainment Television (Costa Rica),
+Espn CR,Canal ESPN (Costa Rica),
+Espn 2 CR,Canal ESPN 2 (Costa Rica),
+Espn 3 CR,Canal ESPN 3 (Costa Rica),
+Espn 4 CR,Canal ESPN 4 (Costa Rica),
+Espn 5 CR,Canal ESPN 5 (Costa Rica),
+Espn 6 CR,Canal ESPN 6 (Costa Rica),
+Fox Sports CR,Canal Fox (Costa Rica),
+Fox Life CR,Canal Fox Life (Costa Rica),
+Fox Sports Norte,Canal Fox Sports (Costa Rica),
+Fox Sports 2 Norte,Canal Fox Sports 2 (Costa Rica),
+Fox Sports 3 Norte,Canal Fox Sports 3 (Costa Rica),
+FX CR,Canal FX (Costa Rica),
+Golden CR,Canal Golden (Costa Rica),
+HBO CR,Canal HBO (Costa Rica),
+History CR,Canal History (Costa Rica),
+History 2 CR,Canal History 2 (Costa Rica),
+Las Estrellas CR,Canal Las Estrellas (Costa Rica),
+Lifetime CR,Canal Lifetime (Costa Rica),
+MTV CR,Canal MTV (Costa Rica),
+Natgeo CR,Canal National Geographic (Costa Rica),
+Nick Jr CR,Canal Nick Jr. (Costa Rica),
+Nickelodeon CR,Canal Nickelodeon (Costa Rica),
+Sony Channel CR,Canal Sony (Costa Rica),
+Sony Movies CR,Canal Sony Movies (Costa Rica),
+Space CR,Canal Space (Costa Rica),
+Star Ch CR,Canal Star Channel (Costa Rica),
+Studio Universal CR,Canal Studio Universal (Costa Rica),
+TCM CR,Canal TCM (Costa Rica),
+Telemundo Int. CR,Canal Telemundo (Costa Rica),
+TLC CR,Canal TLC (Costa Rica),
+TlNovelas CR,Canal TLNovelas (Costa Rica),
+TNT CR,Canal TNT (Costa Rica),
+TNT Novelas CR,Canal TNT Novelas (Costa Rica),
+TNT Series CR,Canal TNT Series (Costa Rica),
+Tudn CR,Canal TUDN (Costa Rica),
+Universal TV CR,Canal Universal TV (Costa Rica),
+Univision CR,Canal Univision (Costa Rica),
+Usa Network CR,Canal USA Network (Costa Rica),
+Warner TV CR,Canal Warner TV (Costa Rica),
+3 de Guatemala,Canal 3 de Guatemala,
+Televisiete.gt@SD,Canal 7 de Guatemala,
+TeleOnce.gt@SD,Canal 11 de Guatemala,
+13 de Guatemala,Canal 13 de Guatemala,
+27 de Guatemala,Canal 27 de Guatemala,
+Fox Sports GT,Canal Fox (Guatemala),
+CanalAntigua.gt@SD,Canal Antigua (Guatemala),https://i.imgur.com/edZjzbS.png
+Guatevision.gt@SD,Canal Guatevisión,https://i.imgur.com/mbmHPnO.png
+Telecadena,Canal Telecadena 7 y 4 (Honduras),
+5 de Honduras,Canal 5 El Líder (Honduras),
+9 de Honduras,Canal 9 de Honduras (Vica),
+11 de Honduras,Canal 11 de Honduras,
+Fox Sports HN,Canal Fox (Honduras),
+TSi.hn@SD,Canal Telesistema Informativo (TSI) (Honduras),https://i.imgur.com/GEyxDnf.png
+VTV.hn@SD,Canal VTV Honduras (Vica TV),https://i.imgur.com/CsPkwD5.png
+Canal2.sv@SD,Canal 2 de El Salvador,https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Canal_2_TCS.png/960px-Canal_2_TCS.png
+Canal4.sv@SD,Canal 4 de El Salvador,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Canal_4_TCS.png/960px-Canal_4_TCS.png
+Canal6.sv@SD,Canal 6 de El Salvador,https://i.imgur.com/M4muPLK.png
+Canal12.sv@SD,Canal 12 de El Salvador,https://i.imgur.com/WMv3yEf.png
+MegavisionCanal19.sv@SD,Canal 19,https://i.imgur.com/voyVP6X.png
+MegavisionCanal21.sv@SD,Canal 21 de El Salvador (Megavisión),https://i.imgur.com/HbdYU9k.png
+Fox Sports SV,Canal Fox (El Salvador),
+2 de Nicaragua,Canal 2 de Nicaragua (Televicentro),
+6 de Nicaragua,Canal 6 de Nicaragua,
+13 de Nicaragua,Canal 13 de Nicaragua (Viva Nicaragua),
+Fox Sports Ni,Canal Fox (Nicaragua),
+TVN.pa@SD,Canal 2 de Panamá (TVN-2),https://i.imgur.com/tGeHwxd.png
+4 de Panamá,Canal 4 de Panamá (RPC TV),
+TVMax.pa@SD,Canal 9 de Panamá (TVMax),https://i.imgur.com/XcrkfGh.png
+13 de Panamá,Canal 13 de Panamá (Telemetro),
+Fox Sports PA,Canal Fox (Panamá),
+Love Nature,Love Nature,
+Espn Colombia,ESPN,
+Espn Arg,ESPN,
+Espn 2 Sur,ESPN 2,
+Espn 3 Sur,ESPN 3,
+Espn 4 Sur,ESPN 4,
+Espn 5 Sur,ESPN 5,
+Espn 6 Sur,ESPN 6 HD,
+Espn 7 Sur,ESPN 7 HD,
+Win Sports,Win Sports,
+Win Sports +,Win+Futbol,
+FoxSports.ar@SD,FOX Sports HD,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png
+FoxSports2.ar@SD,FOX Sports 2,https://i.imgur.com/oG7HzEf.png
+FoxSports3LatinAmerica.us@Panregional,FOX Sports 3,https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png
+Dsports,DSPORTS (ARG),
+Dsports 2,DSPORTS 2 HD,
+Dsports +,DSPORTS + HD,
+CNN Chile,CNN Chile,
+ChileVision.cl@SD,Chilevisión,https://i.imgur.com/PRijvR0.png
+Mega.cl@SD,Mega,https://i.imgur.com/RlZfR84.png
+LaRed.cl@SD,La Red,https://i.imgur.com/nJOVM6e.png
+TVN Chile,TVN,
+VePlus.ve@Panregional,Ve Plus TV,https://i.imgur.com/uc3zqcP.png
+Televen.ve@SD,Televen,https://i.imgur.com/cxvkUvK.png
+America Perú,América Televisión,
+ATV.pe@SD,ATV,https://i.imgur.com/eUzYZfg.png
+ATVPlus.pe@SD,ATV +,https://i.imgur.com/fY9256H.png
+Latina.pe@SD,Latina,https://i.imgur.com/MOsWriY.png
+PanamericanaTV.pe@SD,Panamericana TV,https://i.imgur.com/uQhEDES.png
+Western Bound,Western Bound Español,
+Venevision.ve@SD,VENEVISION,https://i.imgur.com/gm1m8hW.png
+VePlus.ve@Venezuela,VENEVISION PLUS,https://i.imgur.com/uc3zqcP.png
+MeridianoTV.ve@SD,MERIDIANO TV,https://i.imgur.com/I6gsUqD.png
+Inti,INTI HD,
+Clover,CLOVER,
+L1 Max,L1MAX,
+Pelimex,Pelimex,
+A3Cine,A3CINE,
+DePeli Plus,DEPELUS,
+Natgeo Mundo,NGMUNDO,
+Espn Deportes,ESPN Deportes HD,
+Fox Deportes,FOX Deportes HD,
+Fox Plus,Canal FOX Centroamérica,
+CaracolTV.co@SD,Canal Caracol (Colombia),https://i.imgur.com/WbfdJbk.png
+VTVPlus.uy@SD,VTV Plus HD,https://i.imgur.com/HndFaFP.png
+Cuéntame,Cuéntame cómo pasó,
+Clasico Free,FreeTV Clásico,
+Free Clasico,FreeTV Clásico,
+PeliMex,PeliMex,
