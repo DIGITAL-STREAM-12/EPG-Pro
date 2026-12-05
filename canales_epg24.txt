@@ -92,6 +92,8 @@
 0189,La Metro,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0189.png
 0190,Polar TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0190.png
 0191,Soberanía TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0191.png
+0192,Puerto Montt TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0193,Radio Beethoven,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0201,Canal 24 Horas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0201.png
 0202,CNN Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0202.png
 0203,BíoBío TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0203.png
@@ -123,12 +125,14 @@
 0302,ETC TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0302.png
 0303,Nickelodeon • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png
 1303,Nickelodeon • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png
+2303,Nickelodeon • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png
 0304,Disney Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png
 1304,Disney Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png
 0305,Cartoon Network • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0305.png
 1305,Cartoon Network • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0305.png
 0306,ZooMoo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0306.png
-0307,Nick Jr,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png
+0307,Nick Jr • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png
+1307,Nick Jr • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png
 0308,Tooncast,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0308.png
 0309,DreamWorks TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0309.png
 0310,BabyFirst TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0310.png
@@ -146,7 +150,8 @@
 0322,Vía X eSports,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0322.png
 0323,Discovery Kids • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0323.png
 1323,Discovery Kids • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0323.png
-0324,Cartoonito,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0324.png
+0324,Cartoonito • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0324.png
+1324,Cartoonito • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0324.png
 0325,FMH Animotion,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0325.png
 0329,Fix y Foxi,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0329.png
 0401,TNT Sports Premium Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0401.png
@@ -215,8 +220,7 @@
 0438,Nación Deportes 3 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0438.png
 0439,Nación Deportes Premium • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0439.png
 0440,Fox Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0440.png
-0441,TUDN • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0441.png
-1441,TUDN • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0441.png
+0441,TUDN,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0441.png
 0442,Azteca Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0442.png
 0444,UFC,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0444.png
 0445,Tennis Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0445.png
@@ -225,8 +229,13 @@
 0448,DSports Básico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0448.png
 0449,DSports Premium,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0449.png
 0451,Fox Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0451.png
+1451,Fox Sports • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0451.png
 0452,Fox Sports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
+1452,Fox Sports 2 • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
+2452,Fox Sports 2 • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
 0453,Fox Sports 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
+1453,Fox Sports 3 • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
+2453,Fox Sports 3 • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
 0501,Stingray IConcerts,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0501.png
 0502,MTV Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0502.png
 0503,Concert Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0503.png
@@ -278,12 +287,10 @@
 0607,Discovery World,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0607.png
 0608,Food Network • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0608.png
 1608,Food Network • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0608.png
-2608,Food Network • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0608.png
 0609,Lifetime • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0609.png
 1609,Lifetime • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0609.png
 0610,El Gourmet • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0610.png
 1610,El Gourmet • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0610.png
-2610,El Gourmet • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0610.png
 0611,Tlnovelas • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0611.png
 1611,Tlnovelas • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0611.png
 0612,Kanal D Drama,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0612.png
@@ -293,8 +300,8 @@
 0615,Telemundo Internacional • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
 1615,Telemundo Internacional • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
 0616,Univisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0616.png
-1616,Univisión Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0616.png
-0617,Galavisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
+0617,Galavisión • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
+1617,Galavisión • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
 0618,Atreseries • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
 1618,Atreseries • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
 2618,Atreseries • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
@@ -310,7 +317,8 @@
 0627,MaríaVisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0627.png
 0628,Bethel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0628.png
 0629,Canal Luz,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0629.png
-0630,Azteca Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0630.png
+0630,Azteca Internacional • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0630.png
+1630,Azteca Internacional • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0630.png
 0631,Az Corazón,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0631.png
 0632,UCL TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0632.png
 0633,IVC Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0633.png
@@ -325,16 +333,19 @@
 0642,UniMás • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0642.png
 1642,UniMás • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0642.png
 0643,HispanTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0643.png
-0644,Novelísima,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0644.png
+0644,Novelísima • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0644.png
+1644,Novelísima • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0644.png
 0646,Universo • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0646.png
 1646,Universo • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0646.png
 0647,Telemundo Puerto Rico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0647.png
 0648,El Garage TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0648.png
-0649,Telemundo Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0649.png
+0649,Telemundo Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+1649,Telemundo Oeste,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0701,Discovery Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 1701,Discovery Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 2701,Discovery Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 3701,Discovery Channel • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
+4701,Discovery Channel • Feed 5,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 0702,National Geographic • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0702.png
 2702,National Geographic • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0702.png
 0703,Discovery Science,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0703.png
@@ -366,24 +377,23 @@
 0802,Canal DHE,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0802.png
 0804,Universal TV • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
 1804,Universal TV • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
+2804,Universal TV • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
 0805,TNT • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
 1805,TNT • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
 2805,TNT • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
 3805,TNT • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
 0806,Sony Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
 1806,Sony Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
-2806,Sony Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
-3806,Sony Channel • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
+3806,Sony Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
 0807,TCM,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0807.png
 0808,A&amp;E • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0808.png
 1808,A&amp;E • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0808.png
 0809,USA Network,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png
-0810,Sony Movies • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0810.png
-1810,Sony Movies • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0810.png
-2810,Sony Movies • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0810.png
+0810,Sony Movies,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0810.png
 0811,FX • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0811.png
 1811,FX • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0811.png
-0812,Comedy Central,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0812.png
+0812,Comedy Central • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0812.png
+1812,Comedy Central • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0812.png
 0813,HBO • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
 1813,HBO • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
 2813,HBO • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
@@ -391,14 +401,19 @@
 0814,HBO 2 • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0814.png
 1814,HBO 2 • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0814.png
 0815,HBO Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0815.png
-0816,HBO Family,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0816.png
-0817,HBO Signature,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0817.png
-0818,HBO Mundi,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0818.png
-0819,HBO Pop,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0819.png
-0820,HBO Xtreme,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0820.png
+0816,HBO Family • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0816.png
+1816,HBO Family • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0816.png
+2816,HBO Family • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0816.png
+0817,HBO Signature • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0817.png
+1817,HBO Signature • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0817.png
+0818,HBO Mundi • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0818.png
+1818,HBO Mundi • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0818.png
+0819,HBO Pop • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0819.png
+1819,HBO Pop • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0819.png
+0820,HBO Xtreme • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0820.png
+1820,HBO Xtreme • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0820.png
 0821,Golden • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0821.png
 1821,Golden • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0821.png
-2821,Golden • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0821.png
 0822,Golden Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0822.png
 0823,Golden Edge • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0823.png
 1823,Golden Edge • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0823.png
@@ -410,15 +425,15 @@
 0828,Cine Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png
 0829,Space • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
 1829,Space • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
-3829,Space • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
+2829,Space • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
+3829,Space • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
 0830,De Película • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0830.png
 1830,De Película • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0830.png
 0831,Clover Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0831.png
 0832,Warner Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0832.png
 1832,Warner Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0832.png
 0833,TNT Series • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
-1833,TNT Series • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
-2833,TNT Series • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
+2833,TNT Series • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
 0834,Studio Universal • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
 1834,Studio Universal • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
 2834,Studio Universal • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
@@ -427,24 +442,27 @@
 1836,AMC • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0836.png
 0837,Las Estrellas • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
 1837,Las Estrellas • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-2837,Las Estrellas • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-3837,Las Estrellas • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
+3837,Las Estrellas • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
 4837,Las Estrellas • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
 0838,MultiPremier,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0838.png
 0839,Multicinema,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0839.jpg
 0840,Cinemax • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
 1840,Cinemax • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
+2840,Cinemax • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
+3840,Cinemax • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
 0841,Universal Cinema • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
 1841,Universal Cinema • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
 0842,Universal Crime • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0842.png
 1842,Universal Crime • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0842.png
-0843,Universal Reality,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0843.png
+0843,Universal Reality • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0843.png
+1843,Universal Reality • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0843.png
 0844,Universal Premiere • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0844.png
 1844,Universal Premiere • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0844.png
 0845,Universal Comedy • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0845.png
 1845,Universal Comedy • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0845.png
 0846,Cinecanal • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
 1846,Cinecanal • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
+2846,Cinecanal • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
 0847,AXN • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
 1847,AXN • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
 2847,AXN • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
@@ -472,8 +490,7 @@
 0901,Zapping Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0901.png
 0902,KNino TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0902.png
 0906,TV Globo Brasil • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
-1906,TV Globo Brasil • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
-2906,TV Globo Brasil • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
+2906,TV Globo Brasil • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
 0973,ZTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0973.png
 0974,ZTV 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0974.png
 0975,ZKids,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0975.png
@@ -636,8 +653,8 @@ py0008,C9N • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/mai
 py0009,NPY • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0010,Unicanal • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0011,Estación 40 • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0011.png
-py0012,Monumental TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0012.png
-py0013,Mega TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0013.png
+py0012,Monumental TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+py0013,Mega TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 sv0001,Canal 2 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 sv0002,Canal 4 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 sv0003,Canal 6 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
