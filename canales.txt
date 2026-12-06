@@ -127,6 +127,7 @@ TUDN (Estados Unidos),TUDN USA 720
 BBC Series,BBC Series 720
 TUDN.us2,TUDN USA.us
 Canal.TUDN.(México).mx,TUDN MX.mx
+canal1.cr,Canal 1 CR
 4 de Costa Rica,Repretel 4
 Canal.6.de.Costa.Rica.sv,Repretel 6
 7 de Costa Rica Teletica,Teletica.ms
