@@ -135,6 +135,7 @@ Multimedios Costa Rica,Multimedios 8.ms
 Canal.11.de.Costa.Rica.sv,Repretel 11
 13 de Costa Rica,Sinart canal 13.ms
 quinceucr.cr,Quince UCR
+trivision.cr,Trivisión
 FUTV,FUTV.ms
 Fox Costa Rica,Fox CR.ms
 FOX+ Centroamerica,Fox + Centro.ms
