@@ -123,8 +123,8 @@ FIFA+,FIFA+ 720
 Star TVE HD,Star TVE 720
 Sky Sports 16,Sky Sports Liga 720
 Atrescine,Atrescine 720
-TUDN (Estados Unidos),TUDN USA 720
 BBC Series,BBC Series 720
+TUDN (Estados Unidos),TUDN USA 720
 TUDN.us2,TUDN USA.us
 Canal.TUDN.(México).mx,TUDN MX.mx
 canal1.cr,Canal 1 CR
@@ -140,10 +140,12 @@ Extra TV 42,Extra TV 42
 FUTV,FUTV
 Fox Sports CR,Fox Sports CR
 FOX+ Centroamerica,Fox + Centro.ms
-Fox Sports SV,Fox Sports SV
 Fox Sports GT,Fox Sports GT
 Fox Sports HN,Fox Sports HN
-Fox Nicaragua,Fox Nicaragua.ms
+Fox Sports SV,Fox Sports SV
+Fox Sports Ni,Fox Sports Ni
+Fox Sports PA,Fox Sports PA
+cv-FOX.mx,FOX One.ru
 A&amp;E CR,A&E CR
 AMC CR,AMC CR
 AMC Series CR,AMC Series CR
@@ -216,20 +218,35 @@ Canal6.sv@SD,6 de SV
 Canal12.sv@SD,12 de SV
 MegavisionCanal19.sv@SD,19 de SV
 MegavisionCanal21.sv@SD,21 de SV
+2 de Nicaragua,2 de Nicaragua
+6 de Nicaragua,6 de Nicaragua
+13 de Nicaragua,13 de Nicaragua
+TVN.pa@SD,2 de PA
+4 de Panamá,4 de PA
+TVMax.pa@SD,TVMax PA
+13 de Panamá,Telemetro PA
+Love Nature,Love Nature
+Espn Colombia,Espn Colombia
+Espn Arg,Espn Arg
+Espn 2 Sur,Espn 2 Sur
+Espn 3 Sur,Espn 3 Sur
+Espn 4 Sur,Espn 4 Sur
+Espn 5 Sur,Espn 5 Sur
+Espn 6 Sur,Espn 6 Sur
+Espn 7 Sur,Espn 7 Sur
+Win Sports,Win Sports
+Win Sports +,Win Sports +
+FoxSports.ar@SD,Fox Sports Sur
+FoxSports2.ar@SD,Fox Sports 2 Sur
+FoxSports3LatinAmerica.us@Panregional,Fox Sports 3 Sur
 
-cv-FOX.mx,FOX One.ru
 
 
 
 
 
 
-Canal.2.de.Nicaragua.(Televicentro).sv,2 de Nicaragua.sv
-Canal.13.de.Nicaragua.(Viva.Nicaragua).sv,13 de Nicaragua.sv
-Canal.2.de.Panamá.(TVN-2).pa,2 de Panamá.pa
-Canal.4.de.Panamá.(RPC.TV).pa,4 de Panamá.sv
-Canal.9.de.Panamá.(TVMax).pa,TVMax.pa
-Canal.13.de.Panamá.(Telemetro).sv,Telemetro.pa
+
 Dreiko TV,Dreiko TV.ms
 Latino Kids Tv,Latino Kids.ms
 Canal.Atreseries.(Internacional).sv,Canal.A3series Int.sv
