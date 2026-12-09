@@ -128,15 +128,16 @@ BBC Series,BBC Series 720
 TUDN.us2,TUDN USA.us
 Canal.TUDN.(México).mx,TUDN MX.mx
 canal1.cr,Canal 1 CR
-4 de Costa Rica,Repretel 4
-Canal.6.de.Costa.Rica.sv,Repretel 6
-7 de Costa Rica Teletica,Teletica.ms
-Multimedios Costa Rica,Multimedios 8.ms
-Canal.11.de.Costa.Rica.sv,Repretel 11
-13 de Costa Rica,Sinart canal 13.ms
+Repretel 4,Repretel 4
+Repretel 6,Repretel 6
+Teletica,Teletica
+Multimedios 8,Multimedios 8
+Repretel 11,Repretel 11
+Sinart 13 CR,Sinart 13 CR
 quinceucr.cr,Quince UCR
 trivision.cr,Trivisión
-FUTV,FUTV.ms
+Extra TV 42,Extra TV 42
+FUTV,FUTV
 Fox Costa Rica,Fox CR.ms
 FOX+ Centroamerica,Fox + Centro.ms
 Fox El Salvador,Fox El Salvador.ms
