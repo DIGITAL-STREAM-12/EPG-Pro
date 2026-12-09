@@ -239,6 +239,29 @@ Win Sports +,Win Sports +
 FoxSports.ar@SD,Fox Sports Sur
 FoxSports2.ar@SD,Fox Sports 2 Sur
 FoxSports3LatinAmerica.us@Panregional,Fox Sports 3 Sur
+Dsports,Dsports
+Dsports 2,Dsports 2
+Dsports +,Dsports +
+CNN Chile,CNN Chile
+ChileVision.cl@SD,ChileVision
+Mega.cl@SD,Mega Chile
+LaRed.cl@SD,La Red Chile
+TVN Chile,TVN Chile
+VePlus.ve@Panregional,VePlus
+Televen.ve@SD,Televen
+America Perú,America Perú
+ATV.pe@SD,ATV Perú
+ATVPlus.pe@SD,ATV Plus
+Latina.pe@SD,Latina Perú
+Western Bound,Western Bound
+Venevision.ve@SD,Venevision
+MeridianoTV.ve@SD,Meridiano TV
+Clover,Clover
+L1 Max,L1 Max
+Espn Deportes,Espn Deportes
+Fox Deportes,Fox Deportes
+CaracolTV.co@SD,Caracol
+Free Clasico,Free Clasico
 
 
 
@@ -251,24 +274,18 @@ Dreiko TV,Dreiko TV.ms
 Latino Kids Tv,Latino Kids.ms
 Canal.Atreseries.(Internacional).sv,Canal.A3series Int.sv
 Canal.BitMe.sv,BitMe.sv
-0324,Cartoonito.pu
 Semillitas,Semillitas.ms
 Pequeradio,Pequeradio.ms
 Canal.Cinema.sv,AzCinema.sv
-Canal.Cinemax.(Panregional).sv,Cinemax.sv
 Canal.Cine.Mexicano.sv,Cine Mexicano.sv
 Canal.Cine.Nostalgia.sv,Cine Nostalgia.sv
 Cine.Estelar.us2,Cine Estelar.us
 Canal.Cine.Sony.sv,Cine Sony.sv
-Sony.co,Sony CH.sv
 Canal.CNN.en.Español.sv,CNN Español.sv
-Comedy Central Centro,Comedy Central.ga
 Canal.De.Película.sv,De Película.sv
 Canal.De.Película.Clásico.sv,De Película Clásico.sv
 Canal.Golden.Edge.sv,Golden Edge.sv
 Canal.DHE.sv,DHE.sv
-Canal.Cinecanal.(México).sv,Cinecanal.sv
-Canal.HBO.(Latinoamérica).sv,HBO.sv
 Canal.HBO.2.Latinoamérica.sv,HBO 2.sv
 Canal.HBO.Plus.sv,HBO Plus.sv
 HBO Plus,HBO Plus.ga
@@ -276,8 +293,6 @@ HBO Pop,HBO Pop.ga
 HBO Xtreme,HBO Xtreme.ga
 Canal.HBO.Family.Latinoamérica.sv,HBO Family.sv
 Canal.HBO.Signature.Latinoamérica.sv,HBO Signature.sv
-Canal.TCM.(Panregional).sv,TCM.sv
-Space Panregional,Space.ga
 ENTMain.40mediaGroup,ENT Channel
 ENTFamily.40mediaGroup,ENT Family
 ENTExtreme.40mediaGroup,ENT Extreme
@@ -292,15 +307,10 @@ La Tele Paraguay,La Tele Paraguay.ga
 Unicanal,Unicanal PY.ga
 Telefuturo,Telefuturo PY.ms
 Meganoticias MX,Meganoticias MX.ga
-Canal.Discovery.Channel.(México).sv,Disc Channel.sv
 Canal.Discovery.Science.(Latinoamérica).sv,Disc Science.sv
 Canal.Discovery.Theater.(Latinoamérica).sv,Disc Theater.sv
 Canal.Discovery.Turbo.(Latinoamérica).sv,Disc Turbo.sv
 Canal.Discovery.World.Latinoamérica.sv,Disc World.sv
-Canal.National.Geographic.(Centro).sv,Natgeo.sv
-Canal.Animal.Planet.(Panregional).sv,Animal Planet Latam.sv
-Canal.History.(Panregional).sv,History Latam.sv
-Canal.History.2.(Panregional).sv,H2.sv
 0706,History F1.pu
 1706,History F2.pu
 0707,History 2.pu
