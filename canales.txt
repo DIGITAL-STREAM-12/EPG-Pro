@@ -138,11 +138,11 @@ quinceucr.cr,Quince UCR
 trivision.cr,Trivisión
 Extra TV 42,Extra TV 42
 FUTV,FUTV
-Fox Costa Rica,Fox CR.ms
+Fox Sports CR,Fox Sports CR
 FOX+ Centroamerica,Fox + Centro.ms
-Fox El Salvador,Fox El Salvador.ms
-Fox Guatemala,Fox Guatemala.ms
-Fox Honduras,Fox Honduras.ms
+Fox Sports SV,Fox Sports SV
+Fox Sports GT,Fox Sports GT
+Fox Sports HN,Fox Sports HN
 Fox Nicaragua,Fox Nicaragua.ms
 A&amp;E CR,A&E CR
 AMC CR,AMC CR
@@ -170,21 +170,60 @@ Espn 3 CR,Espn 3 CR
 Espn 4 CR,Espn 4 CR
 Espn 5 CR,Espn 5 CR
 Espn 6 CR,Espn 6 CR
+FX CR,FX CR
+Golden CR,Golden CR
+HBO CR,HBO CR
+History CR,History CR
+History Chile,History Chile
+History 2 CR,History 2 CR
+Las Estrellas CR,Las Estrellas CR
+Lifetime CR,Lifetime CR
+MTV CR,MTV CR
+Natgeo CR,Natgeo CR
+Nick Jr CR,Nick Jr CR
+Nickelodeon CR,Nickelodeon CR
+Sony Channel CR,Sony Channel CR
+Sony Movies CR,Sony Movies CR
+Space CR,Space CR
+Star Ch CR,Star Ch CR
+Studio Universal CR,Studio Universal CR
+TCM CR,TCM CR
+Telemundo Int. CR,Telemundo Int. CR
+TLC CR,TLC CR
+TlNovelas CR,TlNovelas CR
+TNT CR,TNT CR
+TNT Novelas CR,TNT Novelas CR
+TNT Series CR,TNT Series CR
+Tudn CR,Tudn CR
+Universal TV CR,Universal TV CR
+Univision CR,Univision CR
+Usa Network CR,Usa Network CR
+Warner TV CR,Warner TV CR
+3 de Guatemala,3 de Guatemala
+Televisiete.gt@SD,7 de GT
+TeleOnce.gt@SD,11 de GT
+13 de Guatemala,13 de GT
+27 de Guatemala,27 de GT
+CanalAntigua.gt@SD,Canal Antigua
+Guatevision.gt@SD,Guatevision
+"5 de Honduras",5 El Lider
+11 de Honduras,11 de Honduras
+TSi.hn@SD,TSi
+VTV.hn@SD,VTV HN
+Canal2.sv@SD,2 de SV
+Canal4.sv@SD,4 de SV
+Canal6.sv@SD,6 de SV
+Canal12.sv@SD,12 de SV
+MegavisionCanal19.sv@SD,19 de SV
+MegavisionCanal21.sv@SD,21 de SV
 
 cv-FOX.mx,FOX One.ru
-Canal.3.de.Guatemala.sv,3 de Guatemala.sv
-Canal.7.de.Guatemala.sv,7 de Guatemala.sv
-Canal.11.de.Guatemala.sv,11 de Guatemala.sv
-Canal.13.de.Guatemala.sv,13 de Guatemala.sv
-Canal.Antigua.(Guatemala).sv,Canal Antigua.sv
-Canal.2.de.El.Salvador.sv,2 de El Salvador.sv
-Canal.4.de.El.Salvador.sv,4 de El Salvador.sv
-Canal.6.de.El.Salvador.sv,6 de El Salvador.sv
-Canal.12.de.El.Salvador.sv,12 de El Salvador.sv
-Canal.21.de.El.Salvador.(Megavisión).sv,21 El Salvador.sv
-Canal.5.El.Líder.(Honduras).sv,5 El Líder.sv
-Canal.9.de.Honduras.(Vica).sv,Vica TV.sv
-Canal.Telesistema.Informativo.(TSI).(Honduras).sv,TSI.sv
+
+
+
+
+
+
 Canal.2.de.Nicaragua.(Televicentro).sv,2 de Nicaragua.sv
 Canal.13.de.Nicaragua.(Viva.Nicaragua).sv,13 de Nicaragua.sv
 Canal.2.de.Panamá.(TVN-2).pa,2 de Panamá.pa
