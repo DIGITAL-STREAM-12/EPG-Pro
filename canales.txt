@@ -144,6 +144,33 @@ Fox El Salvador,Fox El Salvador.ms
 Fox Guatemala,Fox Guatemala.ms
 Fox Honduras,Fox Honduras.ms
 Fox Nicaragua,Fox Nicaragua.ms
+A&amp;E CR,A&E CR
+AMC CR,AMC CR
+AMC Series CR,AMC Series CR
+Animal Planet CR,Animal Planet CR
+AXN CR,AXN CR
+Boomerang,Boomerang
+Cartoon Network,Cartoon Network
+Cartoonito CR,Cartoonito CR
+Cinecanal CR,Cinecanal CR
+Cinemax CR,Cinemax CR
+Comedy Central CR,Comedy Central CR
+Discovery Ch CR,Discovery Ch CR
+Discovery Ch Chile,Discovery Ch Chile
+Discovery H&amp;H CR,Discovery H&H CR
+Discovery ID CR,Discovery ID CR
+Discovery Kids CR,Discovery Kids CR
+Disney Ch CR,Disney Ch CR
+Disney Junior CR,Disney Junior CR
+Disney XD CR,Disney XD CR
+Canal E! CR,Canal E! CR
+Espn CR,Espn CR
+Espn 2 CR,Espn 2 CR
+Espn 3 CR,Espn 3 CR
+Espn 4 CR,Espn 4 CR
+Espn 5 CR,Espn 5 CR
+Espn 6 CR,Espn 6 CR
+
 cv-FOX.mx,FOX One.ru
 Canal.3.de.Guatemala.sv,3 de Guatemala.sv
 Canal.7.de.Guatemala.sv,7 de Guatemala.sv
