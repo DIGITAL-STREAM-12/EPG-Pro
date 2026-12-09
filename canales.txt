@@ -264,7 +264,8 @@ CaracolTV.co@SD,Caracol
 Free Clasico,Free Clasico
 
 
-
+Filmex.mx@SD,Filmex
+FilmexClasico.mx@SD,Filmex Clasico
 
 
 
