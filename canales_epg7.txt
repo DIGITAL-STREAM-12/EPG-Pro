@@ -12,7 +12,6 @@ AMC CR,Canal AMC (Costa Rica),
 AMC Series CR,Canal AMC Series (Costa Rica),
 Animal Planet CR,Canal Animal Planet (Costa Rica),
 AXN CR,Canal AXN (Costa Rica),
-Boomerang,Canal Boomerang (Costa Rica),
 Cartoon Network,Canal Cartoon Network (Costa Rica),
 Cartoonito CR,Canal Cartoonito (Costa Rica),
 Cinecanal CR,Canal Cinecanal (Costa Rica),
@@ -35,9 +34,6 @@ Espn 5 CR,Canal ESPN 5 (Costa Rica),
 Espn 6 CR,Canal ESPN 6 (Costa Rica),
 Fox Sports CR,Canal Fox (Costa Rica),
 Fox Life CR,Canal Fox Life (Costa Rica),
-Fox Sports Norte,Canal Fox Sports (Costa Rica),
-Fox Sports 2 Norte,Canal Fox Sports 2 (Costa Rica),
-Fox Sports 3 Norte,Canal Fox Sports 3 (Costa Rica),
 FX CR,Canal FX (Costa Rica),
 Golden CR,Canal Golden (Costa Rica),
 HBO CR,Canal HBO (Costa Rica),
@@ -75,7 +71,6 @@ TeleOnce.gt@SD,Canal 11 de Guatemala,
 Fox Sports GT,Canal Fox (Guatemala),
 CanalAntigua.gt@SD,Canal Antigua (Guatemala),https://i.imgur.com/edZjzbS.png
 Guatevision.gt@SD,Canal Guatevisión,https://i.imgur.com/mbmHPnO.png
-Telecadena,Canal Telecadena 7 y 4 (Honduras),
 5 de Honduras,Canal 5 El Líder (Honduras),
 11 de Honduras,Canal 11 de Honduras,
 Fox Sports HN,Canal Fox (Honduras),
@@ -111,9 +106,9 @@ Win Sports +,Win+Futbol,
 FoxSports.ar@SD,FOX Sports HD,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png
 FoxSports2.ar@SD,FOX Sports 2,https://i.imgur.com/oG7HzEf.png
 FoxSports3LatinAmerica.us@Panregional,FOX Sports 3,https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png
-Dsports,DSPORTS (ARG),
-Dsports 2,DSPORTS 2 HD,
-Dsports +,DSPORTS + HD,
+Dsports,DSPORTS (ARG),https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/610.png
+Dsports 2,DSPORTS 2,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/612.png
+Dsports +,DSPORTS +,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/613.png
 CNN Chile,CNN Chile,
 ChileVision.cl@SD,Chilevisión,https://i.imgur.com/PRijvR0.png
 Mega.cl@SD,Mega,https://i.imgur.com/RlZfR84.png
@@ -133,7 +128,6 @@ MeridianoTV.ve@SD,MERIDIANO TV,https://i.imgur.com/I6gsUqD.png
 Inti,INTI HD,
 Clover,CLOVER,
 L1 Max,L1MAX,
-Pelimex,Pelimex,
 A3Cine,A3CINE,
 DePeli Plus,DEPELUS,
 Natgeo Mundo,NGMUNDO,
@@ -143,6 +137,4 @@ Fox Plus,Canal FOX Centroamérica,
 CaracolTV.co@SD,Canal Caracol (Colombia),https://i.imgur.com/WbfdJbk.png
 VTVPlus.uy@SD,VTV Plus HD,https://i.imgur.com/HndFaFP.png
 Cuéntame,Cuéntame cómo pasó,
-Clasico Free,FreeTV Clásico,
 Free Clasico,FreeTV Clásico,
-PeliMex,PeliMex,

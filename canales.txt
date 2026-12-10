@@ -262,15 +262,8 @@ Espn Deportes,Espn Deportes
 Fox Deportes,Fox Deportes
 CaracolTV.co@SD,Caracol
 Free Clasico,Free Clasico
-
-
 Filmex.mx@SD,Filmex
 FilmexClasico.mx@SD,Filmex Clasico
-
-
-
-
-
 Dreiko TV,Dreiko TV.ms
 Latino Kids Tv,Latino Kids.ms
 Canal.Atreseries.(Internacional).sv,Canal.A3series Int.sv
