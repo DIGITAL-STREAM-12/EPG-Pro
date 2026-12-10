@@ -151,7 +151,6 @@ AMC CR,AMC CR
 AMC Series CR,AMC Series CR
 Animal Planet CR,Animal Planet CR
 AXN CR,AXN CR
-Boomerang,Boomerang
 Cartoon Network,Cartoon Network
 Cartoonito CR,Cartoonito CR
 Cinecanal CR,Cinecanal CR
