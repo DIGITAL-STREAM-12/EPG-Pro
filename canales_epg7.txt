@@ -37,6 +37,13 @@ Fox Life CR,Canal Fox Life (Costa Rica),
 FX CR,Canal FX (Costa Rica),
 Golden CR,Canal Golden (Costa Rica),
 HBO CR,Canal HBO (Costa Rica),
+HBO2LatinAmerica.us@SD,HBO 2,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png
+HBOPlusLatinAmerica.us@SD,HBO PLUS,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png
+HBOFamilyLatinAmerica.us@SD,HBO FAMILY,https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png
+HBOMundiLatinAmerica.us@SD,HBO MUNDI,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png
+HBOPopLatinAmerica.us@SD,HBO POP PANAMERICANO,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png
+HBOSignatureLatinAmerica.us@SD,HBO SIGNATURE,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png
+HBOXtremeLatinAmerica.us@SD,HBO XTREME,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png
 History CR,Canal History (Costa Rica),
 History 2 CR,Canal History 2 (Costa Rica),
 History Chile,History,
@@ -138,3 +145,10 @@ CaracolTV.co@SD,Canal Caracol (Colombia),https://i.imgur.com/WbfdJbk.png
 VTVPlus.uy@SD,VTV Plus HD,https://i.imgur.com/HndFaFP.png
 Cuéntame,Cuéntame cómo pasó,
 Free Clasico,FreeTV Clásico,
+Filmex.mx@SD,FILMEX,https://i.imgur.com/Hiz2OyC.png
+FilmexClasico.mx@SD,FILMEX CLASICO,https://i.imgur.com/D3dj4mv.png
+Canela Clasicos,Canela.TV Clasicos,
+Telemundo Dep.,Telemundo Deportes Ahora,
+Fox Sports Norte,FOX Sports,
+Fox Sports 2 Norte,FOX Sports 2,
+Fox Sports 3 Norte,FOX Sports 3,
