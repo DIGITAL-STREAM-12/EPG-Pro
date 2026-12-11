@@ -174,6 +174,13 @@ Espn 6 CR,Espn 6 CR
 FX CR,FX CR
 Golden CR,Golden CR
 HBO CR,HBO CR
+HBO2LatinAmerica.us@SD,HBO 2
+HBOPlusLatinAmerica.us@SD,HBO Plus
+HBOFamilyLatinAmerica.us@SD,HBO Family
+HBOMundiLatinAmerica.us@SD,HBO Mundi
+HBOPopLatinAmerica.us@SD,HBO Pop
+HBOSignatureLatinAmerica.us@SD,HBO Signature
+HBOXtremeLatinAmerica.us@SD,HBO Xtreme
 History CR,History CR
 History Chile,History Chile
 History 2 CR,History 2 CR
@@ -263,6 +270,10 @@ CaracolTV.co@SD,Caracol
 Free Clasico,Free Clasico
 Filmex.mx@SD,Filmex
 FilmexClasico.mx@SD,Filmex Clasico
+Canela Clasicos,Canela Clasicos
+Fox Sports Norte,Fox Sports Norte
+Fox Sports 2 Norte,Fox Sports 2 Norte
+Fox Sports 3 Norte,Fox Sports 3 Norte
 Dreiko TV,Dreiko TV.ms
 Latino Kids Tv,Latino Kids.ms
 Canal.Atreseries.(Internacional).sv,Canal.A3series Int.sv
