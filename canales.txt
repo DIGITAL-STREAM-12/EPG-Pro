@@ -226,7 +226,7 @@ MegavisionCanal19.sv@SD,19 de SV
 MegavisionCanal21.sv@SD,21 de SV
 2 de Nicaragua,2 de Nicaragua
 6 de Nicaragua,6 de Nicaragua
-13 de Nicaragua,13 de Nicaragua
+13 de Nicaragua,13 de Nicaragua,https://static.wikia.nocookie.net/doblaje/images/6/66/Logo_Viva_Nicaragua_Canal_13.png/revision/latest/scale-to-width-down/220?cb=20160520022137&path-prefix=es
 TVN.pa@SD,2 de PA
 4 de Panamá,4 de PA
 TVMax.pa@SD,TVMax PA
