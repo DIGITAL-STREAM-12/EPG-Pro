@@ -364,7 +364,7 @@ Teleislas,Teleislas.ga
 Tro,Canal Tro.ga
 Win.Sports.co,Win Sports.co
 0430,Win Sports+.pu
-Caracol TV,Caracol.ms
+co0001,Caracol.ms
 CARACOL.INTERNATIONAL.us2,Caracol Internacional.us
 RCN.co,RCN.co
 NUESTRA.TELE.co,Nuestra Tele.co
