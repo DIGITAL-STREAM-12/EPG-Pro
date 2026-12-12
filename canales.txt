@@ -267,6 +267,7 @@ L1 Max,L1 Max
 Espn Deportes,Espn Deportes
 Fox Deportes,Fox Deportes
 CaracolTV.co@SD,Caracol
+CaracolMix.co,Caracol Mix
 Free Clasico,Free Clasico
 Filmex.mx@SD,Filmex
 FilmexClasico.mx@SD,Filmex Clasico
