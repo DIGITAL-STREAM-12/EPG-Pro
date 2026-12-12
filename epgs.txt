@@ -8,6 +8,7 @@ https://raw.githubusercontent.com/DIGITAL-STREAM-12/EPG-Plus/master/epg.xml
 https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-canal1/master/epg_canal1_diario.xml
 https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-15UCR/master/epg_quinceucr.xml
 https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-trivi36/master/epg_trivision_diario.xml
+https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-caracol-mix/master/epg_caracol_mix_diario.xml
 https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz
