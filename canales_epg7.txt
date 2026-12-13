@@ -141,7 +141,7 @@ Natgeo Mundo,NGMUNDO,
 Espn Deportes,ESPN Deportes HD,
 Fox Deportes,FOX Deportes HD,
 Fox Plus,Canal FOX Centroamérica,
-CaracolTV.co@SD,Canal Caracol (Colombia),https://i.imgur.com/WbfdJbk.png
+Caracol,Caracol,
 VTVPlus.uy@SD,VTV Plus HD,https://i.imgur.com/HndFaFP.png
 Cuéntame,Cuéntame cómo pasó,
 Free Clasico,FreeTV Clásico,
