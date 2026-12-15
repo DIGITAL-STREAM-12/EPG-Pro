@@ -129,7 +129,7 @@ TUDN.us2,TUDN USA.us
 Canal.TUDN.(México).mx,TUDN MX.mx
 canal1.cr,Canal 1 CR
 Repretel 4,Repretel 4
-Repretel 6,Repretel 6
+Repretel 6,Repretel 6,+3
 Teletica,Teletica
 Multimedios 8,Multimedios 8
 Repretel 11,Repretel 11
