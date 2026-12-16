@@ -152,3 +152,4 @@ Telemundo Dep.,Telemundo Deportes Ahora,
 Fox Sports Norte,FOX Sports,
 Fox Sports 2 Norte,FOX Sports 2,
 Fox Sports 3 Norte,FOX Sports 3,
+JustforLaughsGags.us@SD,Just for Laughs Gags,https://i.imgur.com/HjVEVMJ.png
