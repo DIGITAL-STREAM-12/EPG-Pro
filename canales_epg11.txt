@@ -1,2 +1,2 @@
 # Fuente: https://raw.githubusercontent.com/DIGITAL-STREAM-12/epg-caracol-mix/master/epg_caracol_mix_diario.xml
-CaracolMix.co,Caracol Mix,https://platform-static.cdn.mdstrm.com/player/logo/s-live-6aa83be0e2f41eae817c6505.png?c=20261217
+CaracolMix.co,Caracol Mix,https://platform-static.cdn.mdstrm.com/player/logo/s-live-6aa83be0e2f41eae817c6505.png?c=20261218
