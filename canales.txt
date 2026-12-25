@@ -129,7 +129,7 @@ TUDN.us2,TUDN USA.us
 Canal.TUDN.(México).mx,TUDN MX.mx
 canal1.cr,Canal 1 CR
 Repretel 4,Repretel 4
-Repretel 6,Repretel 6,+3
+Repretel 6,Repretel 6
 Teletica,Teletica
 Multimedios 8,Multimedios 8
 Repretel 11,Repretel 11
@@ -181,6 +181,8 @@ HBOMundiLatinAmerica.us@SD,HBO Mundi
 HBOPopLatinAmerica.us@SD,HBO Pop
 HBOSignatureLatinAmerica.us@SD,HBO Signature
 HBOXtremeLatinAmerica.us@SD,HBO Xtreme
+Filmex.mx@SD,Filmex
+FilmexClasico.mx@SD,Filmex Clasico
 History CR,History CR
 History Chile,History Chile
 History 2 CR,History 2 CR
@@ -283,7 +285,7 @@ Canal.BitMe.sv,BitMe.sv
 Semillitas,Semillitas.ms
 Pequeradio,Pequeradio.ms
 Canal.Cinema.sv,AzCinema.sv
-Canal.Cine.Mexicano.sv,Cine Mexicano.sv
+Cine Mexicano,Cine Mexicano
 Canal.Cine.Nostalgia.sv,Cine Nostalgia.sv
 Cine.Estelar.us2,Cine Estelar.us
 Canal.Cine.Sony.sv,Cine Sony.sv
@@ -531,7 +533,6 @@ M.DEPORTES.(M.Deportes).pe,M Deportes.pe
 M.PLUS.(M.Plus).pe,M Plus.pe
 PanamericanaTV.pe@SD,Panamericana TV
 WILLAX.(Willax).pe,Willax.pe
-Cine.Mexicano.US.Feed.us2,Mexicano.us
 Cine.Latino.US.us2,Cine Latino.us
 Galavision.Cable.Network.HD.us2,Galavision Este.us
 Telemundo.Satellite.Feed.us2,Telemundo Este.us
