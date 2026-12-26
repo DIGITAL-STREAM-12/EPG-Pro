@@ -27,6 +27,7 @@ HauntTV.ca@SD,HauntTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object
 TVI.pt@SD,TVI,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ddee6451ab4988f305f2adbb39aa255e1df861a18ec56592fd83dbd478bd0698-256.webp
 LasEstrellasLatinAmerica.mx@SD,Las Estrellas Latin America,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1b6ac85ed313b524395a3af04a575110bef9418e5112bcc867a5f62e5a7e6e39-256.webp
 BBCNews.uk@NorthAmerica,BBC News — North America,
+AmritaTV.in@SD,Amrita TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ad0f8efd74d8ae9db77abf38f8c3298cc140cf1ef980aa1efb39417da18a5f07-256.webp
 CineFriki.es@SD,Cine Friki,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/80121b340e6a4d520f81db136b6bf6a02a094b12d955e05d78f4dec945c2a285-256.webp
 TNT.us@West,TNT — West,
 WipeoutXtra.us@SD,Wipeout Xtra,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8468746302e71a22495ab4d9c2ce3a89628788c7e92f823f29677ef268071840-256.webp
@@ -37,6 +38,7 @@ HindiKhabar.in@SD,Hindi Khabar,https://qaihytdxpdhftlewbrvd.supabase.co/storage/
 0db780f6-9a59-4e2b-8332-46fccb4a4597,Hindi Khabar,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d69ae8b66eccd083b30c78b50b7d06490896c5ff3f0eac2ee081ce7981f894ea.png
 24HourFreeMovies.us@SD,24 Hour Free Movies,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2a4fdea7cd0c4a6742aab73945ed4fa725c84b0e1d4b75a987a9c8a8af2ec296-256.webp
 CBSNewsPittsburgh.us@SD,CBS News Pittsburgh,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a00e8b567b98aef26c450565d48a191fe74f677f4bfa3fca2bc21f59fcdf709d.png
+CVRNews.in@SD,CVR News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/96519c6bdb5e4c608dc78a8c0a5202c07bb3e63b43722116c9c33ee8520715f3-256.webp
 InWonder.nl@SD,InWonder,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0dfb9147d8bbb358450f6af7abecfddc0fa15c6bca08be7a35795a9239c8747a-256.webp
 NHRATV.us@SD,NHRA TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9877cd09fd3b40bceceb7dfc22c7d1a34d2ce609d5490258d93a906e4406338c-256.webp
 MaverickBlackCinema.us@SD,Maverick Black Cinema,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8369c6f55f52d3d29dbb0cffc784d479e58d31d5dc639022b9b8c0054ebc8f30-256.webp
@@ -64,8 +66,10 @@ WeedsNurseJackie.us@SD,Weeds &amp; Nurse Jackie,https://qaihytdxpdhftlewbrvd.sup
 CCTV1.cn@SD,CCTV-1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/71f1df4e61926ba2c6ced14aeeb97308e129a8e5b5496d2b16714593f8593a18-256.webp
 ColorsTamil.in@HD,Colors Tamil,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c00492a986d26bc0f1b95a4da0b92b0f1170606332affe0a1ce7c8591462c562-256.webp
 NBCNewsNOW.us@SD,NBC News NOW,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/43a37499eb050f58c2b3a0014747978dc96d02992519390796d8374b5213c5cf-256.webp
+RTArabic.ru@SD,RT Arabic,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2efe9da4492291fb1547011011ab05e45a03a9313633d4829c3ba32bc8544836-256.webp
 Nickelodeon.fr@SD,Nickelodeon,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/73ebd264b377a85aca0809f806242f389d130ca3aee92ee72c806ae330e41f48.png
 ThePetCollective.us@UK,The Pet Collective — UK,
+V6News.in@SD,V6 News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f8f8f5af5899e9c1d19478b649afe1abd802ffdf701a07b9997b502e4efdbf13-256.webp
 ZeeOne.uk@UK,Zee One,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/953fdcbe93e7539f836fd3ddf5ca380d6e6cb5c3ce11e2b1ce2f3496bfe26578-256.webp
 DogtheBountyHunter.us@US,Dog the Bounty Hunter,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/afeaf2d2e2a790215a0fb0a062a393b2b900eb2a4d3b9c6d7f357381533aabd0-256.webp
 CineRomantico.us@SD,Cine Romantico,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2558b81eaf82ae8cf1f5d96aa3d00e7182877728e80b27a14582b460525241e5.png
@@ -87,7 +91,6 @@ StingrayTodaysKPop.ca@SD,Stingray Today&apos;s K-Pop,https://qaihytdxpdhftlewbrv
 NewsWorld.hk@FAST,NewsWorld,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/44c28be28774e53b840f8e798fa831566902ef48a2a928b5e2b31430b2d1ae6e.jpg
 MrBeanLiveAction.uk@SD,Mr Bean Live Action,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a04b4cea5e9e50a0ee24af8fb07e35de2c1ddb594e5a6f2816d1cde3feee5c70-256.webp
 ZweiMusicTelevision.de@SD,Zwei Music Television,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9cc4f1eea5c0e029c8bd4d155c941065f39cf641644aa141f5f102c3c835d64e-256.webp
-1cdbd8a6-cea6-468c-94ff-8b77343ac489,AnimationVideoPhoto WebTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f4c3cb1f9f1be560ab751b5c8f24244ce43d418484c00d83364cccce7667b5ee-256.webp
 FuboSportsNetwork.us@SD,Fubo Sports Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9dc49140becb8293554cdad0667140522a7a77df96898e03c6f150d4663134ab-256.webp
 CineWestern.fr@SD,Cine Western,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/597ec4de9fb5988519831c09218d4cfaa175627dcf341b63b3cd0ffc12af1e26-256.webp
 TheGrioTV.us@SD,TheGrio TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/09f66f32afe517643507f53284da83f038cfef249c1443ef0d9aac2ac1b96d67.png
@@ -95,6 +98,7 @@ Caillou.fr@SD,Caillou,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object
 CCTV6.cn@SD,CCTV-6,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/341f1954fa2168ffe453a38f8a8accb7f58b8ba6374853eb3f25fefad0c051cb-256.webp
 IntoCrime.fr@SD,Into Crime,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/64a2cad6adfcb27ea651630b60620aa7569dd13127b5b710017f652fd5bd9de4-256.webp
 GritXtra.us@SD,Grit Xtra,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fd4dc2f8bf1744d71b63cf75d38c7e59d1beac32c1a46977cc1a48153acda49a-256.webp
+IndiaTV.in@SD,India TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/392e2a4fc3838e1cb9229f0aef44b798eb749e1d77c8d2ab79ca2d893e5e47b6-256.webp
 CineNanar.fr@SD,Cine Nanar,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/64d03a1642fe9eb48c31f536a33c6f32d8d4957962135e45022579ee9be2482a-256.webp
 HGTV.nz@SD,HGTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6535ba453ad229cf4b98a26602779bd3cb99099af774d3f15cf3c0d2b139f687-256.webp
 Nosey.us@US,Nosey,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/edddb15f079265e864f1ff67e388bb0774c85c963b4a9c4c8c006a909cc974ca-256.webp
@@ -107,6 +111,7 @@ Globovision.ve@SD,Globovision,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v
 Sport1.de@SD,Sport1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/200bfd03ca4c85d9478aeb13c069bb87be5d33be9ae41281ec827eb3df9a2cca-256.webp
 24Horas.es@SD,24 Horas,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp
 23d40180-5276-461d-aff6-dfae578b923d,24 Horas,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp
+NDTVGoodTimes.in@SD,NDTV Good Times,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8e94f5ab53e46590341caf5e30785ff452a9b54c8f8e1811e6f0b0b7be7cb4e7-256.webp
 StingrayTheSpa.ca@SD,Stingray The Spa,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e2195fba735f85662892a6a7dce1ccf4c162bde32671d4ea51aafb4ffe337e98-256.webp
 2490438f-8597-4ff7-bd17-4430429dc7d6,Stingray The Spa,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e2195fba735f85662892a6a7dce1ccf4c162bde32671d4ea51aafb4ffe337e98-256.webp
 PTCChakde.in@SD,PTC Chakde,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b7ea6ed4d9485f98fb95f72bc2b8c258a1efef14915ab8127f484e2e8cf5815b-256.webp
@@ -121,6 +126,7 @@ CampSpoopy.us@SD,Camp Spoopy,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1
 StarMaaMovies.in@HD,Star Maa Movies,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9f8e74cc2286f3e081671d4860533504007e360c71e120321252d8a6303026f5-256.webp
 EpicMusic.in@SD,Epic Music,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a7c7c6fcea06d7fed9c3d2c6f9f42a9711a71bb8b47403806ed234776fdad394-256.webp
 NinjaKidzTV.us@SD,Ninja Kidz TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1870b9b41f3a7fe012d5fe3b8796ba0b1ea441fc1c5fa9500ad562f964771017-256.webp
+News24.in@SD,News 24,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/24dac4b4548d86b901d4cd5d42279dbedaf983020b18cc403dbfb24ed9148edf-256.webp
 TF1.fr@SD,TF1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cc296060ec409dae0f866fcddb56163926044fa2eff6f82761d481498fa5a2fe-256.webp
 AccuWeatherNOW.us@SD,AccuWeather NOW,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c4165f7629d8c7fceecfc4e4df9f60edadc2ee4a825f7e16e154b62c1246bde2-256.webp
 BounceXL.us@SD,Bounce XL,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c711d2ba0ec9b17108438b407b4ad0028b5dc6a678e34ed4a1ceb468d893e917-256.webp
@@ -160,27 +166,33 @@ JustforLaughsGags.us@SD,Just for Laughs Gags,https://qaihytdxpdhftlewbrvd.supaba
 DUST.us@SD,DUST,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/645728b27779b7acc5891ebac2c672779cc8f6190fde8ac6b69df8a0f9bcf0b6-256.webp
 Channel44.au@SD,Channel 44,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/438c2c0ab08d34dd20f289a504d3a88de557e312c53beaa19a2e4ce45f04e255-256.webp
 GMM25.th@SD,GMM 25,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8a50dea10c8ac7f193570469db713099cdd2299dbd0b9b80e8234a5972740596-256.webp
+RTLZwee.lu@SD,RTL Zwee,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ae292334bd4c4c65c9f693ac2f1c804742a688fe128002d29cb5f61ba45510ba-256.webp
+36ca1f44-06ef-4fbb-b094-4bfb81408605,RTL Zwee,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ae292334bd4c4c65c9f693ac2f1c804742a688fe128002d29cb5f61ba45510ba-256.webp
 StoryTelevision.us@KPVMLD,Story Television — KPVM-LD,
+WaterBear.ch@SD,WaterBear,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/68a50251c4f9284b87ef7c64a08d5a7a2befef241292b9424ae7b3ac853948e5-256.webp
 3sat.de@SD,3sat,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/61975316e40f73a22433797e40ab2383d85cb0b9b9f51ab006cabe61a7e5b781-256.webp
 Asianet.in@HD,Asianet,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e5d9f33cc6e18af9479c18845d8cd5d709d4615179103c6d4638795d35501beb-256.webp
 MMATVcom.ru@SD,MMA-TV.com,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/26126dcf81a2184985f74fcc472121c884845251d534d8d9d213a42fefaa968e-256.webp
 MagellanTVNow.us@SD,MagellanTV Now,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ae290f2c8f2d39d2629401193b7bde51059231454d8bd06c588bf94676b7a0d3-256.webp
 NatureTime.ca@ES,NatureTime — ES,
+DDSaptagiri.in@SD,DD Saptagiri,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3305f0a48e891fdea8c0f54e74700c5e8abfed6c84e5dfea02709b90eb755f9f-256.webp
 LoveNature.ca@SD,Love Nature,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7066c756c7a6425a0c79d6098b389ded3a433e3d835ec7789de70c70215b7315-256.webp
 AzCorazon.mx@SD,Az Corazon,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/312ca730bcbbb4c6a099b1362dadea4cfe7ddde82cf1dc608a4c4567238eeda9.png
 KIX.hk@SD,KIX,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ec760fb87b192457df460b94524676984334e303e4b9fdb1b7a926ac1100a2c9-256.webp
 NashBridges.us@SD,Nash Bridges,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eb94d4b81ab28d1ce9832d6eb6bc4db4046bba397b2887dde7487ee59bae842d-256.webp
 MonsterJam.us@SD,Monster Jam,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d12980d807b9e004b0561221faefa25310a1c3e70bc0ce86c253f77ae82b30f-256.webp
 Channel8.th@SD,Channel 8,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e1b330194d7714c7a4a7f3855edb06a015630cc0b1d71437f759bee5d161a4fa-256.webp
-ColorsKannada.in@HD,Colors Kannada,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/892a594e32a27dde00f39c45af13a95f200ccf71a7b6fbee10521bfaa3912cb6-256.webp
 DiscoveryTurbo.it@SD,Discovery Turbo,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/026afbec40b90d48663ca37f49c2b879fc52a508a3a3c0525697210868469522-256.webp
 SparkTVLightLove.us@SD,Spark TV Light &amp; Love,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6ad6bfa5bc004c073d2f3409a5e5aec7a95737b58d2207a8ce81f71238978411-256.webp
 TRTHaber.tr@SD,TRT Haber,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/91fc485b56c78d437dae2c6d4c6a31f671c14af8bac22750778de38ad0c8fc34-256.webp
 SamsungWildlife.us@SD,Samsung Wildlife,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a902628df424ca3d577fade961ac44fb3cd28d916d0c13b1c69a29269e7c653.png
 HiYAH.us@SD,Hi-YAH!,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c9e83c43728eedb3ea02eb03429bc18cecf5fe0c15cd6298b02d6f5eaa1823f9-256.webp
 Vevo90s.us@SD,Vevo &apos;90s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/610803884be3be4ee376306ce1f1ed7511d96233ebd3523f2fcb1f731e04b812-256.webp
+MirrorNow.in@SD,Mirror Now,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/74eee29d53460f7b410ab89b94eb64bb201ceea28ed0111b2569b2d50811fc74-256.webp
 MagicTV.ro@SD,Magic TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b02c7d3f944d6fa1b8b2a07958503437b9024522c8b346be262c8b416e101437-256.webp
 SRFernsehen.de@SD,SR Fernsehen,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/20af870e3865f84c397c1f1f05916d1a8ce6473715bc93610a1c27be9467807b-256.webp
+UltimateTV.in@SD,Ultimate TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/abf7647a824c99bd6eddeb82ae9ead69b63c01186d530af709c3b36863ed3e35-256.webp
+RENTV.ru@SD,REN TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/db148bfa4ce3d056e6cea3850e233819a70e88d0124b36020bdd37e18d159720-256.webp
 BRFernsehen.de@Nord,BR Fernsehen,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2d0b9e31cb81fbbd6af0409e527a0586571c1e48a23457f0588211659275e5b3-256.webp
 4053345d-2b4d-459f-9722-bf4509ca1d2c,BR Fernsehen,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2d0b9e31cb81fbbd6af0409e527a0586571c1e48a23457f0588211659275e5b3-256.webp
 BritBoxMysteries.us@SD,BritBox Mysteries,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2e8ed203f07aa039af3fd20d2e41a7e45463ccc489253b0840614e818f8d7eab.png
@@ -220,11 +232,13 @@ Clarity4K.us@SD,Clarity 4K,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/o
 Cinevault80s.us@SD,Cinevault 80s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eacde80204a5560fa9ad73ff471b79f26b1a2c5e120c8c0670169171ab09d374-256.webp
 SonyOneHitsAction.fr@HD,Sony One Hits Action,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5585801d281e44974863850585c2607ad466dbb1c45a7018fbc5ff8f94371c00-256.webp
 MoonbugKids.uk@SD,Moonbug Kids,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/17755387b7a19952614075dd1ab691f256110fa20dc6cba02a42618b4ee6a753-256.webp
+LBC.sa@SD,LBC,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3305191b96434ed966d9bcefa4dbf464472401cc03fc0ddcd70329640fda635.webp
 ColorsSuper.in@SD,Colors Super,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/49ff92ff634752884ca02c932643ffb3c03094b3d807fe0fd4eb30463f3b12c4-256.webp
 RetroMusicTV.cz@SD,Retro Music TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/610715c3c9f5069dc7d5a653fccaa36c7334a0d953e71ac7bc9ae1d345156f8c.png
 Now80s.uk@SD,Now 80s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/90e990d562a44ac773d82773f6aab47c3b7c34b724c9887386b35a23a24197e8-256.webp
 SportitaliaSolocalcio.it@SD,Sportitalia Solocalcio,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dea0e2f4b3c959bb0291116d66c833823cdc790493bf01a08f1e102a60ea1160-256.webp
 JovemPanNews.br@SD,Jovem Pan News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7dfdfa7c4daccd0e5b29b8730b0454b34942c18b937d41cfa80ceee72b47b399-256.webp
+Nepal1.in@SD,Nepal 1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c1f54cf34110376c9dd1e9e7860e72827c987725603c50ff88e1fa09cdc5f42f-256.webp
 RevandRoll.us@SD,Rev and Roll,
 StingrayHitList.ca@SD,Stingray Hit List,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cd8fe87af1fbe05b1a1de189651a0653c8edab1717987caa4b4bebdef322d002-256.webp
 53ef5cea-352e-4342-93d0-0103f77f40b2,Stingray Hit List,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cd8fe87af1fbe05b1a1de189651a0653c8edab1717987caa4b4bebdef322d002-256.webp
@@ -253,6 +267,7 @@ ToonGoggles.us@SD,ToonGoggles,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v
 AllTimeMovies.in@SD,All Time Movies,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f5b0590a7f07d465942d714799cc719677318ef489f58b64836e627417226b70-256.webp
 CourtTV.us@SD,Court TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2afd9e79addd9527ecfd3aa8ebfd8123a12a8db64bb57fd6b97ff310b833c009-256.webp
 HerSphere.us@SD,HerSphere,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c71bbfc2107490820bf34b1c0faeff3279860a949a69cea81023da3e6dbb8ac3-256.webp
+NewsX.in@SD,NewsX,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/075bed130afef2a04613581b2beaf09da3bd0ef0029064d140bfb0675c0011d9-256.webp
 TNT.us@East,TNT,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ededdd9589fe41e7df636ef525fcd8d1b31ce0d7b79bc8e2c1d94c114132f6be-256.webp
 LovePets.ca@US,Love Pets,https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png
 ScienceVieTV.fr@SD,Science &amp; Vie TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d0add2298e1675068e5485db8e455ee9e3bb57e4f124edf57caa3a52478fd1bf-256.webp
@@ -274,6 +289,7 @@ ZeeDilSe.in@HD,Zee Dil Se,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/ob
 LietuvosRytasTV.lt@SD,Lietuvos Rytas TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0f673446cebf6396614796193d094f63e60a19592b8a6fb008f57ba47c022bf6-256.webp
 HSETrend.de@SD,HSE Trend,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bad4e77bba50f2cab9d057e28b09d0538a44726d721a10b4108f50787f41b6d5-256.webp
 DW.de@Espanol,DW — Espanol,
+CMCTV.hr@SD,CMC TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/117c9c9226163509047d772561607133648837c4f5cd679b16f06446b75d0b45-256.webp
 StrongmanChampionsLeague.uk@SD,Strongman Champions League,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/86528e01bf3eab72b06b0dfe1ab2cab8fdb8df4b475140869bf78200caff468e-256.webp
 MeTV.us@SD,MeTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/340f1ef26cc7e5227ef5a3fd18909316fde34021c9365d28c1fbec56bb8771b7-256.webp
 MrBeanAnimated.uk@ES,Mr Bean Animated — ES,
@@ -287,6 +303,7 @@ CrimeDistrict.fr@SD,Crime District,https://qaihytdxpdhftlewbrvd.supabase.co/stor
 Getfactual.us@UK,Get.factual,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1ebde5a3ebc731e0ab18357173e1920333cc316301cecfd4ef6f986e9e3b7de7-256.webp
 10Bold.au@Sydney,10 Bold,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a05a41bbbb5a6a1c3fbe95248cc25c0e89c17967e3f53ad38caec0d3dc0f546-256.webp
 ABCTV.au@NSW,ABC TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9319a99f8eb5f83f7650dc2804ec361cc5d2ffab8974f6373b7f6b68fd0ebfae-256.webp
+NewsTamil24x7.in@SD,News Tamil 24x7,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/05925744da33f467b0b3c8b4475c0a6422dd234b8b698adea2cfe514ba7728cd-256.webp
 7SMusic.in@SD,7S Music,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/afe002c8aa17de7dee5d9b9a86cddbe7af6e31c6e7086f1bf1c3007a3af4411c-256.webp
 RTS1.ch@SD,RTS 1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d357aabd1de381ee118d5bd25047b7465042657c5806ec1ce3edc81bc450a8b9.png
 HomesUnderHammer.us@UK,Homes Under Hammer,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1154a0d98d087d1f5c6bc11ef3a73cca5b8997e8b9aaa494e627c0379a4915ac.png
@@ -307,6 +324,7 @@ EbonyTVbyLionsgate.us@SD,Ebony TV by Lionsgate,https://qaihytdxpdhftlewbrvd.supa
 MST3K.us@US,MST3K,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a1311dee79a8bd6b9c4d4a1c41d6abb0e87211a924c4649c40ad65b7421f782e.png
 StarJalsha.in@HD,Star Jalsha,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7d6062849ae6923764b0af2ad9359c04f8c744ebc5d2077c4e4c3f9a93444fa9-256.webp
 EstrellaNews.us@SD,Estrella News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f7ef7b20722ab32e3af35b3e1949441fb14e0c017dbc1b8be297fba78c54c5a3-256.webp
+ETVTelugu.in@HD,ETV Telugu,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f69d7ac8cacdf906f777eb814f92f7f9c763e676c211b51634cba2eb4d11ff60-256.webp
 RetroCrush.us@SD,RetroCrush,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9dd869f5e004c791d09759ef4b5a37c9c812f7c4fb3d3e0ed84db6f5e3e62fd4-256.webp
 Survivor.us@SD,Survivor,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6e3459381ea66a3ef352f6c84ef3bd3684c8695ba68e275228d02a237319862a-256.webp
 AlIraqia.iq@SD,Al Iraqia,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d0e5d682803f5c079ee42b28e668d51c2d0f74ec53c8c6d17b564d477bf0740-256.webp
@@ -315,6 +333,7 @@ ITVDeportes.mx@SD,ITV Deportes,https://qaihytdxpdhftlewbrvd.supabase.co/storage/
 StoryTelevision.us@WCIUTV,Story Television — WCIU-TV,
 ASpor.tr@SD,A Spor,
 MilenioTelevision.mx@SD,Milenio Television,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3a12275fa7ba7865c8c051e17703617239a7e6698debda112456f53f22d19f6f-256.webp
+ZeeBharat.in@SD,Zee Bharat,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/991bcd56650d2b70672f80fa44490581ec9001a7a356a7e2ecbd2b9a754b3182-256.webp
 ESPN8TheOcho.us@ESPN8TheOchoHD,ESPN8: The Ocho,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/76369a61db331c399e358a61010f14d61a2a8bb8247813c2bec79e46840614fa-256.webp
 IsaiAruvi.in@SD,Isai Aruvi,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ca80969f020761b7f2fc3a3dc1629f590f9a27c7ad863a045967b506db52dd4e-256.webp
 TCM.us@East,TCM,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3eeb404c052bd39209b6346f45ae6fe0c6b272a1844f20fc3d6312a31c1b02fe-256.webp
@@ -329,6 +348,7 @@ DontTellTheBride.uk@SD,Don&apos;t Tell The Bride,https://qaihytdxpdhftlewbrvd.su
 BBCEarth.uk@US,BBC Earth — US,
 ABCNews.au@Sydney,ABC News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87eb9c43955676236761355a4556f157fa6a7736d08656b51a36e41cde30dde6-256.webp
 767905de-5b67-4e4e-9039-bb4ebc9f26a1,ABC News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87eb9c43955676236761355a4556f157fa6a7736d08656b51a36e41cde30dde6-256.webp
+DDYadagiri.in@SD,DD Yadagiri,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/956735e97d034664a17bfac5b38dd2a85a1a0b58dee488f2f9f05ff7c7827175-256.webp
 ElToroTV.es@SD,El Toro TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/efd091c0cca47e62afe237afec3a676f9cce9e1b9e445cf7d42b0d23689cdfee.png
 772d7a48-5664-4c55-b836-c3269ae4219f,El Toro TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/efd091c0cca47e62afe237afec3a676f9cce9e1b9e445cf7d42b0d23689cdfee.png
 UnsolvedMysteries.us@US,Unsolved Mysteries,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4630d06d15a28178863565089f2a82f61f5497e22b280a5f8e876682b928b532-256.webp
@@ -339,11 +359,13 @@ Handystar.de@SD,Handystar,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/ob
 HardKnocks.ca@SD,Hard Knocks,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81325101afddf9f981d619932c5d7f40e77ab7e64c566f5355f6096b657ec713-256.webp
 VevoHipHop.us@SD,Vevo Hip Hop,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3be28fec5e71d010a5af31cab2fe40d93eccf95c85e3b175c01dad219177ad1a.png
 BabySharkTV.us@SD,Baby Shark TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/977c35b456e93533aa17a66c2de9ae44ba4bbfbd6238f36d79dbd75c9519632d-256.webp
+BFMMarseille.fr@SD,BFM Marseille,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/34e4813f4b3f347e43ba0e40e311854d474b9b9b831731ac52ed70df85cce839-256.webp
 Rai3.it@HD,Rai 3,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7e8761e0ca1e4a6da8a03ac356b004a5f932e5352211051c675a33c83a13a1a5-256.webp
 NordTV24.de@HD,NordTV24,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2c28495f8e40907928138b3ed9d69838a72d422b4e895f810508f582070615e0-256.webp
 7b1c8f8e-e97b-4b01-b3fd-5ef899bcbfb8,NordTV24,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2c28495f8e40907928138b3ed9d69838a72d422b4e895f810508f582070615e0-256.webp
 WeatherNation.us@SD,WeatherNation,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f0798cf0c135c2ba2186a1dfd5c32015c42fc1b3cf0bd24558093495d9f720f8-256.webp
 7b4f4196-72f2-40f5-a87c-80673af62856,WeatherNation,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f0798cf0c135c2ba2186a1dfd5c32015c42fc1b3cf0bd24558093495d9f720f8-256.webp
+HinduDharmam.in@SD,Hindu Dharmam,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/25da90cec89f2bb1c6085a00d01d7951dfac8820b95134a57c25710552bf9acb-256.webp
 RTHKTV31.hk@SD,RTHK TV 31,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7d82164ca1e1d2c7ced6c5237a93cd3c0cac7d052fe5ae365c480428b135f876-256.webp
 StingrayFlashback70s.ca@SD,Stingray Flashback 70&apos;s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eee49c69d5764ddb7b4576db31b426d51dcff21b934afd3e3d82d498ed967db5-256.webp
 ImpossibleQuizShow.us@SD,Impossible Quiz Show,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c45381332dcd413919fbcc4f4fc122ad5c389763b52ccb425172152b4825014c-256.webp
@@ -386,15 +408,18 @@ CapeTownTV.za@SD,Cape Town TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v
 PBSAntiquesRoadshow.us@SD,PBS Antiques Roadshow,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e2bcf684b5d956b99454c914cae0aa63e0fd9157129a99eeb2aec3cbcef04c47-256.webp
 CBSNewsDFW.us@SD,CBS News DFW,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/023dbfe4dbee3d6a5e1a43d5eaa25c5d6ea40250ca7e8ce53425d6e777631df0.png
 MyTimeMovieNetwork.uk@SD,MyTime Movie Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/79e6ec3226c162565cca80c7b1d0b3c5fc46f82f6f891eab220ba576ad357240.png
+LA7.it@HD,LA7,
 GravitasMovies.us@SD,Gravitas Movies,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0311d486e762f4d9e626d8d2e5beb1ff7a9f6f63b34b9b55560b54df85e8fa75.png
 CineWestern.es@SD,Cine Western,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1f07c1a31e66ff9331074bc9e65e60c39bd038974879b1fb774185ca6bf32c9b-256.webp
 FIFAPlus.uk@English,FIFA+,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/635878381bbf7b49ac5aeb6cef5d57e1b40c3e53e61be4f051c9c8583b14ed4e.svg
 MNBMongoliinMedee.mn@SD,MNB Mongoliin Medee,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eb9264b3d576dbf1d17910f7cdd8c741cdb373ae5e81f0088397aef3017e2b91.png
 89e27e43-4b8b-4661-aa10-213dc9a22704,MNB Mongoliin Medee,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eb9264b3d576dbf1d17910f7cdd8c741cdb373ae5e81f0088397aef3017e2b91.png
 Vevo80s.us@SD,Vevo &apos;80s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a9419131b622149b29584ce2267bde839faecef1e9e222a2d760b0f585c6fb7-256.webp
+M6Music.fr@SD,M6 Music,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4437017fc12f0b05e2f683c26d1f65ebac8d1665ac0ac00d8772970fc87de55e.svg
 DeadlyWomen.us@UK,Deadly Women,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c03ef16cd27794635675702551132eeaa42c1d899f43060c2557a69fc9f62bc2-256.webp
 InsideCrime.us@UK,Inside Crime,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7eefcdefa31b460b7a1daed6a655b37ab9438b282db310cafe71609766189b7c-256.webp
 CCTVHealth.cn@HD,CCTV-Health,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b785d0ec174a8cb7d948c763953b7a5f450c4240d0f478d876b4a90f5774286d-256.webp
+StarPravah.in@HD,Star Pravah,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0435b231b4f9cd3aa4a167f49f87eafbe3db6d16f87d950d3a12799ef211ba0a-256.webp
 Localish.us@SD,Localish,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bf1d90fd911b72252f4f2d422b06505221c7c5cf316f7fc3d367bb286f92b55b-256.webp
 XploreTV.us@SD,Xplore TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9edbd3cfeaa2b1d1a50729569c9aa9d7d149bc6a2646c37eab8316e1dafbec08-256.webp
 GREATmovies.uk@UK,GREAT! movies,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9cc0399e3eb79e5737e3f3968f0402f33f0ed3e6e29d063ccf51632e52c67fdb-256.webp
@@ -406,6 +431,7 @@ AMCenEspanol.us@SD,AMC en Espanol,https://qaihytdxpdhftlewbrvd.supabase.co/stora
 TheJamieOliverChannel.us@SD,The Jamie Oliver Channel,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f936682601383b665dee8732e129aa6366c54b701db27fa389dcac073092b4ff.png
 CCTV7.cn@SD,CCTV-7,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/11749995208e03c133d6c16d2bf6c3db3f48b7cbf894867055ba740f90112d54-256.webp
 ViuTV.hk@SD,ViuTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a8ef22c30cb46db338353036e2b131e354c060ae9b55bd74095807686e4dae1d-256.webp
+sixx.de@SD,sixx,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9983dc2bd724348f5acd78951c0849b54121aec877ed28e57547808a704f6261-256.webp
 SonicTV.us@SD,Sonic TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b79076aaf8b7219979f041dba244017edd4ed2885076a2c95a1c43dbb9789f0f-256.webp
 JohnnyCarsonTV.us@SD,Johnny Carson TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/df88fd7a6b5124b3e4b49ea503c0882ebb69de7fa4b615ebf815b766050dda24-256.webp
 CBCNewsNetwork.ca@SD,CBC News Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d267e8239fa197af5378b09f6e9ed2873eeb1da96b3eda38c2486a71090a96b5-256.webp
@@ -415,6 +441,8 @@ EntertainmentTonight.us@SD,Entertainment Tonight,https://qaihytdxpdhftlewbrvd.su
 StingrayPopAdult.ca@SD,Stingray Pop Adult,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a61a12a4ade286f4e3b1c0e5b22afc9cb5c216008747c61a5d4492175c37725-256.webp
 9274516b-1409-4e59-bc9d-4170bbbc2016,Stingray Pop Adult,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a61a12a4ade286f4e3b1c0e5b22afc9cb5c216008747c61a5d4492175c37725-256.webp
 CNBCAwaaz.in@SD,CNBC Awaaz,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f94207d08b7f58fd1f5da26c6af7a631e52cfc3087d40406234a60cd626bfcdf-256.webp
+SanskarTV.in@SD,Sanskar TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c80bbce8fe22528b5c4beba8a7795da4a74b2df723aab3f7695842f4fb31948-256.webp
+9317701e-f943-4990-a1c5-5c909e4cd4fd,Sanskar TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c80bbce8fe22528b5c4beba8a7795da4a74b2df723aab3f7695842f4fb31948-256.webp
 AmericasVoice.us@SD,America&apos;s Voice,
 WBTV641.us@HD,WBTV 64.1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/431b8f25d48d52cb3e84930ad57c5266a9f8a3f31772aebba7105edc850af1d3-256.webp
 TaiwanIndigenousTV.tw@SD,Taiwan Indigenous TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/09663d61745d5e20ee8222f08097599017ae7ddc222a3ac585cc1cca86882517.png
@@ -442,6 +470,7 @@ StoriesbyAMC.us@SD,Stories by AMC,https://qaihytdxpdhftlewbrvd.supabase.co/stora
 HebeiTV.cn@SD,Hebei TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4296f4a7ff60fe46743bc224cd874af745373b6cec3be7540ea444662c055b0b.png
 hrfernsehen.de@SD,hr-fernsehen,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2e92f017ee06aab912203520c0ce2ebd311e3a42f2627332254fd0ab2cb42c43-256.webp
 Newsmax2.us@SD,Newsmax 2,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0bcd0954c659423ab3d79ebdd498a253baff9f1c9bca74bb44cbc108ec040aa6-256.webp
+MSNOW.us@SD,MS NOW,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0ba0f7eb9f856e93e010f2a185bb3dd42cfda21cf78f6fbe074fa3b709cffb57-256.webp
 FoodNetwork.it@SD,Food Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a3e536f06a1e1aa73c8ed62f1acf7ac2f0778665210537f9743144418390340-256.webp
 RainbowRuby.us@SD,Rainbow Ruby,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/141d1b87f26d1fa79f24e7540b1d1a23f3bfca7011bd32d2cb24a4d579e92101-256.webp
 StingrayNaturescape.ca@SD,Stingray Naturescape,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f98a10a5218978c0bb0f6e23d5d1c4a3c93e334ca1b2bcdb88ad9993a11fe75a-256.webp
@@ -452,6 +481,7 @@ FUELTV.pt@US,FUEL TV — US,
 Prima.ru@SD,Prima,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b0546390e87608e26f297c31df274e973e1e81e5853878f7870dd953e9181733.png
 CBSNews247.us@SD,CBS News 24/7,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp
 9c649d46-14ca-43bf-85f9-5cea9685d764,CBS News 24/7,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp
+MTV.fr@SD,MTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/112262215e71ed818a08fb9d398b394ffa99ebb7c1adb46a4ca31b7e61f1a019-256.webp
 Rai2.it@SD,Rai 2,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/21c818207a2e570d8b95afcb03e165bd72a43e55397c091350d1aaeedb41d724-256.webp
 MrBeanAnimated.uk@English,Mr Bean Animated,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fe69827a89ca1f300acb6170b6e85301ee0bc624ba768377e865a5c828b40f5a-256.webp
 TG4.ie@SD,TG4,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f6f0f944ed8988e6b582a0a740314c45ac85d773cc4d20e248bb2d64bde707aa-256.webp
@@ -487,6 +517,7 @@ Baywatch.us@US,Baywatch,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/obje
 MNBSport.mn@SD,MNB Sport,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9c522608091ef18c9298333375e4b7722559e0e94affbc432e264ec89f4f12cf.png
 aa55ab9d-83da-49a2-9203-97d95f3ddd93,MNB Sport,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9c522608091ef18c9298333375e4b7722559e0e94affbc432e264ec89f4f12cf.png
 TheCarolBurnettShow.us@SD,The Carol Burnett Show,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9ada6e7d802c0ede1bc9f176bb288a75ff31be45ca80af382b266bfce575cf41-256.webp
+Carac5.ch@SD,Carac 5,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/087d7f9335194405c0687e3908323d0cb66f3d556bd8d7013c1b5e199044b1cb-256.webp
 ColorsMENA.in@HD,Colors MENA,
 TNT.ru@SD,TNT,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ee73df23bc7aa61e019f4bc891e3059a3963f94965317325d16323ad5d639c67-256.webp
 RTVRijnmond.nl@SD,RTV Rijnmond,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e08061259d17bc98e29e8e8474b26e21b85cd2a1cd7b46cf09da698f1d335e70-256.webp
@@ -508,6 +539,8 @@ VevoLatino.us@SD,Vevo Latino,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1
 Novelisima.us@SD,Novelisima,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e170e80d2a3cca7c341c8f3f6b32bc0d54dc500b7570dc4cbc948b179ab00d8a-256.webp
 BestofDrPhil.us@SD,Best of Dr Phil,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3bd76c49e16cbfbb6668d8a90bfd398c12e4b672929cef37f43a2c0d97d76446.png
 RyanandFriends.us@SD,Ryan and Friends,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c6f30378a0cf7956d2c11bc9536db75739bcb5a02afc96b6d10b1734e1059202-256.webp
+MakkalTV.in@SD,Makkal TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/82710b43b828277eb46028489e881c7d364723047afd5f8bc2779d51ab5688e3-256.webp
+b5603849-2d9f-4580-9c64-14381bda1103,Makkal TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/82710b43b828277eb46028489e881c7d364723047afd5f8bc2779d51ab5688e3-256.webp
 Now90s00s.uk@Poland,Now 90s00s,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a64b82935e779403d1859bf8aa8e3f37f926967ef2d5e77b0a39e70a17d83185-256.webp
 MazhavilManorama.in@SD,Mazhavil Manorama,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/28581c414d57c54a8fc536a706ac232550ea0b08d190b887f9b493347e6f1032-256.webp
 PFLMMA.us@SD,PFL MMA,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7f21cb1a60681351b451eee4ab7f0b52c4874e9e85baac4222464d4307ec65e6-256.webp
@@ -536,19 +569,23 @@ PBSRetro.us@SD,PBS Retro,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/obj
 AMCThrillers.us@SD,AMC Thrillers,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bdc4a90be8b9b11fd04c793865cca98d51aabeb83e54e5b18c92f2fec54517fb-256.webp
 Spas.ru@SD,Spas,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3b68b6c1d54c8d1d2e7275c745d411ce78f54973c2433a9f7deb6f9a594fd694-256.webp
 BBCNews.uk@UK,BBC News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2aad473de6f2eec19815b28f27bc95f48606461b839985d02ba9921a9f1f3a34-256.webp
+RepublicKannada.in@SD,Republic Kannada,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4db890d9343f038c213e8caaaf397cdcd708e17aefa3bbcfaddc142cc4a6f383-256.webp
 RacerSelect.us@SD,Racer Select,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/03316c1bc85c2696b3b0fbe67bb1364b0a6f8bc01d6460a4ee461f32ed08388c-256.webp
 HomeMadeNation.us@SD,Home.Made.Nation,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1e0074d0530d00bdc93bc3a11c7ed2debe6ca9254feaf2ee101ba0d55874177b-256.webp
 ProSieben.de@SD,ProSieben,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1cbf5856a6b133bc01339728b05046b230ba0b976530c91d3dae325024a905c4-256.webp
 HSN.us@East,HSN,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/824818909b9c6460aebdfd361ca8112374877bfd1e8128c5b9aba653280cc485.jpg
+BhakthiTV.in@SD,Bhakthi TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c6dceb3f5de33e78d733370da7ec31e6780b8c3313d3736e1319ddd7d8588d4f.jpg
 LoveNature.ca@4K,Love Nature — 4K,
 Movies.us@KPVMLD,Movies! — KPVM-LD,
 TraceBrazuca.fr@SD,Trace Brazuca,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/acf6cadacfc11b299ddffcc6cbcc716009cc2a9cc0bda347b3b2b9ac16c37548.png
+Hero.fi@SD,Hero,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cf2dcd5df307270bdb37e3308ff5bb001312702f018ee744824dc131a4ef5686-256.webp
 TheConners.us@SD,The Conners,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/205e9e78dbe3eee9829962cf056e2654bd3bb205d9d4bd3ecb597bb8c31c050c-256.webp
 NusantaraTV.id@SD,Nusantara TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81c3e00824527b378f59446e9a636c1cbe97e7b93cc2bcd9effd882f3134a9ef-256.webp
 c36b7dc5-70c4-49ef-83e6-bcbc25668067,Nusantara TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81c3e00824527b378f59446e9a636c1cbe97e7b93cc2bcd9effd882f3134a9ef-256.webp
 CTS.tw@SD,CTS,https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png
 France5.fr@SD,France 5,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d9f453a631f42081578971f8c4767c8a9fdf50f91abee473236d5701e5e4611b-256.webp
 ThePetCollective.us@US,The Pet Collective,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8964f2a772a1c0a118199bd67e807e944c6b452c677a9de93ad0bc81c0499018.png
+KSASports1.sa@SD,KSA Sports 1,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ec2511cb57ca4115ac615f7fffb9974a38b91014c2690e01d26a53066c4d49ba.png
 YuGiOh.us@SD,Yu-Gi-Oh!,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/de1829a970b0d4d8d7afda0a6970110c988dc89704f6cbe33f1ceea61ee9687d-256.webp
 SonyOneHitsComedie.fr@HD,Sony One Hits Comedie,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0bb63e2359fa2a04cc6b75c01894fc189c2360abcf066313003841332d7b22a2-256.webp
 HollyWire.us@SD,HollyWire,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/97d8a83015ab4d0e9692548603707febbfbd1725b92540251035aa5469893536.png
@@ -576,25 +613,34 @@ CNNInternational.us@MENA,CNN International — MENA,
 GBNews.uk@SD,GB News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ad47c56406d1fc6c0f30702f4d6adaaf21860b150df28c7dbccfdc8c08e0c07e-256.webp
 ZeeComedyNation.in@HD,Zee Comedy Nation,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e489a6a37ad0fc4ddd59fd6d67c962f276394a830bda8d771e1fd5326d9e7786-256.webp
 FIFAPlus.uk@UnitedStates,FIFA+ — United States,
+CCTV11.cn@SD,CCTV-11,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fa8fb571aef2d0011f7592fde7d230cfb7b78e6195747d33fbaadbd9b543a4bf-256.webp
+StarMaa.in@HD,Star Maa,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2478bea6db6be0eb086b2d0e141df6d6c53aaaafd309461fae518b3792019bf7-256.webp
 CuriosityNOW.de@EN,Curiosity NOW — EN,
 Journy.us@SD,Journy,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/feff6ba74630ac2c5d1895c56b675fc1257ac7158bdea7378003a5e8e09d8b65.png
 WuTangCollection.us@SD,Wu Tang Collection,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45e668b33c92e1b1b099ffb685b4c78e48e8c8bce12ce180c27408ddae886c35-256.webp
+ChannelOne.ru@SD,Channel One,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a868f59509b725ab37ab9090cdc5f25e4c29075791d0dee08a547e85a4d36d95-256.webp
 DocuBox.nl@SD,DocuBox,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d621028ff1267ffe4e81be012a097c4df1f8110160ed4f74b649c12867efaf51-256.webp
 CCTVStormFootball.cn@HD,CCTV-Storm Football,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/49cdbd5178ce81e66178a4c365b290b8187ead7d48184e31dac440082be62957-256.webp
 QVC2.us@SD,QVC2,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e63ef0cd9a1b7f87bb96e1220579e0158531a5565456594b2e0ea4326bf387d4-256.webp
 TheBobRossChannel.us@SD,The Bob Ross Channel,
 TGJunior.us@SD,TG Junior,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4be31ec7854adb29fa30b786819471d8b851594400709e502170e431663656a2-256.webp
+One.mt@SD,One,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0e8b8b080aa6be2655bd5dd3e6dbbf4a81ddde89b2db2c25e3f72cf7b5d1e932-256.webp
 CookingPanda.us@SD,Cooking Panda,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9957b48512e5dfc1c8f5def2f8e35a4f7d15bb1ae3dd3a9765a2638961ec6378-256.webp
 CCTV17.cn@HD,CCTV-17,
 StingrayClassica.ca@SD,Stingray Classica,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d4174e4063820def0243443e8f5620692d3e9d2b9f7d605a6fa58ee116cdcefc-256.webp
 cf5c10dd-8313-40a5-b035-1f6c54a4ed81,Stingray Classica,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d4174e4063820def0243443e8f5620692d3e9d2b9f7d605a6fa58ee116cdcefc-256.webp
+Automotolachaine.fr@SD,Automoto la chaine,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8bb0992b1a825b0c4ad215314f345a54be90bd3e35b5b36a38c6be0395de8494-256.webp
 Hungry.us@SD,Hungry,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d74b526751a71af1b901c9003f20bd3bbdd9c64bf73045e3d609a259e1487bf9-256.webp
 AmericanCrimeChannel.pl@Poland,American Crime Channel,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9682a4e5a6e65871d6f6c3f2b2d050d8193adf770299fb0ebf861a0539e08f9d-256.webp
 Golden.mx@Panregional,Golden,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1c252f3059ddbd66a1ff3e57ed22671bd2e665a20e8554909bb104cbba35ff13-256.webp
 DryBarComedyPlus.us@SD,Dry Bar Comedy+,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6aa64a8006d3511bea8eb5d64b35ebab74577afd321c368deba2b966df970667-256.webp
 VevoCountry.us@SD,Vevo Country,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45e921af864119ee4ca711f921472ba7354559164a7f33c620665ca5d9727cc9-256.webp
 CannesLerinsTV.fr@SD,Cannes Lerins TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3b04ff53a99941d4a35e0f6e33206ca5acd7a37d57e89586b4d3a8e5b656f178-256.webp
+News1st.in@SD,News 1st,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a3cc2802f7d89bce27ce8478ad5b8b9d00d09f84bbaf3a13c23e983cf6739bb6-256.webp
+DDIndia.in@SD,DD India,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/28ee9ef871f0417b16178d61da4f693c61da91768dc29dfcff9f27faae55d081-256.webp
+DMF.de@SD,DMF,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8a5decd748c7ff1eabe713966a44b951b218ff9fa16a9505c8f8dba2d3e3b32b-256.webp
 TimesNowNavbharat.in@SD,Times Now Navbharat,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dcf8ce3e15f4131bb1339e14cb03ff77639684e759ca0b8a7bcba989d7bdff84-256.webp
+OmanTV.om@SD,Oman TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8736e53418c740bd322c3bcefc260afc8c0c2fb202b8bbbed3b1c8ef72477f3a-256.webp
 TF1SeriesFilms.fr@SD,TF1 Series Films,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c5cb91689ad40f55456b08e21d4e66d5cb048d3a690e708574bde103cc9943f5-256.webp
 FoxBusinessNetwork.us@SD,Fox Business Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a7af4ffa6f69aad63bb6d0ca51980b3fa800d67e7a8799bb2e44aa3bbc6426fa-256.webp
 VICETV.us@SD,VICE TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7d1b1795a97414a88a056dec1bb224d362e9a667a444a3e55e54da93f9e948b9-256.webp
@@ -645,8 +691,10 @@ News18UttarPradeshUttarakhand.in@SD,News18 Uttar Pradesh Uttarakhand,https://qai
 CBSNewsLosAngeles.us@SD,CBS News Los Angeles,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/412cc0b02f40ad57f4184cbd421073b1a2a8acb3f8d948fbdb1186b35af20eb3.png
 FailArmy.us@Italy,FailArmy — Italy,
 GustoTV.ca@SD,Gusto TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/29cf8c05a2508ed454b5b2f7a660a4913e3c1a3d844a73801194ffc56732820b-256.webp
+NTVTelugu.in@SD,NTV Telugu,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8d38e90d7d006951c0d92ff86aa1ae5ae3a4f5b532c8357fe49bf50b675c4bbe-256.webp
 SNLVault.us@SD,SNL Vault,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/df0ef61d101916cb8a9be845866c8b89efd6b75aeed68374c9e1e40e288bcefa-256.webp
 Wonder.uk@SD,Wonder,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/82fe4f848a89678b9ef76bc6c000ff6d317ab09363f2211cac0d01fa98ddbf5f-256.webp
+ETVCinema.in@SD,ETV Cinema,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6f508a8544336becf6f226cbf623a882970bb0f75ff0bf7f5c0bd4b5b0bc1026-256.webp
 Mangas.fr@SD,Mangas,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bc9439494478b3d3304da06593f4c3b35c72bb3d896f841c200cde0431a3936d-256.webp
 ABCTVPlus.au@Sydney,ABC TV Plus,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b5f7b8b464dd9a4dfc58243a60a26549957b3d03585aef71adffdc63c6fd36b0-256.webp
 MysteryTV.us@UK,Mystery TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/633c35aeddc9784f6d9c9bfa99d60a0f62a02c141102237970f494fb58ee7ba0-256.webp
@@ -666,7 +714,9 @@ LEquipe.fr@SD,L&apos;Equipe,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/
 TopGear.uk@SD,Top Gear,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/16f7ac4f26633ab0b93213f128f677c2ed8175920a85d2bc986d38264da31aef-256.webp
 MidsomerMurders.us@SD,Midsomer Murders,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/01f15363c0b4cf593a1668696db3fe9802de122c4a0fba8b187035682aae2e49.png
 AfroLandTV.us@SD,AfroLandTV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0cc0d7a19d25b87ccc63de0574d5bdc91d8027a5e5b06f6a3fa5221285710c29-256.webp
+TV9Telugu.in@SD,TV9 Telugu,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/46bbd18d4e365a3d3ab0d47b073a7c00390bc18e2b050833a1c302c7b29509ea-256.webp
 ScrippsNews.us@SD,Scripps News,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d0251a6a07b260de185a7f5623c16d288093bc8c57d9f48cb589568171e7d92d-256.webp
+ETVPlus.in@SD,ETV Plus,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87fa28a5a67f83841076d4be4790de1a2b0b880e2aed90ccbd892e5f1140a664-256.webp
 TraceLatina.fr@SD,Trace Latina,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0961cf2b106d054bfb70e3e61e3c5557d33c77856c51864339e4d9e59a347fb0-256.webp
 RepublicBharat.in@SD,Republic Bharat,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a720e772a19cc44d732db4cdb1b54cbe432fa674c63fac49710ba3fa710b0ad-256.webp
 Franceinfo.fr@SD,Franceinfo,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f17d92a54cb09209e334bfe9cd31e0ac7fbcd3df96447b39d8db024c56bd98a-256.webp
@@ -680,8 +730,11 @@ TheWeatherChannel.us@SD,The Weather Channel,https://qaihytdxpdhftlewbrvd.supabas
 BBCTwo.uk@HD,BBC Two,
 CCTVStormMusic.cn@HD,CCTV-Storm Music,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7d4f900934155d81a97522167ccd9b38e623c24e2b719d44cb7cb0fda1f74ffa-256.webp
 ThePriceIsRightTheBarkerEra.us@SD,The Price Is Right: The Barker Era,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/17e8fc534c6f63f3fd1a3d320acb170ddb5182a6a8de28fb6886bf57b3865e23.png
+GoodNewsTV.in@SD,GoodNews TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/99c34f565d092e2c6093d6cc6f4ed4564e98b59a5368d6e3bf030cd4f80c05ef-256.webp
+f13e1b16-fa8f-40ca-9e28-0a0bff171d5e,GoodNews TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/99c34f565d092e2c6093d6cc6f4ed4564e98b59a5368d6e3bf030cd4f80c05ef-256.webp
 TheDesignNetwork.us@SD,The Design Network,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/33b129e3f3b08435014434aa68d82507c77a30508fb10b5d889b6d8b3bc3bcc3.png
 AajTak.in@SD,Aaj Tak,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/08921a9fe9ff760772ba54cd9c460c499a09d383935db07bf28fc65d0bb2a878-256.webp
+EpicBhojpuri.in@SD,Epic Bhojpuri,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fdae79ca8fcbe6ff1b5f88220be1763afe44cba08929b6ec9083a2ff4b3e5916-256.webp
 VevoRB.us@SD,Vevo R&amp;B,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d21563d2f1e724cabc8d7859dec303fbe62f19cc0d8b174487b622c5e0bbb01a-256.webp
 EspresoTV.ua@SD,Espreso TV,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c2b6649cd9cff351ec0d253efb280f8f5b83a18162c211dedbf373298022908e-256.webp
 StingrayDJAZZ.ca@SD,Stingray DJAZZ,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5bfbbbbe21d3e6084d1c4a89cf203b8ea282bb2a4a09515449c871b975eb2a0a-256.webp
@@ -695,6 +748,7 @@ France24.fr@English,France 24 — English,https://qaihytdxpdhftlewbrvd.supabase.
 f40d85c9-b3f9-4c39-b085-5118c1c1dfc6,France 24 — English,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp
 VOX.de@SD,VOX,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1099db52edce1a726a9fb9d659964ebc24227bb9d84fa2a24fcdf6ae6ddc96e7-256.webp
 PBS.us@East,PBS,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/662b402265af21bfb036a66500202d0e5c561877302028d5515d3f36f3c8e697-256.webp
+CCTVBilliards.cn@HD,CCTV-Billiards,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b0f7f589393037adfa7e51f0c235bf07d249d3cd0f444921eb75be8ed91486ba-256.webp
 Keshet12.il@SD,Keshet 12,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/16fc4f0d16cfc6eb56a87bb08340ddf83d9bdd27fc49daccc4e9364b098dfa7e-256.webp
 RACERInternational.pl@FAST,RACER International,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7832b33eada29981e9309946fcb4f587b4885419dcf1d8b8bdb4d518ab4593f1-256.webp
 Vevo2K.us@SD,Vevo 2K,https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b7bea484903b893f68c94f335d6b05a41a6a1252ba7c2b90aee4ea509d5ec613-256.webp
