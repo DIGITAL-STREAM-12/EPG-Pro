@@ -94,6 +94,7 @@
 0191,Soberanía TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0191.png
 0192,Puerto Montt TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0192.png
 0193,Radio Beethoven,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0193.png
+0194,Silver TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0201,Canal 24 Horas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0201.png
 0202,CNN Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0202.png
 0203,BíoBío TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0203.png
@@ -153,7 +154,6 @@
 0325,FMH Animotion,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0325.png
 0329,Fix y Foxi,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0329.png
 0401,TNT Sports Premium • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0401.png
-0402,TNT Sports Premium 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0402.png
 0403,TNT Sports • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png
 0404,TNT Sports Premium • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png
 0405,BeIN Sports Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0405.png
@@ -169,8 +169,7 @@
 0411,ESPN • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
 1411,ESPN • Argentina / Sur,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
 3411,ESPN • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-4411,ESPN • Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-5411,ESPN • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
+4411,ESPN • México / Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
 0412,ESPN 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
 1412,ESPN 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
 3412,ESPN 2 • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
@@ -193,6 +192,7 @@
 1418,ESPN Premium • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png
 0419,Claro Sports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0419.png
 0420,Claro Sports 2 • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0420.png
+1420,Claro Sports 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0420.png
 0421,CDO 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0421.png
 0422,CDO Premium • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0422.png
 0423,Adrenalina Sports Network • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0423.png
@@ -221,6 +221,7 @@
 0444,UFC • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0444.png
 0445,Tennis Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0445.png
 0446,Golf Channel • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0446.png
+1446,Golf Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0446.png
 0447,RedBull TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0447.png
 0448,DSports Básico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0448.png
 0449,DSports Premium,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0449.png
@@ -228,6 +229,13 @@
 0452,Fox Sports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
 0453,Fox Sports 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
 0454,Liga 1 • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0455,Movistar Deportes • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0456,América Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0457,PX Sports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0458,Tigo Sports • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0459,NFL Network • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0460,TVC Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+0461,TVC Deportes 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0501,Stingray IConcerts,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0501.png
 0502,MTV Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0502.png
 0503,Concert Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0503.png
@@ -266,6 +274,7 @@
 0542,TierraMia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0542.png
 0543,Music TOP,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0543.png
 0544,Video Rola,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0544.png
+0545,Trace Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0601,Discovery Home &amp; Health • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
 1601,Discovery Home &amp; Health • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
 2601,Discovery Home &amp; Health • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
@@ -350,7 +359,6 @@
 0708,TLC • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
 1708,TLC • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
 2708,TLC • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
-3708,TLC • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
 0709,Atlas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0709.png
 0710,¡Hola! TV • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0710.png
 1710,¡Hola! TV • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0710.png
@@ -432,7 +440,6 @@
 0840,Cinemax • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
 1840,Cinemax • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
 2840,Cinemax • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
-3840,Cinemax • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
 0841,Universal Cinema • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
 1841,Universal Cinema • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
 0842,Universal Crime • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0842.png
@@ -672,12 +679,3 @@ XXX6,Juicy • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastil
 XXX7,Penthouse • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX7.png
 XXX8,XTSY • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX8.png
 XXX9,Sexy Hot • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX9.png
-1420,Claro Sports 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0420.png
-1446,Golf Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0446.png
-0455,Movistar Deportes • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0456,América Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0457,PX Sports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0458,Tigo Sports • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0459,NFL Network • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0460,TVC Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0461,TVC Deportes 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
