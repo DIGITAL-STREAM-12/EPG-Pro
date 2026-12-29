@@ -274,9 +274,9 @@ Free Clasico,Free Clasico
 Filmex.mx@SD,Filmex
 FilmexClasico.mx@SD,Filmex Clasico
 Canela Clasicos,Canela Clasicos
-Fox Sports Norte,Fox Sports Norte
-Fox Sports 2 Norte,Fox Sports 2 Norte
-Fox Sports 3 Norte,Fox Sports 3 Norte
+Fox Sports Norte,Fox Sports Norte,https://logos.json.schedulesdirect.org/stationLogos/19af3dedb6175a15852f/GNLZZGG003ZBTKR.png_dark_360w_270h.png
+Fox Sports 2 Norte,Fox Sports 2 Norte,https://logos.json.schedulesdirect.org/stationLogos/19af3dedb6175a15852f/GNLZZGG003ZBTYE.png_dark_360w_270h.png
+Fox Sports 3 Norte,Fox Sports 3 Norte,https://logos.json.schedulesdirect.org/stationLogos/19af3dedb6175a15852f/GNLZZGG003ZBWGF.png_dark_360w_270h.png
 JustforLaughsGags.us@SD,Just for Laughs Gags
 Dreiko TV,Dreiko TV.ms
 Latino Kids Tv,Latino Kids.ms
