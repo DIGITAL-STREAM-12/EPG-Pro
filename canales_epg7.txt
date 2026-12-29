@@ -14,10 +14,12 @@ Animal Planet CR,Canal Animal Planet (Costa Rica),
 AXN CR,Canal AXN (Costa Rica),
 Cartoon Network,Canal Cartoon Network (Costa Rica),
 Cartoonito CR,Canal Cartoonito (Costa Rica),
+ComedyCentralLatinAmerica.us@Panregional,Comedy Central HD,https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png
 Comedy Central CR,Canal Comedy Central (Costa Rica),
 Discovery Ch CR,Canal Discovery Channel (Costa Rica),
 Discovery Ch Chile,Discovery Channel,
 Discovery H&amp;H CR,Canal Discovery Home &amp; Health (Costa Rica),
+InvestigationDiscoveryLatinAmerica.us@Panregional,Investigation Discovery HD,https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
 Discovery ID CR,Canal Investigation Discovery (Costa Rica),
 Discovery Kids CR,Canal Discovery Kids (Costa Rica),
 Disney Ch CR,Canal Disney Channel (Costa Rica),
@@ -140,7 +142,7 @@ Natgeo Mundo,NGMUNDO,
 Espn Deportes,ESPN Deportes HD,
 Fox Deportes,FOX Deportes HD,
 Fox Plus,Canal FOX Centroamérica,
-Caracol,Caracol,
+CaracolTV.co@SD,Caracol,https://i.imgur.com/WbfdJbk.png
 VTVPlus.uy@SD,VTV Plus HD,https://i.imgur.com/HndFaFP.png
 Cuéntame,Cuéntame cómo pasó,
 Free Clasico,FreeTV Clásico,
@@ -162,7 +164,6 @@ FoxDeportes.us@SD,Fox Deportes,https://upload.wikimedia.org/wikipedia/commons/th
 Espn Mexico,ESPN Mexico (214A),
 Disney Jr,Disney Junior Latin America - North,
 Disney Channel,Disney Latin America,
-Comedy Central,Comedy Central Latinoamérica,
 Cine Mexicano,Cine Mexicano,
 Cine Latino,Cinelatino Latin America,
 Cinecanal,Cinecanal,
@@ -174,12 +175,11 @@ Atres Series,Atres Series,
 Azteca 7,Azteca 7,
 3 de Guate,Canal 3 Guatemala,
 Canal 5 Mx,Canal 5 (XHGC) Mexico City, MX,
-Sony Ch,Canal Sony,
 Caracol Int.,Caracol TV Internacional,
 Claro Sports,Claro Sports,
 lifetime-latin-america/34307,Lifetime Latin America,
 E! Latin,E! Latin America - Andes,
-FX,FX Networks Latin America - COL,
+FX Lat,FX Networks Latin America - COL,
 HBO Family,HBO Family Panamericano - Spanish,
 HBO Plus,HBO Plus Latin Pan-Am,
 History 2,History 2 Latin America,
@@ -207,8 +207,9 @@ Galavision,Galavision HD,
 ComedyCentralLatinAmerica.us@Panregional,Comedy Central,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/215.png
 Volver,Volver,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/238.png
 Espn Arg,ESPN Argentina SD,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/621.png
-Paramount,Paramount Network HD,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1510.png
 DiscoveryWorld.us@LatinAmerica,Discovery World HD,https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1738.png
+Paramount,Paramount Network,
+Sony Ch,Sony,
 Novelas Caracol,Novelas Caracol,
 AzCinema.mx@SD,Az Cinema,https://i.imgur.com/B5UN7C8.png
 Europa,Europa Europa,

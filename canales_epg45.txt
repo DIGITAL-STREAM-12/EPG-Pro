@@ -1,19 +1,21 @@
 # Fuente: https://broadcastatlas.com/guide.xml
+AwakeningTV.in@SD,Awakening TV,https://cdn.broadcastatlas.com/logos/6c3f240131ca0eb9a6de5c7d076086d7c94f785616594f05c068ae2056a7b06f.webp
 UshuaiaTV.fr@SD,Ushuaia TV,https://cdn.broadcastatlas.com/logos/7e36f0c32285ae03a9ba52fc1a4c6bb683322f7c70a8a1ec3cf5ff317c610fc9.webp
-CCTV9.cn@SD,CCTV-9,https://i.imgur.com/3tivvMm.png
-AsianetMovies.in@SD,Asianet Movies,https://cdn.broadcastatlas.com/logos/66bdf90571caffd4472bf7997ae9e784d7eb2106d550abc4b87d52b63a20ba48.webp
+CCTV9.cn@SD,CCTV-9,https://cdn.broadcastatlas.com/logos/6d24bfd9c57620a7df85920d1a18ab9254e1308a69b7cb14bfb0e6e54dd3bad9.webp
 MoreThanSportsTV.de@SD,More Than Sports TV,https://cdn.broadcastatlas.com/logos/b8a11668473a12deca596fdbd8049123a055eb156e1bcfc25c8d19e8ee28aec8.png
-FIFAPlus.uk@French,FIFA+ — French,
+SankaraTV.in@SD,Sankara TV,https://cdn.broadcastatlas.com/logos/783ba803bb42482136f75060c168a0257e11b036715ef7065ccf0e3cac069669.webp
+FIFAPlus.uk@French,FIFA+ — French,https://cdn.broadcastatlas.com/logos/d6753aaa5c3c78e710a5b423c3bb37548e7478982f23fab8a797ef1b7acaba5d.webp
 AllWeddingsWEtv.us@SD,All Weddings WE tv,https://cdn.broadcastatlas.com/logos/ce403e0bfc3c48d1e58d7d4883377af390a681892c1ff5a7d28db83ef004a6b0.webp
 RTL.de@SD,RTL,https://cdn.broadcastatlas.com/logos/cae5234dbde746d76c2d1325c10027be87d4aef44801cb65bc2805b1603c32f5.webp
 Backstage.us@SD,Backstage,https://cdn.broadcastatlas.com/logos/e04136fe2523ec77b28d0753e043129293fe14f9679148eb34a3aca62d4c7257.webp
 RTS2.rs@SD,RTS 2,https://cdn.broadcastatlas.com/logos/d78748b3da60686b3b52b5c63183d27c637529bad144bfea033cfab7d753d0a3.webp
 CinePride.us@SD,CinePride,https://cdn.broadcastatlas.com/logos/90f8340dc68d4600d7136d2fc83f23f52415e326654994f85a57aca72ddbd76d.webp
-OANPlus.us@SD,OAN Plus,https://cdn.broadcastatlas.com/logos/706f797ff6171fe771934ed9d2677ae6eb73819b0e48fb5f0277e6bb53efddde.webp
+OANPlus.us@SD,OAN Plus,https://cdn.broadcastatlas.com/logos/1a34266e96d0f2ea57b357c6cf870278458d8bdfbf6906fb5dc328d703583fe0.webp
 EuronewsFrench.fr@SD,Euronews French,https://cdn.broadcastatlas.com/logos/d3ab2e381ba1c4f4e8b582954067723db49cc904a08de2dd165d696bf3fb3e6e.webp
 KidsFlix.us@SD,KidsFlix,https://cdn.broadcastatlas.com/logos/b0f18978ce9ed70e033814c0b1b5a66e0e6257829af5e3c9818e756ae7585aec.webp
 JaiMaharashtra.in@SD,Jai Maharashtra,https://cdn.broadcastatlas.com/logos/77d723f82c3565e8f0f6a78965d0de3a5af29ed083391f758bfa7747db1e0a3d.webp
 CGTN.cn@SD,CGTN,https://cdn.broadcastatlas.com/logos/7384d8080bf53b11b8568bf14ed7bffa49f25670d554a0e84bce6026e6ac9190.webp
+SharjahTV.ae@SD,Sharjah TV,https://cdn.broadcastatlas.com/logos/4d58647d4f013f5d4a220095c98364b797edacde5b3112955fd26fff2e7937f5.png
 CNNHeadlines.us@SD,CNN Headlines,https://cdn.broadcastatlas.com/logos/79a1c35be31c1e21e04532391c70a96cbf0258975413258cada28e7051f26345.webp
 NOWRock.uk@SD,NOW Rock,https://cdn.broadcastatlas.com/logos/d17d104f5d20b48f2fe0e91316fd285b717304f27babc31dabace148e5b9ce4b.webp
 Pitaara.in@SD,Pitaara,https://cdn.broadcastatlas.com/logos/500ecb9bb041851623e6c285174ea0d341fa115076c043943731311419e3c488.webp
@@ -28,9 +30,9 @@ B4UKadak.in@SD,B4U Kadak,https://cdn.broadcastatlas.com/logos/740942f4a77a49412e
 HauntTV.ca@SD,HauntTV,https://cdn.broadcastatlas.com/logos/af44aa657bfe7e46ff9d20864890acb191ca151fd6293d554baf51c0af3baf3d.webp
 TVI.pt@SD,TVI,https://cdn.broadcastatlas.com/logos/f4d6b5a0aa790ea30efa5dd3ec749b82fd8f34a306a7d91f3f58655727c1600c.webp
 LasEstrellasLatinAmerica.mx@SD,Las Estrellas Latin America,https://cdn.broadcastatlas.com/logos/b630322ab0d5970ea2bbc8f9f86cc03720e1f0a8fbc61c7baca3c6d998280e02.webp
-BBCNews.uk@NorthAmerica,BBC News — North America,
+BBCNews.uk@NorthAmerica,BBC News — North America,https://cdn.broadcastatlas.com/logos/a59d8d9d332064293e74e7231455bd49ee6e32e37554caf49b159f753057309c.webp
 CineFriki.es@SD,Cine Friki,https://cdn.broadcastatlas.com/logos/2ef4117ce6fe6b6eff1c0cc697e84aeb3ab6295eb449a4acbb45a9bbee10b87e.webp
-TNT.us@West,TNT — West,
+TNT.us@West,TNT — West,https://cdn.broadcastatlas.com/logos/2e3c11fbba5b4370513ba1316ca88ab69adf46bfe587a3c24c251e85017f835a.webp
 WipeoutXtra.us@SD,Wipeout Xtra,https://cdn.broadcastatlas.com/logos/95a3e136f3ffececa3ac420a01df14ee2afcba5a1e15f08013dfd577a9927a0c.webp
 KTO.fr@SD,KTO,https://cdn.broadcastatlas.com/logos/1d85715958b47b22b914cbb6748630ff4837a060802aa5c3ac5cd97760d76a7b.webp
 0d07a80b-f662-43bb-b85f-5d3001a3403a,KTO,https://cdn.broadcastatlas.com/logos/1d85715958b47b22b914cbb6748630ff4837a060802aa5c3ac5cd97760d76a7b.webp
@@ -42,7 +44,7 @@ CBSNewsPittsburgh.us@SD,CBS News Pittsburgh,https://cdn.broadcastatlas.com/logos
 CVRNews.in@SD,CVR News,https://cdn.broadcastatlas.com/logos/5f0843799dd44eccdbdb3c4d6588078f60839fde60929d7b2519d12241c3db9e.webp
 InWonder.nl@SD,InWonder,https://cdn.broadcastatlas.com/logos/a3dcdd97243b22260c528dda152e94db08d75a592bade450acb01005f0df3cef.webp
 NHRATV.us@SD,NHRA TV,https://cdn.broadcastatlas.com/logos/6b2a64b873d0711ff2a4e3dda99498920f2edda8ec91f8178935c9ba9d163a9f.webp
-ACISportTV.it@SD,ACI Sport TV,
+ACISportTV.it@SD,ACI Sport TV,https://cdn.broadcastatlas.com/logos/77db8c8b24b2c7b0e9e26d038655d0d4f51f8d8e3a60a9882beeb56635fa1657.webp
 MaverickBlackCinema.us@SD,Maverick Black Cinema,https://cdn.broadcastatlas.com/logos/a35f43e991d6841f96648dc6fc646cb4a28dd394b8e350a14b44b27fe476d226.webp
 CBSNewsColorado.us@SD,CBS News Colorado,https://cdn.broadcastatlas.com/logos/9e25b973268c5d0ad16a425119f6a57292dc208d2a65f30aa7d6d5020250de96.png
 DoctorWhoClassic.us@US,Doctor Who Classic,https://cdn.broadcastatlas.com/logos/22a003a0446ec1e0efd440598653e3bdc4eb374963bc1d3954b02d6a7e30641e.webp
@@ -53,26 +55,25 @@ PeppersTV.in@SD,Peppers TV,https://cdn.broadcastatlas.com/logos/40111f04f636ed5c
 AlwaysFunnyVideos.us@SD,Always Funny Videos,https://cdn.broadcastatlas.com/logos/1ecad334db443b2c2a6478afd41c5249058589fe45011a6057c783a3bafb4bd6.png
 AngerManagementChannel.us@SD,Anger Management Channel,https://cdn.broadcastatlas.com/logos/576898eaaf0641ae45c6eaf63e5377a91e968eaf98858b994ebaea6c2b839132.webp
 GalxyTV.us@SD,Galxy TV,https://cdn.broadcastatlas.com/logos/31080bec5ec653cbea932cc337a14826748ada101718b39af2a2ec562ba97557.webp
-TerraMaterWILD.de@German,Terra Mater WILD,https://cdn.broadcastatlas.com/logos/f9326e97e307dd4ce309ca82740144c8518462c0b6008a0f94873707714d1ee9.webp
+TerraMaterWILD.de@German,Terra Mater WILD,https://cdn.broadcastatlas.com/logos/d2feaad3d6780e4cd7fe0a853623ceb3166e1d791808a49180799fa6f60e0ec9.png
 AnimationPlus.us@SD,Animation+,https://cdn.broadcastatlas.com/logos/7e8fe2ba0f845b7c04c474564cfc4201c56c59615d9e34890090cb48637f22f4.webp
 TVPPolonia.pl@SD,TVP Polonia,https://cdn.broadcastatlas.com/logos/1ff55f334cb6a9b5eeab59ab3841cbec16038a9fd6ac71d5b6019ddb68d0cb9b.webp
 Revry.us@SD,Revry,https://cdn.broadcastatlas.com/logos/03daac3d040f3b0f3fc7401183686f98e127c6fe9941ba1f9c0a98ff7446f008.png
-BBCDrama.uk@US,BBC Drama — US,
+BBCDrama.uk@US,BBC Drama — US,https://cdn.broadcastatlas.com/logos/236c5b419c775b95cec10636d3d5c29c34d5692855c3ca83a326cf8c00e4ca52.png
 WildEarth.za@SD,WildEarth,https://cdn.broadcastatlas.com/logos/f1008810c8fd0ebf005a15e08a2b66ed567d1074f8730371493aaa302c6c20ec.webp
 StingrayAlternative.ca@SD,Stingray Alternative,https://cdn.broadcastatlas.com/logos/9d4cc82f1ebb3aa6950f4e1067ee51eef91f6dc7840a3c1c5395fe344ce0cdb2.webp
 SlopesTV.us@SD,Slopes TV,https://cdn.broadcastatlas.com/logos/7a1ca6478f7cbc0fcc521185be2a1570b8a5377d522b68008df2eff888a3e561.png
-DogtheBountyHunter.us@UK,Dog the Bounty Hunter — UK,
-OscarMoviesBhojpuri.in@SD,Oscar Movies Bhojpuri,https://cdn.broadcastatlas.com/logos/7e64b317a3d4fb0e70c512ad0586b2ce4c421f744b9f46eb84d30da62dba3e82.webp
+DogtheBountyHunter.us@UK,Dog the Bounty Hunter — UK,https://cdn.broadcastatlas.com/logos/53092caffa1677346be9f3791fdecb89564ec3413616e4276ad2f99135e574fb.webp
 FoxWeather.us@SD,Fox Weather,https://cdn.broadcastatlas.com/logos/4140682c49c67c7a485b47222a69199105977a9f3a09c737459d53b095f8a6f6.webp
 15da0347-785c-4c29-81b4-79a6b6a3a88f,Fox Weather,https://cdn.broadcastatlas.com/logos/4140682c49c67c7a485b47222a69199105977a9f3a09c737459d53b095f8a6f6.webp
 WeedsNurseJackie.us@SD,Weeds &amp; Nurse Jackie,https://cdn.broadcastatlas.com/logos/a3a7f2754b6a1681371981919298ac25bf3d7bc48ea310f06dc17a3bbecf75d0.webp
 CCTV1.cn@SD,CCTV-1,https://cdn.broadcastatlas.com/logos/6c849cf4e07f793aa19de7164c202785b8ef86d979308b92ba2bc9aca7bdb4f5.webp
 ColorsTamil.in@HD,Colors Tamil,https://cdn.broadcastatlas.com/logos/e54fdf470e8df5524f17c32f4eeae8fcbb38c1d6d7fa1381956813724dcf18a7.webp
 NBCNewsNOW.us@SD,NBC News NOW,https://cdn.broadcastatlas.com/logos/b763af001e2cecdfc9e2fba2008987395c221c44d692a597186b17b8c875278b.webp
-MTV.in@SD,MTV,https://cdn.broadcastatlas.com/logos/c8b039211acacb16bb920ddff9c105698c56a318e22f8bbd042fdecca5f4bfc5.svg
-PublicMovies.in@SD,Public Movies,https://cdn.broadcastatlas.com/logos/95506d2b1b7fc150c56bd805ae6ee0f9c0dcbf8fe5b534a00ee2f8b623d0f2dc.webp
+RTArabic.ru@SD,RT Arabic,https://cdn.broadcastatlas.com/logos/ca0152fe31da404e9816e24146891071e6073184db942e9a40e458b251eb7f23.webp
 Nickelodeon.fr@SD,Nickelodeon,https://cdn.broadcastatlas.com/logos/9bff2e9298cee7d7f2d62ebc5a56e27edc1e3aafc7eddf4b5a35aaf46293a8df.png
-ThePetCollective.us@UK,The Pet Collective — UK,
+ThePetCollective.us@UK,The Pet Collective — UK,https://cdn.broadcastatlas.com/logos/460b4e0e703930e0c22848b1f7ae91ad1904bb6545f8034576d7ffb1ae8053c3.png
+V6News.in@SD,V6 News,https://cdn.broadcastatlas.com/logos/ec32654cf913898803cec8866dbc074884698c9aee1d22e9253f1efbb5d8a989.webp
 ZeeOne.uk@UK,Zee One,https://cdn.broadcastatlas.com/logos/9363f51e214f3ef77132fd5a04682056b321a270474d359f9073ee4a32f61c63.webp
 DogtheBountyHunter.us@US,Dog the Bounty Hunter,https://cdn.broadcastatlas.com/logos/53092caffa1677346be9f3791fdecb89564ec3413616e4276ad2f99135e574fb.webp
 CineRomantico.us@SD,Cine Romantico,https://cdn.broadcastatlas.com/logos/1c76fc251a77d663fc0fb5bd501444a5a6f75774e53b4a9f39de69a5f2e18625.png
@@ -81,11 +82,12 @@ Channel4.uk@UK,Channel 4,https://cdn.broadcastatlas.com/logos/5aea124e0acc33f889
 PBSTravel.us@SD,PBS Travel,https://cdn.broadcastatlas.com/logos/92694b960e6cb128c5f76acc4c478f7ec191cc74883ab7631681c63552585a07.webp
 StingrayEasyListening.ca@SD,Stingray Easy Listening,https://cdn.broadcastatlas.com/logos/9d4cc82f1ebb3aa6950f4e1067ee51eef91f6dc7840a3c1c5395fe344ce0cdb2.webp
 ABPNews.in@SD,ABP News,https://cdn.broadcastatlas.com/logos/94e242e2d0fbb869527c1b90f573ac0024687c24d102c6b320d512ad509cd3a1.png
-KalaignarTV.in@SD,Kalaignar TV,https://cdn.broadcastatlas.com/logos/87dd479b7b5f5a0a5919943e2fc6ea78b6428df8ef99de5168ae8ec29271a2c6.webp
 CGTNSpanish.cn@SD,CGTN Spanish,https://cdn.broadcastatlas.com/logos/8fbe9e27698acadfa1dfd35592c55e554864b0677037d495f665d273352a8474.webp
+SanktPeterburg.ru@SD,Sankt-Peterburg,https://cdn.broadcastatlas.com/logos/eb3172facc098d4aaf144a1a220c9310247de9b4278a0925ea49126f8807bc36.webp
 FoxNewsChannel.us@SD,Fox News Channel,https://cdn.broadcastatlas.com/logos/f33b6f6838268f7874bd48324cc95940add0031ce13fab1c22174a5336c6f720.webp
-FailArmy.us@UK,FailArmy — UK,
+FailArmy.us@UK,FailArmy — UK,https://cdn.broadcastatlas.com/logos/4644f5dee6ee00999b7031c88c32dae0ad12820d9d0854fca1adf2863f5371c9.webp
 KissTV.ro@SD,Kiss TV,https://cdn.broadcastatlas.com/logos/f6279b9368417b0463a6f56e78085877f30259a14620402f42f7ca988f84eb7e.webp
+WION.in@SD,WION,https://cdn.broadcastatlas.com/logos/57b3df38c622fe12f9d4f3c1b96ab502f2e53cb765d68e6876b5150f07e8598e.webp
 CCTVStormTheater.cn@HD,CCTV-Storm Theater,https://cdn.broadcastatlas.com/logos/830936088fd7f9bac39b152910a7823c0b8b6506089b578afbddc3b73fc18f48.webp
 RealMadridTV.es@SD,Real Madrid TV,https://cdn.broadcastatlas.com/logos/a93e7915a6ac7c68b26709094fff73906ec0909d0fdbf51ee7c778b8d1ccce68.png
 StingrayTodaysKPop.ca@SD,Stingray Today&apos;s K-Pop,https://cdn.broadcastatlas.com/logos/c5c34eca142068f2ba1235b41f4b740ace9f202796c3f74ecb9d7e7ab05a7de1.webp
@@ -101,10 +103,11 @@ Caillou.fr@SD,Caillou,https://cdn.broadcastatlas.com/logos/b0fb846ec3e8e8933f075
 CCTV6.cn@SD,CCTV-6,https://cdn.broadcastatlas.com/logos/39f5ae2234e442f67fd3414a019fe496f8e64001082a6e1248216845ac60751b.webp
 IntoCrime.fr@SD,Into Crime,https://cdn.broadcastatlas.com/logos/1237a63919c92525adb1d569c2608ded171a587e743f68206fa337311588cbda.webp
 GritXtra.us@SD,Grit Xtra,https://cdn.broadcastatlas.com/logos/e3de5b7cdc183533f7fad7f72fb17a4dc3d7d17c2150e958ad8dbe8717887dae.webp
+IndiaTV.in@SD,India TV,https://cdn.broadcastatlas.com/logos/f6a5d024efeb58e205e612be69836660d4d584038c8740644cade35ed94ddf09.webp
 CineNanar.fr@SD,Cine Nanar,https://cdn.broadcastatlas.com/logos/ef61864a427114e31ebddb883ef21ff81c1378548aa9031d89de2fa49a11caa1.webp
 HGTV.nz@SD,HGTV,https://cdn.broadcastatlas.com/logos/c031537b99f2416602d567a79d3e836003f44e6b9805063755e63ab3fd177c20.webp
 Nosey.us@US,Nosey,https://cdn.broadcastatlas.com/logos/3b58f9eefd9f652ec580afda69986d608a326f9cb7c0b8bd375d89355c3469b6.webp
-CCTVWomensFashion.cn@SD,CCTV-Women&apos;s Fashion,
+CCTVWomensFashion.cn@SD,CCTV-Women&apos;s Fashion,https://cdn.broadcastatlas.com/logos/c73b524e21d9e6b60071f4c80a26c6ef32bb27e1067d9eb1523a6144651b856b.webp
 CCTVNostalgiaTheater.cn@HD,CCTV-Nostalgia Theater,https://cdn.broadcastatlas.com/logos/3508094996fe0c9ccf08ab348d9a13ddc471add8f2b1ba7cad6b77bc09291018.webp
 CBSSportsHQ.us@SD,CBS Sports HQ,https://cdn.broadcastatlas.com/logos/e3c9008e70f604ca9fec24df52977e6c0860faa19bf4e3f69e4750ad2609eaa6.png
 HareKrsnaTV.in@SD,Hare Krsna TV,https://cdn.broadcastatlas.com/logos/7a1c95662160f635fe78af45eae391d7498ef4694486153325bcd6b3db1bbf76.webp
@@ -113,12 +116,9 @@ DDMadhyaPradesh.in@SD,DD Madhya Pradesh,https://cdn.broadcastatlas.com/logos/3e7
 ABNAndhraJyoti.in@SD,ABN Andhra Jyoti,https://cdn.broadcastatlas.com/logos/3b980f24aedfc36f0341955ce1c4464cc5109c928be769b084871bab2b1905d2.webp
 UniversalCrime.us@East,Universal Crime,https://cdn.broadcastatlas.com/logos/cd5937a480d330c1bc9bee94386b47e83a77129ad61897e47fe95b5250c1c14e.webp
 DreamTurk.tr@SD,Dream Turk,https://cdn.broadcastatlas.com/logos/5b69667be7740909b6cf099f5018928c4192ac4e93d46a5b96dc0c6fc79ba69f.webp
-NDTV24x7.in@SD,NDTV 24x7,https://cdn.broadcastatlas.com/logos/5e6b65020abf187aed7166ff4e988f4376e3edc0d9f6df01cd26ee639d72254d.webp
 NHLNetwork.us@SD,NHL Network,https://cdn.broadcastatlas.com/logos/0ce4dd96b7efb96adb7d5569f5be3ea07b49a5e873ed78184945b3ced813e963.webp
 Globovision.ve@SD,Globovision,https://cdn.broadcastatlas.com/logos/fcf29795d160210557b046b6500e381934291f9aebb86a452616eb539d76db33.webp
 Sport1.de@SD,Sport1,https://cdn.broadcastatlas.com/logos/9329ffdeecd933a85ae9a3daf34dd8100e2447224867861bce3ef1aa8c7775fe.webp
-24Horas.es@SD,24 Horas,https://cdn.broadcastatlas.com/logos/e0f323f298f2a2a2c0ed29add8bf9c61a8aa33dd2e2caed8ef1819654d3bdea0.webp
-23d40180-5276-461d-aff6-dfae578b923d,24 Horas,https://cdn.broadcastatlas.com/logos/e0f323f298f2a2a2c0ed29add8bf9c61a8aa33dd2e2caed8ef1819654d3bdea0.webp
 StingrayTheSpa.ca@SD,Stingray The Spa,https://cdn.broadcastatlas.com/logos/79f81e0b71135baed71102d6bc16b3d192c7f0f05c6eacc343453d996af63a9d.webp
 2490438f-8597-4ff7-bd17-4430429dc7d6,Stingray The Spa,https://cdn.broadcastatlas.com/logos/79f81e0b71135baed71102d6bc16b3d192c7f0f05c6eacc343453d996af63a9d.webp
 ZeeSouthFlix.in@HD,Zee South Flix,https://cdn.broadcastatlas.com/logos/fc2635cd8f7eb8fd0c74be76fbf6b2aea4d2f8333f72516b0eb356fc6aaaea9d.webp
@@ -132,11 +132,10 @@ MegavisionCanal21.sv@SD,Megavision Canal 21,https://cdn.broadcastatlas.com/logos
 CampSpoopy.us@SD,Camp Spoopy,https://cdn.broadcastatlas.com/logos/a0c3d7da17e767a0c02c1b231003c3b465643e28b780704eb1ede72c6795b76d.webp
 StarMaaMovies.in@HD,Star Maa Movies,https://cdn.broadcastatlas.com/logos/f57a5b60707ce94b94afb99b557489d174d35e3a342f7ec32385f5fcc1560bce.webp
 NinjaKidzTV.us@SD,Ninja Kidz TV,https://cdn.broadcastatlas.com/logos/9acefe4163684ea22a7f4110d841c5f4f1074814e9660afee7ce2a6bf0fc07ee.webp
-News24.in@SD,News 24,https://cdn.broadcastatlas.com/logos/e4b1ba0c592e2e021567f6fec7b3f4562a93c6a8b0cb15bec7f8245735c5f3ab.webp
 TF1.fr@SD,TF1,https://cdn.broadcastatlas.com/logos/4bd414690ecb7e2c59651f9b2a96c7deaac0b1c7726fb377e3c037c39dad32d7.webp
 AccuWeatherNOW.us@SD,AccuWeather NOW,https://cdn.broadcastatlas.com/logos/1fb0b5bad20268d7d8eb6f7eb90be863ce60d21c2866eeec4792a61afbb5b187.webp
 BounceXL.us@SD,Bounce XL,https://cdn.broadcastatlas.com/logos/fb981578a5c8d0e1a82d6b1f41bb61bf6e38ed735ecfca8652c884f2403a43b6.webp
-DasErste.de@HD,Das Erste,
+DasErste.de@HD,Das Erste,https://cdn.broadcastatlas.com/logos/1561c679a6bae755a7fd9144f9d99c001cb21b2c3ce88b730d29c890008af340.webp
 RiffTrax.us@US,RiffTrax,https://cdn.broadcastatlas.com/logos/d6f9f9d5c2dd0d7ba2c1b459e48527b14221e0e5a81ed3ae1aa469abb16873a4.webp
 VevoRetroRock.us@SD,Vevo Retro Rock,https://cdn.broadcastatlas.com/logos/c9fee20e979a2b9c4ff5ce3c6af02f05a1a94dc320c9dd7965c98b269f115300.png
 WeatherSpy.us@SD,WeatherSpy,https://cdn.broadcastatlas.com/logos/ec110964ab62b5b56e99e28ae2a517acba80115dfa91cef096000fbbaee89b06.webp
@@ -146,18 +145,18 @@ QVC.us@SD,QVC,https://cdn.broadcastatlas.com/logos/a6efdfdc14e3fb0d9a8c5e9310798
 Syri.al@SD,Syri,https://cdn.broadcastatlas.com/logos/a067487849d36446faeade0115ae7a27f9bc641e25003689f85d9265dd2130ae.webp
 LATV.us@SD,LATV,https://cdn.broadcastatlas.com/logos/18e73740c0beb50bca12032e3fdcd3e80a0299705566b5069af6c0e8474046a6.webp
 AnimexHIDIVE.us@SD,Anime x HIDIVE,https://cdn.broadcastatlas.com/logos/287c0a409b7cbdbd60764c7de24ef383e84254f17e4cb036ecfc48c6c75001ac.webp
-RajNewsKannada.in@SD,Raj News Kannada,https://cdn.broadcastatlas.com/logos/9c755fc2f5c9e864ec60c0d1785390323e02eed6d884c2fdc129f787f171fc69.webp
 JudgeFaith.us@SD,Judge Faith,https://cdn.broadcastatlas.com/logos/e2a194fb850b2240c9f6abe931120ba5313a94b2263cb1d00381a481bfe563a1.webp
-MovieSphere.us@UK,MovieSphere — UK,
+MovieSphere.us@UK,MovieSphere — UK,https://cdn.broadcastatlas.com/logos/f803ec9085250c7d47b5ce4311d092d6ae20d2624a909089b6b060cb88b896cf.webp
 ALLBLKGems.us@SD,ALLBLK Gems,https://cdn.broadcastatlas.com/logos/b4de16eed241847aec032efb50d2dfb4fe2ddd265aaf1945301a7494e7b4f5ae.webp
 TrueCrimeNow.us@SD,True Crime Now,https://cdn.broadcastatlas.com/logos/b00217c64ceacb26fe5de82cc62a74fb67674a31ffec84c40f312f2309bfcdab.webp
 CinevaultWesterns.us@SD,Cinevault Westerns,https://cdn.broadcastatlas.com/logos/2cca2c1f3022ffe63b81d70995820a05d2f86f62ba41168c06a66e61fc358643.webp
+SaiTV.in@SD,Sai TV,https://cdn.broadcastatlas.com/logos/3feafa1f0af089ec294c04c0173440e480ec2956879745f2b7ce05f38c3d537c.webp
 AztecaInternacional.mx@SD,Azteca Internacional,https://cdn.broadcastatlas.com/logos/3f14e16dcff16638cbac0262170e702ba12a484b303fa62f5a478be5ab9a6d1a.webp
 AsianCrush.us@SD,AsianCrush,https://cdn.broadcastatlas.com/logos/0d5e9c20d324736190704d8257397ab2b1be9f7604cdac0b6e08af447f5deaae.webp
 ORF1.at@SD,ORF 1,https://cdn.broadcastatlas.com/logos/f128c1c094c6801493d286d19e37116c69a96a7c8f779f5edf59ebbffc92ac76.webp
-GoldminesMovies.in@SD,Goldmines Movies,https://cdn.broadcastatlas.com/logos/f2231518f013e7991beb64b63c5ae5fa92fe5d5acc68c97b447a245a9482bee4.webp
 ABCKids.au@Sydney,ABC Kids,https://cdn.broadcastatlas.com/logos/a3534561fdefe58288f953eb27381615544ff729bd93060ff9dcea0ddf341b60.webp
 6ter.fr@SD,6ter,https://cdn.broadcastatlas.com/logos/69b26f0526c1ae0dbbaeea26376f9834380b9257ef2de1db03684b44737c07ec.webp
+ABPAnanda.in@SD,ABP Ananda,https://cdn.broadcastatlas.com/logos/a6ac5e1ca1ecfbe9f725a94f1a0a5c6fba1c9a087337409f05d2ee8308b3111c.webp
 KalaignarSeithigal.in@SD,Kalaignar Seithigal,https://cdn.broadcastatlas.com/logos/22dab7ffa2cbacebe54753beb24a07021c4bcbf9b4673eafde15f54c39be545b.webp
 CCTVTheFirstTheater.cn@HD,CCTV-The First Theater,https://cdn.broadcastatlas.com/logos/ffa2c2379382715f5b49465798c7574168c0bed5ad50dee317ec04b0e6f7b6ed.webp
 Crime360.us@SD,Crime 360,https://cdn.broadcastatlas.com/logos/4e49d1eb01cb1aa04a33db39c70d8b13facd16ad235cf70dfd49af8a44f58903.webp
@@ -177,13 +176,14 @@ Channel44.au@SD,Channel 44,https://cdn.broadcastatlas.com/logos/8cc32270ce0fc741
 GMM25.th@SD,GMM 25,https://cdn.broadcastatlas.com/logos/954b24e70df0b7774d16f3f964e00693827eaa00bf0fba7372aadc36fb38e432.webp
 RTLZwee.lu@SD,RTL Zwee,https://cdn.broadcastatlas.com/logos/a205944f42ab86203e74479f6f2353d6b1b879586c3a1de0d128aa5ad480ca02.webp
 36ca1f44-06ef-4fbb-b094-4bfb81408605,RTL Zwee,https://cdn.broadcastatlas.com/logos/a205944f42ab86203e74479f6f2353d6b1b879586c3a1de0d128aa5ad480ca02.webp
-StoryTelevision.us@KPVMLD,Story Television — KPVM-LD,
+StoryTelevision.us@KPVMLD,Story Television — KPVM-LD,https://cdn.broadcastatlas.com/logos/8ba8cf150179c90a43f0047722a9bc0232bc0c1cc3700bf43d23725edd8ad12f.webp
 WaterBear.ch@SD,WaterBear,https://cdn.broadcastatlas.com/logos/12bb90ad1bf1f5e9cc2ca4f7e3aa041dc0da48eeb27eea21174ae9dc7588cc81.webp
 3sat.de@SD,3sat,https://cdn.broadcastatlas.com/logos/ea73ef9b7c1fe87cbae94b767b37c96a14e5af1108fabf059c85f5d81e91a907.webp
 Asianet.in@HD,Asianet,https://cdn.broadcastatlas.com/logos/49b53ff7af737b2757303491abab461f82c7defa9ce8cc8a5b0f91401768fe9f.webp
 MMATVcom.ru@SD,MMA-TV.com,https://cdn.broadcastatlas.com/logos/bd17a4d152566703738b1863aa2e3a68434a3aa053ce460416b6d1d5c4ff9837.webp
 MagellanTVNow.us@SD,MagellanTV Now,https://cdn.broadcastatlas.com/logos/f48129e12b5bc9b1cb1021173fbbd7db6b8a5557153a00fbbbed1a3afe6c6765.webp
-NatureTime.ca@ES,NatureTime — ES,
+NatureTime.ca@ES,NatureTime — ES,https://cdn.broadcastatlas.com/logos/aadfd6a53cb842f150aca9e5dce012197cf241e6a928d8f5f37161114494dff9.webp
+DDSaptagiri.in@SD,DD Saptagiri,https://cdn.broadcastatlas.com/logos/3db97a9ae9c74cebadb62820f86daafcf3f0045d67f657fa88681ff079404815.webp
 LoveNature.ca@SD,Love Nature,https://cdn.broadcastatlas.com/logos/1f42b1ef2f91265ae05cd69529f27e28b50d7ba4fc351089e237d87cc7888231.webp
 AzCorazon.mx@SD,Az Corazon,https://cdn.broadcastatlas.com/logos/406a0e75a4446089f849741ed730de2913b6f3a152e6bfc514298abd8d041ca3.png
 KIX.hk@SD,KIX,https://cdn.broadcastatlas.com/logos/d9e1a7a6c7145dc5e44108b7a4685e29fde7ee733c55789ce15f1afc35b170bc.webp
@@ -200,17 +200,18 @@ Vevo90s.us@SD,Vevo &apos;90s,https://cdn.broadcastatlas.com/logos/0f0e6fd870aa76
 PolimerNews.in@SD,Polimer News,https://cdn.broadcastatlas.com/logos/2d99e3d89b88b24a1db826e96bf97a75dd1a0d8e5e8ea25a72c4591111d7201a.webp
 MagicTV.ro@SD,Magic TV,https://cdn.broadcastatlas.com/logos/adde37db70025ad366e1215c7687ac1445d63ebd0ca6f595587ef8a348aa29dc.webp
 SRFernsehen.de@SD,SR Fernsehen,https://cdn.broadcastatlas.com/logos/af5c64b95dfb3906e271a934178f29cb5aae187f27213e4c6e92261551670868.webp
+UltimateTV.in@SD,Ultimate TV,https://cdn.broadcastatlas.com/logos/ddf0bddf560f903cfdd42b8e9d6b2b7c8c4833fd0b02132aae716987eb32d5de.webp
 RENTV.ru@SD,REN TV,https://cdn.broadcastatlas.com/logos/32704ba1aeb36d0a6d8d11b72e6f1228d49c2aff3dad7b1806abfe7b6c0138c2.webp
 BRFernsehen.de@Nord,BR Fernsehen,https://cdn.broadcastatlas.com/logos/6a4979ce60f50e8081940022a30ffeba960a942e068a16be4f6e9a285db18b82.webp
 4053345d-2b4d-459f-9722-bf4509ca1d2c,BR Fernsehen,https://cdn.broadcastatlas.com/logos/6a4979ce60f50e8081940022a30ffeba960a942e068a16be4f6e9a285db18b82.webp
 BritBoxMysteries.us@SD,BritBox Mysteries,https://cdn.broadcastatlas.com/logos/21a47f13c94fcb0fc349f106b859e179a44a9d1cdeee1ccbeecda32805a9b954.png
 DiscoveryChannel.it@SD,Discovery Channel,https://cdn.broadcastatlas.com/logos/bf37e5a76286d1db18d08c56a3ce9fb0a01de687431b75d9b4e654296393e6a7.webp
-BloombergTV.us@Europe,Bloomberg TV — Europe,
-40b679c1-6802-4580-a81a-9223bd85bcb8,Bloomberg TV — Europe,
+BloombergTV.us@Europe,Bloomberg TV — Europe,https://cdn.broadcastatlas.com/logos/4de78c3f2c43bb610dfa95eb84a10f6a212c5a807b1c00f3a870482d452fa639.webp
+40b679c1-6802-4580-a81a-9223bd85bcb8,Bloomberg TV — Europe,https://cdn.broadcastatlas.com/logos/4de78c3f2c43bb610dfa95eb84a10f6a212c5a807b1c00f3a870482d452fa639.webp
 DealorNoDeal.us@SD,Deal or No Deal,https://cdn.broadcastatlas.com/logos/5fafc701df62c8e3558d76fa9e202bb8c8704ee16048a1a9253bb726c6b44fe1.webp
 LoneStar.us@SD,Lone Star,https://cdn.broadcastatlas.com/logos/e98c902ecfd6084608d042b0961f2db44aa21426deaddd3a83fece8eb87c1366.png
 BBCFood.us@SD,BBC Food,https://cdn.broadcastatlas.com/logos/00b85d4e220aec977e9788435f710873cea0ca3b31703c1869caa702adc24ed2.png
-Rete4.it@HD,Rete 4,
+Rete4.it@HD,Rete 4,https://cdn.broadcastatlas.com/logos/65d4d091a62377462dead006f10707bf14f367ca9efb8426c9c58b61fccd83db.webp
 AaseervathamTV.in@SD,Aaseervatham TV,https://cdn.broadcastatlas.com/logos/6de4b96ff77cc967cfef5668bf8d60bd552747a31fe57a198c4a6aaf6bc3d9bd.png
 Action.fr@SD,Action,https://cdn.broadcastatlas.com/logos/cf5c48aa3662d209a967ca55fea2d87187815b54e8652fb59f5c3b5ea6720dc5.webp
 Rush.nz@SD,Rush,https://cdn.broadcastatlas.com/logos/c7d657d911f6fd694b010d07bfbfa13b05541d6aef000f3940618d42ebb1218c.webp
@@ -235,12 +236,13 @@ CCTVGolfTennis.cn@HD,CCTV-Golf &amp; Tennis,https://cdn.broadcastatlas.com/logos
 TraceUrban.fr@SD,Trace Urban,https://cdn.broadcastatlas.com/logos/291a038f5bf8b54ad1d64232ceafffddf6adb4b1d6f8f99e644964f9acc2f864.webp
 NBCSportsNOW.us@SD,NBC Sports NOW,https://cdn.broadcastatlas.com/logos/6c3d2c05071925f3baf2a55174941d618ca531b524d3bdbb8924a75737e9466e.webp
 Giallo.it@SD,Giallo,https://cdn.broadcastatlas.com/logos/efa4dd0b2c2dd06257d5f68b13f936645fc20a3adf1a5f9bbb2041b270ae2f32.webp
-News18Kannada.in@SD,News18 Kannada,https://cdn.broadcastatlas.com/logos/75f3c2ea31aed0befdf8b90ed386dad1dae62c1de7c7728e5db6710bda993533.webp
 Nitro.de@SD,Nitro,https://cdn.broadcastatlas.com/logos/5e452366ac775726e91cf044b882f4fbe7df9ce12429e871b823172dbd81fb74.webp
 CCTV3.cn@SD,CCTV-3,https://cdn.broadcastatlas.com/logos/312d49a69265578afef32688e4316137dfd4bd5cc72dc321272fadad81cf4919.webp
+B4UBhojpuri.in@SD,B4U Bhojpuri,https://cdn.broadcastatlas.com/logos/fcc54021e84d2ecc14bda379a3066b543ee74d02d71f1b8a2f4cb686403c6cc6.webp
 CBSNewsBaltimore.us@SD,CBS News Baltimore,https://cdn.broadcastatlas.com/logos/5ee4dc2d3d259e761432e4c0b997502a7ac3f915c45baf1171bbade9add7d2f9.png
 RecordNews.br@SD,Record News,https://cdn.broadcastatlas.com/logos/562899dbf534611149c0e512eed8ed71e66508f2f0a6f79ef19f10b5c57d355a.webp
 CarsTV.us@SD,Cars.TV,https://cdn.broadcastatlas.com/logos/3f8e2f68a75524f0fa0f6eddf1cbb8369dbb50b35e9c69e7f9bdf710da7297c0.png
+Gulli.fr@SD,Gulli,https://cdn.broadcastatlas.com/logos/128a4e0af66bf3ea24252496fc66df0a6adb8eeec7b7b97f995a5eb9021e495e.webp
 Unbeaten.us@SD,Unbeaten,https://cdn.broadcastatlas.com/logos/4d9bbc415597d49285ed25584340f0a0d6e07a34c7ceb53a4f2f88d415b0b205.webp
 Clarity4K.us@SD,Clarity 4K,https://cdn.broadcastatlas.com/logos/bd9f255751fe5eb5caf7076aa9bc2e8971c45daab44bb89fe998236296b35ac8.webp
 Cinevault80s.us@SD,Cinevault 80s,https://cdn.broadcastatlas.com/logos/f73d9103759f1ecffbe537454542a7a6f08ce79b5d3322763109ba61031671c1.webp
@@ -253,7 +255,7 @@ Now80s.uk@SD,Now 80s,https://cdn.broadcastatlas.com/logos/172f4e88ce4158c04752d2
 SportitaliaSolocalcio.it@SD,Sportitalia Solocalcio,https://cdn.broadcastatlas.com/logos/ea56206e871c4080e9b210cf0cc44a4fd188a25ff6403931139c2791349be839.webp
 JovemPanNews.br@SD,Jovem Pan News,https://cdn.broadcastatlas.com/logos/eb3939587c45be61c102dea2ef3516f03038530cb1359a64c4f970837d36411b.webp
 Prodvizhenie.ru@SD,Prodvizhenie,https://cdn.broadcastatlas.com/logos/5832c8ec51c92af672e11ebbf78203f0742162e435a31d0722f0a891b62fe43c.webp
-RevandRoll.us@SD,Rev and Roll,
+RevandRoll.us@SD,Rev and Roll,https://cdn.broadcastatlas.com/logos/16c38f0153e8f2d4e794817b39a43ff6e054eb4e1d6e8843f952c23888781507.webp
 StingrayHitList.ca@SD,Stingray Hit List,https://cdn.broadcastatlas.com/logos/94ffca93f855cb1b3b1303c051e79951ad0120eb8f1bb1e1366e92815fe9d63c.webp
 53ef5cea-352e-4342-93d0-0103f77f40b2,Stingray Hit List,https://cdn.broadcastatlas.com/logos/94ffca93f855cb1b3b1303c051e79951ad0120eb8f1bb1e1366e92815fe9d63c.webp
 TinyPop.uk@SD,Tiny Pop,https://cdn.broadcastatlas.com/logos/4387ab56ff388b0f50c2e51c2b917b496eb37c98af9dd4d907231f5bee452c20.webp
@@ -263,7 +265,7 @@ KartoonChannel.us@SD,Kartoon Channel!,https://cdn.broadcastatlas.com/logos/bba16
 Nickelodeon.au@SD,Nickelodeon,https://cdn.broadcastatlas.com/logos/9bff2e9298cee7d7f2d62ebc5a56e27edc1e3aafc7eddf4b5a35aaf46293a8df.png
 PopUp.uk@SD,Pop Up,https://cdn.broadcastatlas.com/logos/dd42177bb021824a022c71aec82356aa44b8d77a0a8ad92178729c230e201b53.png
 RuntimeEspanol.us@SD,Runtime Espanol,https://cdn.broadcastatlas.com/logos/f2909be40ccfb077945c97070c942498ff562996d565bf896b584fd573588996.webp
-ABCTV.au@QLD,ABC TV — QLD,
+ABCTV.au@QLD,ABC TV — QLD,https://cdn.broadcastatlas.com/logos/3eb8cc4d72a7fc9a4f7f641b0df3e74ae860020f81e829468badbdc4405998ad.webp
 NFLChannel.us@SD,NFL Channel,https://cdn.broadcastatlas.com/logos/3653e574d2fe380611ba98f804496eb1a1d034c7e9b01b4197676e51155b50bd.webp
 CBSNewsDetroit.us@SD,CBS News Detroit,https://cdn.broadcastatlas.com/logos/987968adc0c74d28bf5aeb78fcb51ae92b423b016ede5611d65d8593c528b6fb.webp
 ZeeKannada.in@HD,Zee Kannada,https://cdn.broadcastatlas.com/logos/193889f48bd59a8ee397ca113f8db1873997020e51480b72ee133bf893ce7c6d.webp
@@ -272,9 +274,10 @@ Filmex.mx@SD,Filmex,https://cdn.broadcastatlas.com/logos/7a25ba6df3ff0d35af3b27c
 Degrassi.us@US,Degrassi,https://cdn.broadcastatlas.com/logos/6aee8eddd3e22a62da1c2c5236cf73964f38abe512ed25cb7e5805a8de7faf53.png
 CNN.us@SD,CNN,https://cdn.broadcastatlas.com/logos/5ff3834399baab74b7b7cbb3417c3929cb627ccae532feb1bbe04e5b50f3152e.webp
 CBSNewsSacramento.us@SD,CBS News Sacramento,https://cdn.broadcastatlas.com/logos/82668f554c7d9e66ff909d8500aaa45ed82123f219d336723748d2dcd6ad4955.webp
-NatureTime.ca@France,NatureTime — France,
+NatureTime.ca@France,NatureTime — France,https://cdn.broadcastatlas.com/logos/9706836e4acc2470129a25ad7c9aaf08b59008af695c7ddad0db87efed775e60.webp
 LawCrime.us@SD,Law &amp; Crime,https://cdn.broadcastatlas.com/logos/b4d92e0273067b5455e55825c315a96761c3d88eeba71caae2141365aa0ff8c3.webp
 HellsKitchen.us@UK,Hell&apos;s Kitchen,https://cdn.broadcastatlas.com/logos/64a9150a4767d276abb89d6cc3af8dcd3718fd222ea21ca9e3bd3ab9625092e1.png
+KairaliWe.in@SD,Kairali We,https://cdn.broadcastatlas.com/logos/c9980973590752303c54359e370e5ab1cebd43bfa5078f91588e533a4ca5ef18.webp
 AllRealitybyWEtv.us@SD,All Reality by WE tv,https://cdn.broadcastatlas.com/logos/60695939d7a0cbc6ac1c78e45d4b74a3079a1e9cc3268c0436fd7387e28963c9.webp
 CheddarNews.us@SD,Cheddar News,https://cdn.broadcastatlas.com/logos/21cf9a041a747832c830454fa180bfd6f41d5ccf6c0809eb8633f42f0d53fc67.webp
 58dfbcee-422b-429a-a114-aa44bc03fcdd,Cheddar News,https://cdn.broadcastatlas.com/logos/21cf9a041a747832c830454fa180bfd6f41d5ccf6c0809eb8633f42f0d53fc67.webp
@@ -282,12 +285,14 @@ ToonGoggles.us@SD,ToonGoggles,https://cdn.broadcastatlas.com/logos/86ecc96f04702
 AllTimeMovies.in@SD,All Time Movies,https://cdn.broadcastatlas.com/logos/87ace5b65863bc8a9784250a58511357aecde6a4e6cf1a694a71a948c892d355.webp
 CourtTV.us@SD,Court TV,https://cdn.broadcastatlas.com/logos/8d6d4c9c4d5cf11ae8606620fc376c5f69530512bc8e2395073af9efea38ec27.webp
 HerSphere.us@SD,HerSphere,https://cdn.broadcastatlas.com/logos/5954216cff531c76cb5679d928c464fecc5bfbe725e4cb93563e1bd10712145b.webp
-TV9Bharatvarsh.in@SD,TV9 Bharatvarsh,https://cdn.broadcastatlas.com/logos/5c4fe24eb91f91edbf88091a06e0cd9994b114b27e7ff6c7e949733212059fdc.webp
+NewsX.in@SD,NewsX,https://cdn.broadcastatlas.com/logos/bcbc344e4beed15b5209d2cc227801e3a4fc48258bf2cd32ec6b51a1720b35b3.webp
 TNT.us@East,TNT,https://cdn.broadcastatlas.com/logos/2e3c11fbba5b4370513ba1316ca88ab69adf46bfe587a3c24c251e85017f835a.webp
-LovePets.ca@US,Love Pets,https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png
+LovePets.ca@US,Love Pets,https://cdn.broadcastatlas.com/logos/12cd1071169af7c989011b342974a3bd872cfed41ec61630748cfe0ac7e98393.png
 ScienceVieTV.fr@SD,Science &amp; Vie TV,https://cdn.broadcastatlas.com/logos/329f119f60d13b6af2de177112a74ea450409195b7be9d43e7af1443d7058d1e.webp
 TraceSportStars.fr@HD,Trace Sport Stars,https://cdn.broadcastatlas.com/logos/f939750973034a1bfb6ef78b13bf0468773b439e0294f7c005c72928b4e6737b.webp
+RadioBremenFernsehen.de@SD,Radio Bremen Fernsehen,https://cdn.broadcastatlas.com/logos/274bd3418bfaca3b40d068c4f8f49820fba3fc8dc339f451548a8fa03d64e01b.png
 HSEExtra.de@SD,HSE Extra,https://cdn.broadcastatlas.com/logos/88f63355c145190ae1db9f2577ff869500d0ee212a3c5f7a5a65bd1e1b975c12.webp
+PTCPunjabiGold.in@SD,PTC Punjabi Gold,https://cdn.broadcastatlas.com/logos/96a4d2ea4e3e213dc8d3e4b6a43e3065aa5d9ce268fd895e6469ff872ba2178a.webp
 TheWalkingDeadUniverse.us@SD,The Walking Dead Universe,https://cdn.broadcastatlas.com/logos/72a9be321c41cf58d18538267cb0b951cdf7f67549fbdaccf2a49862ba6ffcfa.webp
 i24NEWSEnglishWorld.il@SD,i24NEWS English World,https://cdn.broadcastatlas.com/logos/ef98e72fe46d2e44dddbc177c25ce2c8a2dd9defdee88b0d953115cd5c45a9f7.webp
 5d60534f-cca5-4bec-9c6d-4ae7882965d4,i24NEWS English World,https://cdn.broadcastatlas.com/logos/ef98e72fe46d2e44dddbc177c25ce2c8a2dd9defdee88b0d953115cd5c45a9f7.webp
@@ -296,19 +301,17 @@ Pac12Insider.us@SD,Pac-12 Insider,https://cdn.broadcastatlas.com/logos/2e09d90b6
 LCP.fr@SD,LCP,https://cdn.broadcastatlas.com/logos/6609e1354d9eaeb17c3ca6afcbd966edc624ee307958d21b2b3ad28d730256b5.webp
 TVBSAsia.tw@SD,TVBS-Asia,https://cdn.broadcastatlas.com/logos/75e96ccae065afa24690c426a066655ad9537ab899aff62f0a3db38075610d96.png
 OuterSphere.us@SD,OuterSphere,https://cdn.broadcastatlas.com/logos/fd5fab378df1aeeff23fb63a9cb27e4cb5a807bf262b7394bfc4bd0a14bf2c8d.webp
-CartoonNetwork.us@East,Cartoon Network,https://cdn.broadcastatlas.com/logos/c5ad8e85979caeec8f0dc82fe3d411d0d49d42fda198c029e260888ea90bae7c.webp
+CartoonNetwork.us@East,Cartoon Network,https://cdn.broadcastatlas.com/logos/dc52438c10aa48c951d52b76c197aef3ff52d7f320ef6e1f5ed45832bdec0799.webp
 QelloConcertsbyStingray.ca@SD,Qello Concerts by Stingray,https://cdn.broadcastatlas.com/logos/2913fd586b21e2640348de3ef4c87dce55436b3b94beaf63af8c56887c6eece8.webp
 AnhuiTV.cn@SD,Anhui TV,https://cdn.broadcastatlas.com/logos/c8d39f8d1aed068cd8ecdd33c8ab2237dfaa1bd0bef33fb1e0e330614119218c.webp
 NTN24.co@SD,NTN24,https://cdn.broadcastatlas.com/logos/5f17c55327ebd66d75f51359747dd91e6a7deebc1993dd2c9a47f3ab7ac81f70.webp
 ZeeDilSe.in@HD,Zee Dil Se,https://cdn.broadcastatlas.com/logos/40d13d7e09e11cbe12b7dd59d8c53c2357447b63457caf1a32247f13baaf28cb.webp
-LietuvosRytasTV.lt@SD,Lietuvos Rytas TV,https://cdn.broadcastatlas.com/logos/ab17a515cec060b0c8cca75e3079296a1672b6366ed8d5da9ebb72dcce6d006e.webp
-FaktMarathi.in@SD,Fakt Marathi,https://cdn.broadcastatlas.com/logos/8cbaec3f0590095881e6a31cf3b9235dd83f5e00c304a8ba12abcf5ee761083f.webp
 HSETrend.de@SD,HSE Trend,https://cdn.broadcastatlas.com/logos/89b9d4ab17528b7f09e81dc76b365ad9d580807c4a0e1dde13feff2cd0027fa2.webp
-DW.de@Espanol,DW — Espanol,
+DW.de@Espanol,DW — Espanol,https://cdn.broadcastatlas.com/logos/46c0fa8ed7dd5cbba83bd4680521131687aff6b258860e44654a8115f8e3d264.webp
 CMCTV.hr@SD,CMC TV,https://cdn.broadcastatlas.com/logos/6494f4a15e73fc8abbe6863d5b6a86c70650485ac2e5fcd739cc4dec8bb77f5b.webp
-StrongmanChampionsLeague.uk@SD,Strongman Champions League,https://cdn.broadcastatlas.com/logos/0b8677ef1ab1c242e23ff3f562ad7c2ca5acabd501b7bc9f26f27209423f7bc1.webp
+StrongmanChampionsLeague.uk@SD,Strongman Champions League,https://cdn.broadcastatlas.com/logos/ee55f098722097704430288fac2c603561012482faeba4baf5639f26559cb922.webp
 MeTV.us@SD,MeTV,https://cdn.broadcastatlas.com/logos/c3c23b876fd71df40f9fbc8a991cc2f8b737ca0b120a8fabd2401073e306ce05.webp
-MrBeanAnimated.uk@ES,Mr Bean Animated — ES,
+MrBeanAnimated.uk@ES,Mr Bean Animated — ES,https://cdn.broadcastatlas.com/logos/87295933601c2472864a4ac3a7b907bf062e3fdd1cdb25c3f24397856be44b5f.webp
 Naruto.us@US,Naruto,https://cdn.broadcastatlas.com/logos/77f858b62c7f211d118cbdfcd3cf3f62642866396d387c8903f5009916b04624.webp
 CBSNewsNewYork.us@SD,CBS News New York,https://cdn.broadcastatlas.com/logos/cc78a45d0364935a5b5a720a2e2d1156add2b80b540b77b50813014d19562b67.png
 BratTV.us@SD,Brat TV,https://cdn.broadcastatlas.com/logos/5eba62c6dfc98357a5e938db8cad8f2b199dc384aadaaa1bd2f7739fa5c64438.webp
@@ -325,17 +328,19 @@ Bravo.nz@SD,Bravo,https://cdn.broadcastatlas.com/logos/277fd03f8277e0f33986e628a
 7SMusic.in@SD,7S Music,https://cdn.broadcastatlas.com/logos/a2ee85b6993df22e493f2a4e9d0249ea23c500955cfce67e47859fa0f419184f.webp
 RTS1.ch@SD,RTS 1,https://cdn.broadcastatlas.com/logos/59a7d5e894252e5db15a8888ac9450a188e382609f1c9f07e66142ea42917307.png
 ORFSportPlus.at@SD,ORF Sport+,https://cdn.broadcastatlas.com/logos/c1e9bd4871cdf6900ed37b6753d4b3d4af4cf349ee8c2fca0f573c254dc0a9b0.webp
+News7Tamil.in@SD,News 7 Tamil,https://cdn.broadcastatlas.com/logos/a88760110fa155b17ad79fa634843bc27d5c77a843964d5b63913d9d03a6c02b.webp
 HomesUnderHammer.us@UK,Homes Under Hammer,https://cdn.broadcastatlas.com/logos/5b545007162c1fe06b14bd12ad4905932f50f64f886d092e390cc056138f7b74.png
 ParliamentTV.nz@SD,Parliament TV,https://cdn.broadcastatlas.com/logos/ce100c6612dcd24ee9b382d6447012d5600449f2acd0bd20e121f2dd2db1bf05.webp
 eden.nz@SD,eden,https://cdn.broadcastatlas.com/logos/1f857e9b1b1810cee8a78abdf40b2e94880cef3f3ac6a4efc7881fe2ad163fde.webp
 CCTV12.cn@SD,CCTV-12,https://cdn.broadcastatlas.com/logos/64b52a4eb5f6462c1297228441c4c57ea58d565718c5eb629ecd5c0ef6580a22.webp
 HistoryHit.uk@SD,History Hit,https://cdn.broadcastatlas.com/logos/6569da6a60024d8524ede2dee6297e610767b1dc65e9152890ceeac6b99f3687.webp
+ETNow.in@SD,ET Now,https://cdn.broadcastatlas.com/logos/c7379640233bc73ab6049b3d8d228909f8bc026e3da57aec3ad47cbe5d5d8f64.webp
 CNA.sg@SD,CNA,https://cdn.broadcastatlas.com/logos/22c0ff316af051eb71f6e28d55f1198bbd885bee6f7d6b3acec5a2f662070f0f.webp
-BloombergOriginals.us@SD,Bloomberg Originals — SD,
+BloombergOriginals.us@SD,Bloomberg Originals — SD,https://cdn.broadcastatlas.com/logos/aa0a4d86f1351c373d1dbb4ebe2576f0a3eb6be9b5d9a220489c8991386170b2.webp
 Firstlight.nz@SD,Firstlight,https://cdn.broadcastatlas.com/logos/c3d4534ed3c74ab19fc91cac96983f4a354955d04d4cfe7379e5e76cd4e95ff6.webp
 LoveThyNeighbor.us@SD,Love Thy Neighbor,https://cdn.broadcastatlas.com/logos/1ed3db3fb55350bd35b77f98ac3ee7bf0aa6e06f2cc118410f7fd953cd8620fd.webp
 France4.fr@SD,France 4,https://cdn.broadcastatlas.com/logos/f1deeee57f42113757e840e7c6009e0458fbcb6ac9b9fdb3726134fb52ba6316.webp
-ZeeCinema.in@HD,Zee Cinema,
+ZeeCinema.in@HD,Zee Cinema,https://cdn.broadcastatlas.com/logos/22b916d657ee2023a390a625b6644b56e82ddff841f80b0adb22d8f1d2c4b380.webp
 FrightFlix.us@SD,FrightFlix,https://cdn.broadcastatlas.com/logos/e6600d5a29faca37a8bb1070308edd61c6446ebe7e3b030af0d5dea38ee255fd.webp
 VolksmusikTV.de@SD,Volksmusik TV,https://cdn.broadcastatlas.com/logos/7b239333b58229d344a25568c539ab5b7a92dbc1499352aa5504089271b51b0e.png
 LatestTV.uk@SD,Latest TV,https://cdn.broadcastatlas.com/logos/3bc1ccf5ed382b9e63da36eb78f7ee32f19dcb36a217c7e98003709a4343a86d.webp
@@ -349,12 +354,11 @@ EstrellaNews.us@SD,Estrella News,https://cdn.broadcastatlas.com/logos/e8527de36f
 ETVTelugu.in@HD,ETV Telugu,https://cdn.broadcastatlas.com/logos/a925ba9d7a079e8bf882dd323dca17c37c74ed0f8c02972d4cb645491b53fe61.webp
 RetroCrush.us@SD,RetroCrush,https://cdn.broadcastatlas.com/logos/f26fc1242eb94e31eb28f9b69557a0528ee609a396ddcde920f15ccbbe78eeca.webp
 Survivor.us@SD,Survivor,https://cdn.broadcastatlas.com/logos/fca8b6824598fce91ed153f982f9a10b5cd8d149b46c397f40f4992d718c2904.webp
-ManoranjanTV.in@SD,Manoranjan TV,https://cdn.broadcastatlas.com/logos/2ad65a5f8aa40ba7090661887151a57c55dc48e41d68de15958b4c48caf30b14.webp
 NewsmaxTV.us@SD,Newsmax TV,https://cdn.broadcastatlas.com/logos/715f09a7a3bce7d5d2aaef415d686ccb9559f90bd9141589b9ce6bca97cb366a.webp
 ITVDeportes.mx@SD,ITV Deportes,https://cdn.broadcastatlas.com/logos/47ab67ca02b7e39ec47cfa094bf4ee5a95090b5dbb3e25098ebf5d74c84dc6e2.png
-MovieBox.mn@SD,MovieBox,https://cdn.broadcastatlas.com/logos/3354cabfc7743f15be6164d5375612b3036fc475e01acc35567d8d53fd5f3299.webp
-StoryTelevision.us@WCIUTV,Story Television — WCIU-TV,
-ASpor.tr@SD,A Spor,
+MovieBox.mn@SD,MovieBox,https://cdn.broadcastatlas.com/logos/282a567f5243667de29ccd776d47ee5a0554e8a82eff937191a855807b2b4474.png
+StoryTelevision.us@WCIUTV,Story Television — WCIU-TV,https://cdn.broadcastatlas.com/logos/bc5cf17fa844c0df67e2f7df25539f3d4503e3e39523679c099e69196883810d.webp
+ASpor.tr@SD,A Spor,https://cdn.broadcastatlas.com/logos/52785a6d2143795e0112325094994e7c09cdd2e49188bf3a028a87c897be3fde.png
 MilenioTelevision.mx@SD,Milenio Television,https://cdn.broadcastatlas.com/logos/f22af8bcfe8ce309291d9fb90b9cacbb74706bd5b56443456d8f3cbd0552ef31.webp
 ZeeBharat.in@SD,Zee Bharat,https://cdn.broadcastatlas.com/logos/233f49f94424b2d024e1f77772d005da088868c11cafc86e5a7df6187123971a.webp
 ESPN8TheOcho.us@ESPN8TheOchoHD,ESPN8: The Ocho,https://cdn.broadcastatlas.com/logos/a27ddda82aec6d3540fa213d5b5cdd3f68b5019ee19e6448886f2d157c1e2939.webp
@@ -371,7 +375,7 @@ Soyuz.ru@SD,Soyuz,https://cdn.broadcastatlas.com/logos/e02222ebe9dcf7b0d653d27ab
 NHKWorldPremium.jp@SD,NHK World Premium,https://cdn.broadcastatlas.com/logos/69f7a9811439452ccb06c829db2f3bba64863989f439947fcbc4a498f7289d59.webp
 RiC.de@SD,RiC,https://cdn.broadcastatlas.com/logos/79ec5206a971d0492053955a0f73318f9607f68adb634ee9006e3c9ca98d2c27.webp
 DontTellTheBride.uk@SD,Don&apos;t Tell The Bride,https://cdn.broadcastatlas.com/logos/4d52ac7f6c6a01f83dc8e410a5b37170ce1362c9c31b822b0e706d7ad2cbb52f.webp
-BBCEarth.uk@US,BBC Earth — US,
+BBCEarth.uk@US,BBC Earth — US,https://cdn.broadcastatlas.com/logos/34c157f8f3a1c0b49a978bd9a2b933582c27122cb1bde9b871e349dcdb15dfe7.webp
 ABCNews.au@Sydney,ABC News,https://cdn.broadcastatlas.com/logos/d72bc261517ae1e2101e05c5ae177ab49e9c48f461ad4b01488be398934ed5be.webp
 767905de-5b67-4e4e-9039-bb4ebc9f26a1,ABC News,https://cdn.broadcastatlas.com/logos/d72bc261517ae1e2101e05c5ae177ab49e9c48f461ad4b01488be398934ed5be.webp
 ElToroTV.es@SD,El Toro TV,https://cdn.broadcastatlas.com/logos/c1a4fb25caa43e0b8271fe800d7604b45768aa602519df785bd90d414a116a66.png
@@ -387,6 +391,7 @@ VevoHipHop.us@SD,Vevo Hip Hop,https://cdn.broadcastatlas.com/logos/6f6f6fe0d2cce
 BabySharkTV.us@SD,Baby Shark TV,https://cdn.broadcastatlas.com/logos/6f177446ea0c97ec10f54e209b11f9a487c9728c3495b36b3b2612483928eda7.webp
 BFMMarseille.fr@SD,BFM Marseille,https://cdn.broadcastatlas.com/logos/cc9efee83b4c7de00ac451e2fcb8d7ea8790483785cf237239c0f6ff748eda3e.webp
 Rai3.it@HD,Rai 3,https://cdn.broadcastatlas.com/logos/998c5587c8382a8dfc2f7c31e519b74c17b8c90a0d788e6d8ce42f4d59a9f02e.webp
+NDTVIndia.in@SD,NDTV India,https://cdn.broadcastatlas.com/logos/b6c2f73b22b220a58efed58e902b24e69485e32de3a3b8a0f26f0b62bbc91160.webp
 NordTV24.de@HD,NordTV24,https://cdn.broadcastatlas.com/logos/b127a9e760859b6976e1272a9ef222524992256b1788d3062846ed4f5d52d9f4.webp
 7b1c8f8e-e97b-4b01-b3fd-5ef899bcbfb8,NordTV24,https://cdn.broadcastatlas.com/logos/b127a9e760859b6976e1272a9ef222524992256b1788d3062846ed4f5d52d9f4.webp
 WeatherNation.us@SD,WeatherNation,https://cdn.broadcastatlas.com/logos/9f1a832d023bf50fd1fca1bf00281ffa8d110e1e26176c9f3b25208829b5261e.webp
@@ -395,6 +400,7 @@ HinduDharmam.in@SD,Hindu Dharmam,https://cdn.broadcastatlas.com/logos/b4d71ea688
 RTHKTV31.hk@SD,RTHK TV 31,https://cdn.broadcastatlas.com/logos/eb04116f0d56fee3afd14b6bac7341597d5f601b42a23e0a8f6137e60881ffce.webp
 StingrayFlashback70s.ca@SD,Stingray Flashback 70&apos;s,https://cdn.broadcastatlas.com/logos/45d5195e609c952e26512d34172bc69dd46cec68b8cc1273538c48afb773a49f.webp
 ImpossibleQuizShow.us@SD,Impossible Quiz Show,https://cdn.broadcastatlas.com/logos/2d6fadf8e55603d05d22c75c52070a78a9607ded4662b90be2e4efcc8243d91b.webp
+Moji.id@SD,Moji,https://cdn.broadcastatlas.com/logos/c0c9f1a22784ccfa4d779cdd5c55c9882e4d5b277c5d2bf753f71b0f7ad44a82.webp
 MNB.mn@SD,MNB,https://cdn.broadcastatlas.com/logos/1af897cb147098a5794a5640935b464a180dc9fcec562dee23853ef650bd6c73.webp
 7cb57b57-4973-47de-a3d3-40fb35a74122,MNB,https://cdn.broadcastatlas.com/logos/1af897cb147098a5794a5640935b464a180dc9fcec562dee23853ef650bd6c73.webp
 Stadium.us@SD,Stadium,https://cdn.broadcastatlas.com/logos/993cbf9daab1d22ee8fb7bd4ba3245ebb059168d7255fe4623f629cfdcf0e797.webp
@@ -402,7 +408,7 @@ KanalD.ro@SD,Kanal D,https://cdn.broadcastatlas.com/logos/e6842598fac186e7349b59
 ACCDigitalNetwork.us@SD,ACC Digital Network,https://cdn.broadcastatlas.com/logos/59208cc9a1e45fd47fbf2e8e35a913831cce61698e6be1ce0f93f6dcc63696b0.webp
 Channel7.th@SD,Channel 7,https://cdn.broadcastatlas.com/logos/4c678804faf20a64c9ed75c97938801640eef2b944840279192c71c497b96534.webp
 TV5MondeInfo.fr@SD,TV5Monde Info,https://cdn.broadcastatlas.com/logos/4d0fdbaf8bcb0ac81df4d6c7a86d6ddefb220d81b4d7566534920e43428ff547.webp
-Homeful.ca@US,Homeful — US,
+Homeful.ca@US,Homeful — US,https://cdn.broadcastatlas.com/logos/26a97e1d05426dfb134af56500f6161fa4aceb381857c2c09bf7cfa61728f36c.png
 GrjngoWesternMovies.de@SD,Grjngo Western Movies,https://cdn.broadcastatlas.com/logos/6c9a66ddcbcfff0cc789c04983c92f787c2c12f184696f089b3713c626321e68.webp
 ABCEntertains.au@Sydney,ABC Entertains,https://cdn.broadcastatlas.com/logos/46645e1daf529277e4399fb41dc4103ffc927f6d70a59ecc174fbf3ac5de4fe6.webp
 ARDalpha.de@SD,ARD-alpha,https://cdn.broadcastatlas.com/logos/2f4e5004dcc8e38e305cd74004579a97ce14195f867d9dddade38923db5e13ac.webp
@@ -415,11 +421,12 @@ BBCDrama.uk@Spain,BBC Drama,https://cdn.broadcastatlas.com/logos/236c5b419c775b9
 MunchenTV.de@SD,Munchen TV,https://cdn.broadcastatlas.com/logos/d5de1f8932d2d737ac58756a8ac8f66fac5d5af61aea3f25fb8a7dc1f2953ca2.webp
 SAT1Gold.de@SD,SAT.1 Gold,https://cdn.broadcastatlas.com/logos/ebb05b528bf2c35f8deb1e43d3d93a9ec44c95203728cf24550b1c9f19b37310.webp
 BabyFirst.us@US,BabyFirst,https://cdn.broadcastatlas.com/logos/2546a908229d6c542d548c5660a9b27dd28592fcb176dc63c8a02a14d53a0c86.webp
-RedBullTV.at@US,Red Bull TV — US,
+RedBullTV.at@US,Red Bull TV — US,https://cdn.broadcastatlas.com/logos/75e8decaafff5fc63a3e55d07f60c5c1c3ca0df639042be91d10f517da714007.png
 SPEEDVISION.us@SD,SPEEDVISION,https://cdn.broadcastatlas.com/logos/0ff4a80c9ee59f3463bb21c89e8411061a7aa5eefdcfd3f24dd6eb80ddf76890.webp
+KairaliNews.in@SD,Kairali News,https://cdn.broadcastatlas.com/logos/067a19cf7bc7086c3f651f1aa207a97d47db52bf3ea8e3295f1e22d05dd6d126.webp
 News12NewYork.us@SD,News12 New York,https://cdn.broadcastatlas.com/logos/18e7d1af331c4e3b9c4a37f491dba827d5147260769018fa9adbcbb56dc00559.webp
 VizionPlus.al@SD,Vizion Plus,https://cdn.broadcastatlas.com/logos/c4924ab1f56d953b278dceabab211190b79992c1a66f7fb2f2f993acac12713e.webp
-ABCTV.au@TAS,ABC TV — TAS,
+ABCTV.au@TAS,ABC TV — TAS,https://cdn.broadcastatlas.com/logos/3eb8cc4d72a7fc9a4f7f641b0df3e74ae860020f81e829468badbdc4405998ad.webp
 ManoramaNews.in@SD,Manorama News,https://cdn.broadcastatlas.com/logos/aa7b19db0d3301bbcecc54e39ed9b830dea19da39d8da6846d0939ae14633ae6.webp
 FTFSports.us@SD,FTF Sports,https://cdn.broadcastatlas.com/logos/6dcd6fee951265dcc7e4dded3c783f8e92e4d21de2a2c73c8202ad5ead9bedf4.webp
 Sportitalia.it@SD,Sportitalia,https://cdn.broadcastatlas.com/logos/788f347ec59b6e68fd5528b6564107eec46efe9d231754695eee25d0e0c7c121.webp
@@ -429,12 +436,13 @@ TODAYAllDay.us@SD,TODAY All Day,https://cdn.broadcastatlas.com/logos/b39e6425839
 Tastemade.us@US,Tastemade,https://cdn.broadcastatlas.com/logos/a615036e56f6132f86c5d5e0ce1aea6023ec7218a5837cb4a1d6bfa0f746473d.webp
 CNAInternational.sg@SD,CNA International,https://cdn.broadcastatlas.com/logos/22c0ff316af051eb71f6e28d55f1198bbd885bee6f7d6b3acec5a2f662070f0f.webp
 PortoCanal.pt@SD,Porto Canal,https://cdn.broadcastatlas.com/logos/c5180e565020babd61caad2a36243fcd4f3ab4ac1811ac88f7be1c63930fc45c.webp
+KalaignarMurasu.in@SD,Kalaignar Murasu,https://cdn.broadcastatlas.com/logos/3aa657e81c7407da3dd2fbc664e168eb041dc2376b7826dfed4105debb853128.webp
 ACLCornholeTV.us@SD,ACL Cornhole TV,https://cdn.broadcastatlas.com/logos/9ba39ac1989f33a78a87b6c83157d5206f951b9bb5706ceea36910e7937dc4ab.webp
 CapeTownTV.za@SD,Cape Town TV,https://cdn.broadcastatlas.com/logos/b9da3068f747a993b99e839445f8120a97a37fd7678dcb4faa5bc3a000a20801.png
 PBSAntiquesRoadshow.us@SD,PBS Antiques Roadshow,https://cdn.broadcastatlas.com/logos/1ac0730e62d26f50f05ba1da70cb6e6d95b86b5b9cfe1b8e00249e50dfbe17a2.webp
 CBSNewsDFW.us@SD,CBS News DFW,https://cdn.broadcastatlas.com/logos/e4704e76f40df57652144e65579399e698633e4c9b0f55efc866e1daf760f374.png
 MyTimeMovieNetwork.uk@SD,MyTime Movie Network,https://cdn.broadcastatlas.com/logos/5d68663811df48e787a437096ca1397a0d7296cb0af85f8b9feae090dbb204d6.png
-LA7.it@HD,LA7,
+LA7.it@HD,LA7,https://cdn.broadcastatlas.com/logos/5924cf498b9e6c0dfefa9056889a57a75847259e5f72309e0a2e21c285aba1ac.webp
 GravitasMovies.us@SD,Gravitas Movies,https://cdn.broadcastatlas.com/logos/6039731a9d9b1731c36c1f14accedcd24730b494290a6492d84bdc870071dbc3.png
 CineWestern.es@SD,Cine Western,https://cdn.broadcastatlas.com/logos/33f39dcaa998aa12506ce9e48ae802b1807590b158706d0c9e2b930a363f3916.webp
 FIFAPlus.uk@English,FIFA+,https://cdn.broadcastatlas.com/logos/68fe723cf8e2f7593bac4b7016bf4295ad13833a7d71fd8684111990cf97947c.svg
@@ -485,6 +493,7 @@ NBATV.us@SD,NBA TV,https://cdn.broadcastatlas.com/logos/f2f7a3694fe689ec1f55ea24
 CCTV8.cn@SD,CCTV-8,https://cdn.broadcastatlas.com/logos/4dcb6aca7e4a38e34cdf276a9d40656d372d34c617372f47c9c39c49d2850e12.webp
 SkyOpen.nz@SD,Sky Open,https://cdn.broadcastatlas.com/logos/7b4203207ec812f24156865faf548d1feaa243da1a12c2b69cbaa3ca4ebd1cda.webp
 DDHimachalPradesh.in@SD,DD Himachal Pradesh,https://cdn.broadcastatlas.com/logos/82494a9060dd676d60a00a0ba5f4f9c32b4337b4e04ee732721956a1d01888b2.webp
+MathrubhumiNews.in@SD,Mathrubhumi News,https://cdn.broadcastatlas.com/logos/1cc3264c80ce5ad2e3f838edcf9f763784711d66c86b9cc2e47672a804c6b98e.webp
 PuthuyugamTV.in@SD,Puthuyugam TV,https://cdn.broadcastatlas.com/logos/b781f88d26373b9ff8e05897b66f3c403c4bcd7509c0796eefea642d2e546772.webp
 WaypointTV.us@SD,Waypoint TV,https://cdn.broadcastatlas.com/logos/38222caacfc1ce459c236446b74a3813a5d5353540d999178da45c416a3c45c0.webp
 Buzzr.us@SD,Buzzr,https://cdn.broadcastatlas.com/logos/b3dcd6688e3f2e840f39b54388b4e44b17074e8870d1f3259b80b11ac65f0944.png
@@ -505,7 +514,7 @@ StingrayNaturescape.ca@SD,Stingray Naturescape,https://cdn.broadcastatlas.com/lo
 9a9bb7ba-afe3-40f5-9d9c-9553a8fbbddc,Stingray Naturescape,https://cdn.broadcastatlas.com/logos/4a211634ab13ac287f845aeb86d82fa8351e10266c7424b196c413bc06dc6cb1.webp
 CricketGold.au@SD,Cricket Gold,https://cdn.broadcastatlas.com/logos/b7b00768b58d8cd8f7ed8d3a227d427f683186bb6373afec5236c8e0020493c2.webp
 ComedyDynamics.us@SD,Comedy Dynamics,https://cdn.broadcastatlas.com/logos/d092ee880363642a6e58c84149dbb0702be11bc5d8cd800215b2f05877b12912.webp
-FUELTV.pt@US,FUEL TV — US,
+FUELTV.pt@US,FUEL TV — US,https://cdn.broadcastatlas.com/logos/fe8431c1a4c03167e17da67c5759a6166d020b99a238ddcd01aebe0e878d85fa.webp
 Mh1Music.in@SD,Mh 1 Music,https://cdn.broadcastatlas.com/logos/923d387965cfccbd6643d4cc2d7734c6dbc5b3fe8f6e02d195ef823ae7413e64.webp
 Prima.ru@SD,Prima,https://cdn.broadcastatlas.com/logos/e019fef90f2c28305284c7f34c9110c4eb607489cc99b331ae61c11f4eb81377.png
 CBSNews247.us@SD,CBS News 24/7,https://cdn.broadcastatlas.com/logos/c5e0efafd5cf8bad169ae64d44fb593f923c0fe94d380f9815a5ccc170660ff5.webp
@@ -516,7 +525,6 @@ Rai2.it@SD,Rai 2,https://cdn.broadcastatlas.com/logos/649780fba914038303d6b2f855
 RedeBrasil.br@SD,Rede Brasil,https://cdn.broadcastatlas.com/logos/dc96cf20fb438406d230421257ab241b27b7a210386b3ec0a3083c8c652b5a50.webp
 MrBeanAnimated.uk@English,Mr Bean Animated,https://cdn.broadcastatlas.com/logos/87295933601c2472864a4ac3a7b907bf062e3fdd1cdb25c3f24397856be44b5f.webp
 TG4.ie@SD,TG4,https://cdn.broadcastatlas.com/logos/7090b4fffbde624f56ef81d21113151d4cccfe9539d43b87dc5dbbad048ad2db.webp
-SonyMax.in@SD,Sony Max,https://cdn.broadcastatlas.com/logos/17d311764e60c23da9954a22ca49204f57e0aa0742453b500b445b6b7271493e.webp
 USATODAY.us@SD,USA TODAY,https://cdn.broadcastatlas.com/logos/a29a9a2527a9425bbf766d01a361fd60aaf2853fef714849566881deddca0e68.webp
 RevryLatinX.us@SD,Revry LatinX,https://cdn.broadcastatlas.com/logos/82ad787299eaa44455128a675885b8a713dd59bda1cb4a7e5fe703ccfe94badd.webp
 CBSNewsMinnesota.us@SD,CBS News Minnesota,https://cdn.broadcastatlas.com/logos/dcfc10662117c5071326213baf0a10f065cc62e4c6327626daaf9c688b4bcc13.png
@@ -528,14 +536,16 @@ kabeleins.de@SD,kabel eins,https://cdn.broadcastatlas.com/logos/65c2c37a06b6ddbd
 TVR1.ro@SD,TVR 1,https://cdn.broadcastatlas.com/logos/6fb64db63236ab3c62fa758757bda9c11f62812f637eb4b59615c9696202cca0.webp
 OutsideTV.us@SD,Outside TV,https://cdn.broadcastatlas.com/logos/20167fcf2000e7a4a1a9da8d59a4770fd9f50c4f77ff0fc4576d72fd58dab6d4.webp
 RockTV.ro@SD,Rock TV,https://cdn.broadcastatlas.com/logos/e88a35a1f9a352e682a973789f16a47be0217d9ebf3e4b335855b9752c2ef9f1.webp
+NOVO19.fr@HD,NOVO19,https://cdn.broadcastatlas.com/logos/92280b83d470a784082dcc4b278daa610f6b69d19c89e74baf571f3c7047e0a8.webp
 ThePriceIsRight.us@HD,The Price Is Right,https://cdn.broadcastatlas.com/logos/1350e09ca2b53ee99e608d25cc12e35a26353e630486e1c9be6b1585bed47951.webp
 GhostHunters.us@UK,Ghost Hunters,https://cdn.broadcastatlas.com/logos/f06c3560c88acd2b0cf8ef12d1e3229bd0b8a9643942ec92a427c93d346f7ce9.webp
 BFMTV.fr@SD,BFM TV,https://cdn.broadcastatlas.com/logos/16bd5bf0cc3a22e3f8342f9fd07ff27c41a9004dc8cd3123f85d5e0fdb7bde10.webp
 a4724206-f2b7-401a-9dea-bf9c2594dfb1,BFM TV,https://cdn.broadcastatlas.com/logos/16bd5bf0cc3a22e3f8342f9fd07ff27c41a9004dc8cd3123f85d5e0fdb7bde10.webp
+ZeeKannadaNews.in@SD,Zee Kannada News,https://cdn.broadcastatlas.com/logos/f48ba75b0db6d0076a132b3b1026840bf6a4372df2d03b1619f169aa16664182.webp
 MovieSphere.us@US,MovieSphere,https://cdn.broadcastatlas.com/logos/51f7f862603ee2cb40927b5ec46efb96dca74581e88c57d689ae8caa61c0e492.webp
 TrueHistory.us@SD,True History,https://cdn.broadcastatlas.com/logos/8b8945f993b55f78fce524d0e83f185fb30b678b64bc131407d2770171ca9828.webp
 Canal10.sv@SD,Canal 10,https://cdn.broadcastatlas.com/logos/9348e59eb2dec09a66f3d8277b49bbd6d444f246f581f19114cda2d28511878d.webp
-Canale5.it@SD,Canale 5,https://share.google/qhHwXjkSbZPrPrDtg
+Canale5.it@SD,Canale 5,https://cdn.broadcastatlas.com/logos/8620b60c8a8bccdaa5a3d1b469529a614edcfc24d6042e897a99e52642673003.webp
 PGATour.us@SD,PGA Tour,https://cdn.broadcastatlas.com/logos/28092158883b7c7d58f2bd7c83bc88f9b95a437415b72ba010514cef2be589bf.png
 WorldPokerTour.us@US,World Poker Tour,https://cdn.broadcastatlas.com/logos/157d1511a4d022f44843ad28bf717fe4e98f0ab9454567579dd6c6eccc4a0a49.webp
 HallmarkMoviesMore.us@SD,Hallmark Movies &amp; More,https://cdn.broadcastatlas.com/logos/1347e38d699a4b1354023e364c33befdcb1a9159d98f4e7bcbbbf5866e60d12a.webp
@@ -551,44 +561,47 @@ MNBSport.mn@SD,MNB Sport,https://cdn.broadcastatlas.com/logos/037e6fd069e0700170
 aa55ab9d-83da-49a2-9203-97d95f3ddd93,MNB Sport,https://cdn.broadcastatlas.com/logos/037e6fd069e0700170d9ff42ba0d189a16b30de70f1a68712dda44ae23de1991.png
 TheCarolBurnettShow.us@SD,The Carol Burnett Show,https://cdn.broadcastatlas.com/logos/9f67c7a148a1351c8369c84f02413a3f5066c4060b017dbb05e41516f92ae1fc.webp
 Carac5.ch@SD,Carac 5,https://cdn.broadcastatlas.com/logos/413a880442180b48bd4c7a069a2d88ccb190e45ff3abffe9807b2a686c9a5393.webp
-ColorsMENA.in@HD,Colors MENA,
+ColorsMENA.in@HD,Colors MENA,https://cdn.broadcastatlas.com/logos/8ab85308f8fa6fd09e748999ba6c8f126100c1965fa48dd9811b0e273a5eff97.webp
+NewsMalayalam24x7.in@SD,News Malayalam 24x7,https://cdn.broadcastatlas.com/logos/b07dc986a64b7c58b44a3d4b981cd8726fb0f596fbacb0d79924aa144edf270d.webp
 TNT.ru@SD,TNT,https://cdn.broadcastatlas.com/logos/3fdae57de070439f73ed4981a995fa02be3bc9f06cff046b4f579d3f11fa306d.webp
 RTVRijnmond.nl@SD,RTV Rijnmond,https://cdn.broadcastatlas.com/logos/9d33a5e79724e9aab5410c04cb1337a863e02d7d163c9a95409f94c09327cc57.webp
 CCTV2.cn@SD,CCTV-2,https://cdn.broadcastatlas.com/logos/31e5e83bc2105209d121871d96202609b90d034bfd6690afa6cf288d922ab603.webp
 DDTamil.in@SD,DD Tamil,https://cdn.broadcastatlas.com/logos/b50f7a9f3808d004045adcff9cc67ced40edd1d23f0d697829036c362a055e52.webp
+TV5Kannada.in@SD,TV5 Kannada,https://cdn.broadcastatlas.com/logos/a8e602db45e710027cf7c460c6997e5cad13c7dfc93fe292dcfb81e15c4921d3.webp
 arte.fr@SD,arte,https://cdn.broadcastatlas.com/logos/4cbd5caf90d457c9e9c9c85b6bbee7ae6ca31764b66b5382eef4dc42b34d399b.webp
-BBCNews.uk@Europe,BBC News — Europe,
+ZeeRajasthan.in@SD,Zee Rajasthan,https://cdn.broadcastatlas.com/logos/33aff3ced15c6c396a516b247ac276b63ba82298360a8237ffb8744956d8ea41.webp
+BBCNews.uk@Europe,BBC News — Europe,https://cdn.broadcastatlas.com/logos/a59d8d9d332064293e74e7231455bd49ee6e32e37554caf49b159f753057309c.webp
 Italia1.it@SD,Italia 1,https://cdn.broadcastatlas.com/logos/ac6883e8e89e93b4c8ce0b5e55e63f79943b35affc4c04402514ccd6f3fcf03d.png
 McLeodsDaughters.us@UK,McLeod&apos;s Daughters,https://cdn.broadcastatlas.com/logos/04aef8bbc94964f6f6efa6250cfbf8086e3e070e584f755d3f84f99fa41f3bfc.webp
 BBCOne.uk@London,BBC One,https://cdn.broadcastatlas.com/logos/bda80e946a048a03f0c3f962241c3321ed3ca15bbb4dd8f5ae4e9565db70115c.webp
+ETVTelangana.in@SD,ETV Telangana,https://cdn.broadcastatlas.com/logos/0ccf2816cb8ca612fc146ef08539e1829a71ea3ecc1734e797c70a94e3f9b4f0.webp
+RedPlus.co@SD,Red+,https://cdn.broadcastatlas.com/logos/80792f9bc25e74ce5964c64da433ca01264468ad42843dc93f533e3ea02c0d39.webp
 FastTV.us@SD,Fast TV,https://cdn.broadcastatlas.com/logos/caadee44a79b28f61ea1a7270a32694be56d945b2c01091ea1e54cd7b7f280e3.png
-SubhavaarthaTV.in@SD,Subhavaartha TV,https://cdn.broadcastatlas.com/logos/1edb9fa430095d117e1659b10ffcc4b7312919104853fb828ee7ad9ce9377a6a.webp
 Channel8.ru@SD,Channel 8,https://cdn.broadcastatlas.com/logos/8cde8fe531fe9ee542f45782adb732e247f43d08a7900fa31a9da9a3eb835435.webp
-CCTVWorldGeography.cn@SD,CCTV-World Geography,
+CCTVWorldGeography.cn@SD,CCTV-World Geography,https://cdn.broadcastatlas.com/logos/742741690541b58f9d0932cd20e00f6baf8b17ef88232dfc3eb07be3d1b509b5.webp
 48Hours.us@US,48 Hours,https://cdn.broadcastatlas.com/logos/241aada695127edeaac49d0be507e1392af67a281622619ceb358c956fef31f6.webp
 b0fe0fba-a6c4-4e50-9be8-50c4184ef484,iHypnosis TV,https://cdn.broadcastatlas.com/logos/f67e13c7da895ecd5387192dd3e6706c5c15f693646dffc505549104a5b4170c.webp
 RajNewsTelugu.in@SD,Raj News Telugu,https://cdn.broadcastatlas.com/logos/a17cfef484de647cc46f69db5fbd30cf1cf3dac957fe1c208dd3c7d4e75fa18c.webp
 Unidentified.us@SD,Unidentified,https://cdn.broadcastatlas.com/logos/9d34672b29476145cdfb21d83b7606c555debd63a23fbe32413ec7f8ea0d02d7.webp
 TOPBarca.pl@SD,TOP Barca,https://cdn.broadcastatlas.com/logos/d16710e21b9f47516e402e523d1d52cef545e2a7dcdd2449b4720ced493df812.jpg
-AndTV.in@International,&amp;TV — International,
-LivingIndiaNews.in@SD,Living India News,https://cdn.broadcastatlas.com/logos/873e89148eda6d709111a425c8c80fb54ac7bd93fdd2ee91aa671d2a728d12eb.webp
-b3be04e3-f99b-42e2-ae54-f9dc95f43cde,Living India News,https://cdn.broadcastatlas.com/logos/873e89148eda6d709111a425c8c80fb54ac7bd93fdd2ee91aa671d2a728d12eb.webp
+AndTV.in@International,&amp;TV — International,https://cdn.broadcastatlas.com/logos/5da5722cdb062a1f75a83950ca4716ac3f77419efef9fc564ad34f358ba60f20.webp
 PublicMusic.in@SD,Public Music,https://cdn.broadcastatlas.com/logos/fcc9841a9ff12f8013c912663758823b338a57bfb029b9192e00a1dcb7837889.webp
 SubinTV.in@SD,Subin TV,https://cdn.broadcastatlas.com/logos/e4210fcbe7fcfd4f4a7050e2fd44c32432c45e80f56b2841560c455de81bca55.webp
 VevoLatino.us@SD,Vevo Latino,https://cdn.broadcastatlas.com/logos/3e213deca7b1123185d2b6eb9929ca1160d6a4aa2d0b1ec744f5fb202e494cb1.png
-TV9Marathi.in@SD,TV9 Marathi,https://cdn.broadcastatlas.com/logos/81a51588fa4a2402997c23037f64589f7b7e28b772920e12827ca4b7c241aa2f.webp
 Novelisima.us@SD,Novelisima,https://cdn.broadcastatlas.com/logos/987f1fff6d0c56dba7c1ddfde48268df2af74b12ebb95d46444a0e7d1444dc4a.webp
 BestofDrPhil.us@SD,Best of Dr Phil,https://cdn.broadcastatlas.com/logos/6cf2c35a2ac29f8179c1a90ee03c2df952b74ec1569e8a4c226b41fe29be2e59.png
 RyanandFriends.us@SD,Ryan and Friends,https://cdn.broadcastatlas.com/logos/97a93a1ff93fd05977d2dd3fc3f6f6d0e2bacd1253e4b3eed8d62cd818463d88.webp
 MakkalTV.in@SD,Makkal TV,https://cdn.broadcastatlas.com/logos/a8076bc661f0935a991c17e52d2147887bd4bced5fcdf89aa81e3b98d0600344.webp
 b5603849-2d9f-4580-9c64-14381bda1103,Makkal TV,https://cdn.broadcastatlas.com/logos/a8076bc661f0935a991c17e52d2147887bd4bced5fcdf89aa81e3b98d0600344.webp
+PuthiyaThalaimurai.in@SD,Puthiya Thalaimurai,https://cdn.broadcastatlas.com/logos/d4804d5417d0f2f715e27db2c80969860cabb803626c8d44fdd1e6fe917187a7.webp
 Now90s00s.uk@Poland,Now 90s00s,https://cdn.broadcastatlas.com/logos/15936e81bca5325603ebe65186bf3ccc43f951b947ea1f6c27e85cd23a7c4433.webp
 ZeeTeluguNews.in@SD,Zee Telugu News,https://cdn.broadcastatlas.com/logos/7307d44923d522434d20268b81f194c62423ce50806eef04d9074ea1540ae76f.webp
+MazhavilManorama.in@SD,Mazhavil Manorama,https://cdn.broadcastatlas.com/logos/a1bacf84f04b28fc661e01576f1859d1cfe42d8886388033b654ab0ebafa9814.webp
 PFLMMA.us@SD,PFL MMA,https://cdn.broadcastatlas.com/logos/ceb142f783edea6b6d1923ce898b7fef19f27486caff02e1c001377d1a0ff2f8.webp
 SakshiTV.in@SD,Sakshi TV,https://cdn.broadcastatlas.com/logos/5bc93c74a9e17346510decb1191042fcb89a1e4ab8dda7e2e8ed679d1e541a4a.webp
 ZDF.de@SD,ZDF,https://cdn.broadcastatlas.com/logos/03b0579215c76628ad7bab7141f139faec2ae65959f388f4454148c33fbb17bd.webp
+ZDFneo.de@SD,ZDFneo,https://cdn.broadcastatlas.com/logos/4dca20f405f5947b3a0777f3939e0a4017ae2375a3837ca2768faaa28cd40f87.webp
 FailArmy.us@US,FailArmy,https://cdn.broadcastatlas.com/logos/4644f5dee6ee00999b7031c88c32dae0ad12820d9d0854fca1adf2863f5371c9.webp
-ShemarooTV.in@SD,Shemaroo TV,https://cdn.broadcastatlas.com/logos/ec9bf5bee7a92eda24e45066bda66d07a1df2db19a728d476da62c9acfbbaf42.webp
 NHKWorldJapan.jp@SD,NHK World-Japan,https://cdn.broadcastatlas.com/logos/da2b1ce25be8a28911b4fe04f28eb8caea6322457a21dcbced96caaa6f092572.webp
 RTenEspanol.ru@SD,RT en Espanol,https://cdn.broadcastatlas.com/logos/4d1d69ab54fb92285119e1f662be28e777ea1b1a94e676b86567eba558478dc6.webp
 TeleRadioNorte.do@SD,Tele Radio Norte,https://cdn.broadcastatlas.com/logos/4da3650dab9d000f896edd447be610c4b879f3281be2055ff0dcb301c7f07265.webp
@@ -603,47 +616,55 @@ Nelonen.fi@SD,Nelonen,https://cdn.broadcastatlas.com/logos/652474d25b443c351f234
 SwerveSports.us@SD,Swerve Sports,https://cdn.broadcastatlas.com/logos/5021d1e46802c195c263db28f80493f1ba9e627c9d63854e22d07c23eb864d29.webp
 TheHillTV.us@SD,The Hill TV,https://cdn.broadcastatlas.com/logos/c425b8e80f9836167dc6fa6a4a525523a91fbb00d94ff6ab5abf33c47cd22f60.webp
 ZeeNews.in@SD,Zee News,https://cdn.broadcastatlas.com/logos/2d917982bbc43c14b13169261e4c6950cbddc956fce2f9e4d40c6b279c015c63.webp
-MovieSphere.us@AU,MovieSphere — AU,
+MovieSphere.us@AU,MovieSphere — AU,https://cdn.broadcastatlas.com/logos/f803ec9085250c7d47b5ce4311d092d6ae20d2624a909089b6b060cb88b896cf.webp
 MadeInHollywood.us@SD,Made In Hollywood,https://cdn.broadcastatlas.com/logos/c7fa823acd72a87e78e5cabdda4291f051907869674002a9f5a8e715fa6a4a16.webp
 TMC.fr@SD,TMC,https://cdn.broadcastatlas.com/logos/ed2b7f9688f03056aa0e41f28ea7d02c7ade7094f4b967b70b323ce5de05aff0.webp
 ZhejiangChildrensChannel.cn@SD,Zhejiang Children&apos;s Channel,https://cdn.broadcastatlas.com/logos/3e743f73277dc08b6cda3915e484866c2bdda5ca5c1ce1e6ed93ddc5b29bcc1a.webp
-France24.fr@French,France 24,https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png
-bb16ed79-d981-4138-be6e-739a4b54bc80,France 24,https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png
+France24.fr@French,France 24,https://cdn.broadcastatlas.com/logos/ed29a669b861070c17ec28f8b9bf45f72a16529ba6e88a9a8503a71cddb11e66.png
+bb16ed79-d981-4138-be6e-739a4b54bc80,France 24,https://cdn.broadcastatlas.com/logos/ed29a669b861070c17ec28f8b9bf45f72a16529ba6e88a9a8503a71cddb11e66.png
 FrequenceNovelas.fr@SD,Frequence Novelas,https://cdn.broadcastatlas.com/logos/5ada4ede04cb54d2d5676a3a132fcb0589acdf369dfd6f529ee91e8e317850ee.webp
 DhoomMusic.in@SD,Dhoom Music,https://cdn.broadcastatlas.com/logos/a2f241ed5823990864a68adff13d993f698b6b780c32f575e2a938926f03c8f1.webp
 Rai1.it@SD,Rai 1,https://cdn.broadcastatlas.com/logos/57b67fb6f197da6c5fc91eb4a577bcd85f6982cf7caf381f9703c21f3de88cfa.webp
+TarangMusic.in@SD,Tarang Music,https://cdn.broadcastatlas.com/logos/8aa50a36c95618e6470c5304f8eb25862326278b405e022aad2ed7d2e2e01bc1.webp
+bc5a3dac-8c98-4548-98ed-1d3fbda0aeb8,Tarang Music,https://cdn.broadcastatlas.com/logos/8aa50a36c95618e6470c5304f8eb25862326278b405e022aad2ed7d2e2e01bc1.webp
 PBSRetro.us@SD,PBS Retro,https://cdn.broadcastatlas.com/logos/b28c095ae9f18193571b916d7ba0880ebbe08c61e8d79631c391ad59d161bf4c.webp
+DDBharati.in@SD,DD Bharati,https://cdn.broadcastatlas.com/logos/8bd22860c6a55c52746d9aaf7a7d4c6baad73b0d01b811a63b3b99d3b24e47a4.webp
 AMCThrillers.us@SD,AMC Thrillers,https://cdn.broadcastatlas.com/logos/1c51c146da5c8394e03e8d625f16de693f7cbf5a8f5b4abecc3f9312505a3a2a.webp
 Spas.ru@SD,Spas,https://cdn.broadcastatlas.com/logos/867426837aa3248ee458d3e96361fc5dbd56353ca35ef268014ca23eac13d3e9.webp
+IndiaNewsUttarPradesh.in@SD,India News Uttar Pradesh,https://cdn.broadcastatlas.com/logos/998623669d68ff0c868e0dddd07ef426691f51db211983998b34300e0914d33c.webp
 BBCNews.uk@UK,BBC News,https://cdn.broadcastatlas.com/logos/329d371ee23746b100580f019b7e0fd3f424179aff3af163e93900eae519dd26.webp
+RepublicKannada.in@SD,Republic Kannada,https://cdn.broadcastatlas.com/logos/0f85dd6036b3079196471b8cb10f1f5f0a1dc39396abb8da3f49dafc122c76b8.webp
 RacerSelect.us@SD,Racer Select,https://cdn.broadcastatlas.com/logos/db796f82f888b4dcf231a83a375b700a1fac598ef71538b7f9507bc5d8e6ea80.webp
 HomeMadeNation.us@SD,Home.Made.Nation,https://cdn.broadcastatlas.com/logos/20afb87e106a08dccaca579cfc47e7bbc3fa50a7917e9ebe023a5498a3768cd6.webp
 BharatExpress.in@SD,Bharat Express,https://cdn.broadcastatlas.com/logos/a6cad70d61446a129f98feeb469096f7dd376a50afdb4ad706d9e969407087b1.webp
 ProSieben.de@SD,ProSieben,https://cdn.broadcastatlas.com/logos/80e0d55b42d4740b3f4bcc091e8886ae1bf7d581692fd431d410f83875ba98d7.webp
+JeevanTV.in@SD,Jeevan TV,https://cdn.broadcastatlas.com/logos/1ab78851f10aa9b94967aba836767727ad0ce62271678abc78492e98817332ed.webp
 HSN.us@East,HSN,https://cdn.broadcastatlas.com/logos/7a55240382cd60ef8b0b4d2d4141d66476451b42f9746a5a1a6513c70e13a74a.jpg
-LoveNature.ca@4K,Love Nature — 4K,
-Movies.us@KPVMLD,Movies! — KPVM-LD,
+LoveNature.ca@4K,Love Nature — 4K,https://cdn.broadcastatlas.com/logos/1f42b1ef2f91265ae05cd69529f27e28b50d7ba4fc351089e237d87cc7888231.webp
+Movies.us@KPVMLD,Movies! — KPVM-LD,https://cdn.broadcastatlas.com/logos/4ee0aa5b82dd4d667dbee579cfd7ec54d2669b5e4861335159f43bb651142e86.webp
 TraceBrazuca.fr@SD,Trace Brazuca,https://cdn.broadcastatlas.com/logos/420d2e54cb97451877e6e88bfa7277e2496ecb902245856607b5f198bf197667.png
 Hero.fi@SD,Hero,https://cdn.broadcastatlas.com/logos/447e25c002bfd80cf387450f8322586da6fa1421c5b44eb79c7fac1975cf05ab.webp
-CNBCTV18PrimeHD.in@SD,CNBC TV18 Prime HD,https://cdn.broadcastatlas.com/logos/0071d7aa54fbdd729e86ce096b22180303730ca27763e78855857f0579810b36.webp
 TheConners.us@SD,The Conners,https://cdn.broadcastatlas.com/logos/63a4198bc37d379fa7c8003b7b5eed4f0d465469c88e7353c5d6d9bb5ee96c57.webp
 NusantaraTV.id@SD,Nusantara TV,https://cdn.broadcastatlas.com/logos/0b60b84ce6c8790e13a26523dfda1cd0fb3b0a5cd3b40a354a312b6c1aaef9e6.webp
 c36b7dc5-70c4-49ef-83e6-bcbc25668067,Nusantara TV,https://cdn.broadcastatlas.com/logos/0b60b84ce6c8790e13a26523dfda1cd0fb3b0a5cd3b40a354a312b6c1aaef9e6.webp
-CTS.tw@SD,CTS,https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png
+CTS.tw@SD,CTS,https://cdn.broadcastatlas.com/logos/081ce8d8944476c7635c65947158704e951868e2492e902bc10ff6cac5216a09.webp
 France5.fr@SD,France 5,https://cdn.broadcastatlas.com/logos/e22ace2ecdc2cfa02e7ee2caae70d4d1101ee4a60b26dddd2290d7e65bac4d5a.webp
 SVBC3.in@SD,SVBC 3,https://cdn.broadcastatlas.com/logos/6cb7b87277f874e62c59536f77333682847343e5f886bf11dfc4e2684810c456.webp
 ThePetCollective.us@US,The Pet Collective,https://cdn.broadcastatlas.com/logos/460b4e0e703930e0c22848b1f7ae91ad1904bb6545f8034576d7ffb1ae8053c3.png
+KSASports1.sa@SD,KSA Sports 1,https://cdn.broadcastatlas.com/logos/18ffd37100c9c4fb91f7c8271cd7c791a40dcebb4d2bca3407515f4d03df083a.png
 YuGiOh.us@SD,Yu-Gi-Oh!,https://cdn.broadcastatlas.com/logos/a11f6aa21f1251432bcf6627aa47f710d0b93ccdf8a3d332b3da760d8bf646c4.webp
 SonyOneHitsComedie.fr@HD,Sony One Hits Comedie,https://cdn.broadcastatlas.com/logos/2a0a38cb3ac7774033f332857274a83a5e33b900a3c5e2cef13d5c36fa813e1c.webp
 HollyWire.us@SD,HollyWire,https://cdn.broadcastatlas.com/logos/8e36de51338d00941c5960c218fe00e7b51f3a9bd847e7f2dfcbcddc03af163f.png
 TMZ.us@SD,TMZ,https://cdn.broadcastatlas.com/logos/87c96c34a2a1dbaebba610c21e38c94af77da5f049c429ff473033dc3a7f4930.webp
 RealWild.uk@SD,Real Wild,https://cdn.broadcastatlas.com/logos/455fbadb0998ceda2b34f668ac397c8c75faf85a4952d90178c375c8c97213f1.webp
 ColorVision.do@SD,Color Vision,https://cdn.broadcastatlas.com/logos/3609fabd95d7e5f7880dbc6d8b441e585cd24ba9f0896ae47fe6e03b1e57b52e.jpg
+rbbFernsehen.de@Berlin,rbb Fernsehen — Berlin,https://cdn.broadcastatlas.com/logos/09125818bbc08804a1605bf8e30656661d5dde9b2fecfd28549daa76934f5621.webp
 EuronewsPortuguese.fr@SD,Euronews Portuguese,https://cdn.broadcastatlas.com/logos/fb46180eca3b53ece098e7834236d2e470810157f7c3dbd1c036f3f761106d25.webp
 MostHaunted.uk@UK,Most Haunted,https://cdn.broadcastatlas.com/logos/e5a4d1708eea516a2c0042700b258f8f2250badf416ad1b5c5d1c67efc885643.png
 CNNOriginals.us@SD,CNN Originals,https://cdn.broadcastatlas.com/logos/63aa3e6d54f14bf91809bc3ba287ed30ecad6ad6426417ed174962f186c641a9.webp
 BloombergTV.us@Plus,Bloomberg TV — +,https://cdn.broadcastatlas.com/logos/68c7e7dcc8efdfde1e671dfd03068e9586dc85ced35c73e9510ee26c6a071ea4.webp
 c6c962de-cd02-47ae-ad94-13af4330428c,Bloomberg TV — +,https://cdn.broadcastatlas.com/logos/68c7e7dcc8efdfde1e671dfd03068e9586dc85ced35c73e9510ee26c6a071ea4.webp
+Dangal2.in@SD,Dangal 2,https://cdn.broadcastatlas.com/logos/1c813647d5dafecf5efde9fa98f8503ae4f1dc4f206cf1a7a61e4f5eaec93929.webp
 Mythbusters.us@UK,Mythbusters,https://cdn.broadcastatlas.com/logos/b69ecbf89d521d2b8d636fb7072dadebde8bb165f3aa3c8dc84ba2431276c820.webp
 AntiquesRoadshowUK.us@SD,Antiques Roadshow UK,https://cdn.broadcastatlas.com/logos/f5015890f2f6a547ad7f4409385ba2094997460f9dcce3217a2dc3fe78d4bc52.webp
 NollyAfrica.uk@SD,Nolly Africa,https://cdn.broadcastatlas.com/logos/370160032070b516faedb63c22ebd22fce740b107208b0734c19a8fa2ae8792f.png
@@ -656,13 +677,12 @@ CNews.fr@SD,CNews,https://cdn.broadcastatlas.com/logos/34799c34d6c792e882a7a2a03
 ColdCaseFiles.us@SD,Cold Case Files,https://cdn.broadcastatlas.com/logos/18c791605bfc3b308c88d7a5cc5e7972100e9aa151f7429491aa87f99c5b4cb5.webp
 BBCHomeGarden.us@SD,BBC Home &amp; Garden,https://cdn.broadcastatlas.com/logos/f2b41bde548e46442c1714ee9b73e358c1635d9b1c2fdc8075593bcc5a61eee1.png
 TVBreizh.fr@SD,TV Breizh,https://cdn.broadcastatlas.com/logos/eecff94bc664d42a2d55145a909f9ec8a05a073d1a95c5990aebffe19d3c8de3.webp
-RajMusixKannada.in@SD,Raj Musix Kannada,https://cdn.broadcastatlas.com/logos/30790b2c18546987a7d7ec3be1048897a0fa83fef99647eb94dcf949662d2d33.webp
 GBNews.uk@SD,GB News,https://cdn.broadcastatlas.com/logos/02855f53e25434dae6efbbf5b2d7909139c57a6e75a21de4cc910a43f519cf06.webp
 ZeeComedyNation.in@HD,Zee Comedy Nation,https://cdn.broadcastatlas.com/logos/9961dedbe014c3a6b419d92f0a4a218ec990363c0c4d9d27b8e53d6be15aeeac.webp
-FIFAPlus.uk@UnitedStates,FIFA+ — United States,
+FIFAPlus.uk@UnitedStates,FIFA+ — United States,https://cdn.broadcastatlas.com/logos/d6753aaa5c3c78e710a5b423c3bb37548e7478982f23fab8a797ef1b7acaba5d.webp
 CCTV11.cn@SD,CCTV-11,https://cdn.broadcastatlas.com/logos/717d16b7c8a67fa1bd6814b6c5017901e907959167cad0b195c36650668cc6f0.webp
 StarMaa.in@HD,Star Maa,https://cdn.broadcastatlas.com/logos/2eb19231a126a08160a598b17575c232bd6df7b563f9dd4f8d9fc93773176786.webp
-CuriosityNOW.de@EN,Curiosity NOW — EN,
+CuriosityNOW.de@EN,Curiosity NOW — EN,https://cdn.broadcastatlas.com/logos/8794ee6bf13b17f442634d64344d76905c82d19e1cf7b4fc8edf9b2c767bb139.webp
 Journy.us@SD,Journy,https://cdn.broadcastatlas.com/logos/1a4c276178fe4ed045c8d4bbc79abef0becbf924909991bb7129c668f49fe8a8.png
 WuTangCollection.us@SD,Wu Tang Collection,https://cdn.broadcastatlas.com/logos/1fc6355f9a9b6d9fbf119fd423f4667382e298be66819b125995e0262dd1bd05.webp
 ChannelOne.ru@SD,Channel One,https://cdn.broadcastatlas.com/logos/943c376c2578cb1a9fa606cd27f9dafb33c8068abb03c3e6b014d4509bfb1364.webp
@@ -671,19 +691,21 @@ CCTVStormFootball.cn@HD,CCTV-Storm Football,https://cdn.broadcastatlas.com/logos
 QVC2.us@SD,QVC2,https://cdn.broadcastatlas.com/logos/17eab847fa13685f56b88ff5988fb874b27353c2b9809e0e8c958d639d99bfba.webp
 NewsNation.in@SD,News Nation,https://cdn.broadcastatlas.com/logos/59dcc720f3d21c93a782f586a3293d40e3ddd149b3ebfe1961513734c5377231.webp
 DDManipur.in@SD,DD Manipur,https://cdn.broadcastatlas.com/logos/ad78ba05b798436e390bac43d4b3b859acbef5590f81c320a2722eba82686736.webp
-TheBobRossChannel.us@SD,The Bob Ross Channel,
+TheBobRossChannel.us@SD,The Bob Ross Channel,https://cdn.broadcastatlas.com/logos/99713db0f9063c91e8415da075195832febb053a170b9cc0d0c017701768048c.webp
 Zoom.in@SD,Zoom,https://cdn.broadcastatlas.com/logos/ccdade256dd6ab5c715d6b8836edd3c71527cb54e3488d7d182df8c2800755fe.webp
 TGJunior.us@SD,TG Junior,https://cdn.broadcastatlas.com/logos/13fc6c8ac993a6c49b6e1f9c67011a109f1215be036392d759f6dd58fb32fc0b.webp
 One.mt@SD,One,https://cdn.broadcastatlas.com/logos/0af4996f1308e99997599c8ac38795fd7f9a8d6e0891ec0ee173b747030261f4.webp
 CookingPanda.us@SD,Cooking Panda,https://cdn.broadcastatlas.com/logos/6d7fc81e8420d6d1fc4378e84c7355f090df31209fda12f89acd9d974c767718.webp
-CCTV17.cn@HD,CCTV-17,
+CCTV17.cn@HD,CCTV-17,https://cdn.broadcastatlas.com/logos/1789283cd2b057b8b082a4e814229d85f19d8fb33edc2b9a6a436fe5a42bfa72.webp
 StingrayClassica.ca@SD,Stingray Classica,https://cdn.broadcastatlas.com/logos/f984ef347f313f93594d2cd94eb8854218f93475e8465c87be5cbbf08b0ba34d.webp
 cf5c10dd-8313-40a5-b035-1f6c54a4ed81,Stingray Classica,https://cdn.broadcastatlas.com/logos/f984ef347f313f93594d2cd94eb8854218f93475e8465c87be5cbbf08b0ba34d.webp
 Automotolachaine.fr@SD,Automoto la chaine,https://cdn.broadcastatlas.com/logos/20c0f941f8848c6aed7ef3e1d7967e4b7fd104f622d35c8e1975dacbf174af84.webp
 Hungry.us@SD,Hungry,https://cdn.broadcastatlas.com/logos/3411c488dcf2b3aec36d22c9142a91d82417963953c784189cca5375f6d48d26.webp
+RajMusixTamil.in@SD,Raj Musix Tamil,https://cdn.broadcastatlas.com/logos/9646ffffa327372f591f2187f58dbbea78483c263eaca1bcd8f34f2c9f699daa.webp
 AmericanCrimeChannel.pl@Poland,American Crime Channel,https://cdn.broadcastatlas.com/logos/03220bf5cd3c56516c70c1b7099ecc54fec35d29c4b8828b278e9cbe2000a5a1.webp
 Golden.mx@Panregional,Golden,https://cdn.broadcastatlas.com/logos/6dd05796a7174a0c14b1af8c6e6abdd3639ae8e08b4dbf96804edac89fb41966.webp
 DryBarComedyPlus.us@SD,Dry Bar Comedy+,https://cdn.broadcastatlas.com/logos/f02c2d6b9f56a827cdff58be9559b195a499aea5612892a5aa3839950cb09b57.webp
+SuperTennis.it@SD,SuperTennis,https://cdn.broadcastatlas.com/logos/c91518272b8a8b3e9ba80e287fa90ffb2aca9988869ca8c0136b1345971078f0.webp
 TTVNews.tw@SD,TTV News,https://cdn.broadcastatlas.com/logos/e8979b1469c901c4377fee924df7922f5c0fd94cce3938a446b9b7e1af65f9ce.png
 VevoCountry.us@SD,Vevo Country,https://cdn.broadcastatlas.com/logos/041a9b08c81fcefde89e5e59503a4035394403d9b7c8dee2404be136ec0e4e45.webp
 CannesLerinsTV.fr@SD,Cannes Lerins TV,https://cdn.broadcastatlas.com/logos/ba43f433b3eb5f72a7f986455cde4ef69db53dd32a6552843922faaba43143f8.webp
@@ -700,17 +722,16 @@ Clan.es@SD,Clan,https://cdn.broadcastatlas.com/logos/adcd13d9a535e1007f239736b61
 Chithiram.in@SD,Chithiram,https://cdn.broadcastatlas.com/logos/dc15f263b8d1f1bb6f18087136d728d3709acdddc22488bf939845e1db386b75.webp
 HunanTV.cn@SD,Hunan TV,https://cdn.broadcastatlas.com/logos/2d7e248f8acc8d3a6d9648bd025f673aa8b789da522ea35c22005148ab39054c.png
 d6e1f5bc-0a89-4a93-b9d1-c84f72542c53,Hunan TV,https://cdn.broadcastatlas.com/logos/2d7e248f8acc8d3a6d9648bd025f673aa8b789da522ea35c22005148ab39054c.png
-DW.de@English,DW — English,
+DW.de@English,DW — English,https://cdn.broadcastatlas.com/logos/46c0fa8ed7dd5cbba83bd4680521131687aff6b258860e44654a8115f8e3d264.webp
 TV2000.it@SD,TV2000,https://cdn.broadcastatlas.com/logos/01d60778d267370def6c6fefd12836074ddf9d12a74e12f4283a400606290d81.webp
-AlJazeera.qa@English,Al Jazeera — English,
-DDMeghalaya.in@SD,DD Meghalaya,https://cdn.broadcastatlas.com/logos/fbbca92c2b6500c64e66c3bad488e5df14824d000911e0fa3fa58301c88e4657.webp
-CCTV8K.cn@HD,CCTV-8K,
+AlJazeera.qa@English,Al Jazeera — English,https://cdn.broadcastatlas.com/logos/e7e88442f7ae5f2b506a5370191760c09a6ee919ae77ff4541079d4c672bafc0.webp
+DDUttarPradesh.in@SD,DD Uttar Pradesh,https://cdn.broadcastatlas.com/logos/9e137df59378dd37f15dcae8acb68f04891aaeb9d74872b90d6047245dcf8c7b.webp
+CCTV8K.cn@HD,CCTV-8K,https://cdn.broadcastatlas.com/logos/061802485f245d214b9b09c51d3f5ac63809bc436273ba32fb2e95f37155607d.webp
 TheGrahamNortonShow.uk@SD,The Graham Norton Show,https://cdn.broadcastatlas.com/logos/8c7c45faf95246687fe677378b20e19a3d0afc566409103b791663c084348499.webp
 TheMovieClub.in@Plus2,The Movie Club — +2,https://cdn.broadcastatlas.com/logos/43d51b5660b5ce9b16d398e84d45a8aeeca55c0efe2b53350be34cf5dd1b708b.webp
 StingraySmoothJazz.ca@SD,Stingray Smooth Jazz,https://cdn.broadcastatlas.com/logos/96caeadbbc1192702419c93aef7a54ed8e1488edd5c1059d64f0bb7fb0b9f31d.webp
 d8a6a79b-e32a-48ab-a7bc-66bf8be8ded5,Stingray Smooth Jazz,https://cdn.broadcastatlas.com/logos/96caeadbbc1192702419c93aef7a54ed8e1488edd5c1059d64f0bb7fb0b9f31d.webp
 CBSNewsBayArea.us@SD,CBS News Bay Area,https://cdn.broadcastatlas.com/logos/c5d494120e241a4b500054afaca85f23e07d40b63b863f00f53ee498007b4900.webp
-VendharTV.in@SD,Vendhar TV,https://cdn.broadcastatlas.com/logos/5dc35f36ef89480668a5bfa60a13eccbc88997d519a31c4585782ef8cf59886b.webp
 CTSNews.tw@SD,CTS News,https://cdn.broadcastatlas.com/logos/d414f60da980c4de3e7261f64296260a1d8e89e63c75d55981b58c8c7dbaf230.webp
 TodoNovelas.es@SD,Todo Novelas,https://cdn.broadcastatlas.com/logos/6b679d3c20e70332131250d0c17ebd1fd11e1283b84e148f69bf8ef450ddbb2a.webp
 AT5.nl@SD,AT5,https://cdn.broadcastatlas.com/logos/5bce04c7249b182fd99ec8de70d02bcb45bb8e847d9e4af11c4ea68f8b39a4a5.png
@@ -738,32 +759,38 @@ OckoExpres.cz@SD,Ocko Expres,https://cdn.broadcastatlas.com/logos/06f70455afb417
 MyTimeMovieNetwork.es@SD,MyTime Movie Network,https://cdn.broadcastatlas.com/logos/5d68663811df48e787a437096ca1397a0d7296cb0af85f8b9feae090dbb204d6.png
 BloombergTV.us@US,Bloomberg TV,https://cdn.broadcastatlas.com/logos/0db880fa633daf8066216459db175d32b3ac0da235b2abb7cc4604d40cca4b4e.webp
 ded5da95-9ee2-418e-a247-b3248a4c705e,Bloomberg TV,https://cdn.broadcastatlas.com/logos/0db880fa633daf8066216459db175d32b3ac0da235b2abb7cc4604d40cca4b4e.webp
-DoveChannel.us@SD,Dove Channel,
+DoveChannel.us@SD,Dove Channel,https://cdn.broadcastatlas.com/logos/bd60fe06a6add6ab76924e743dfa6605df22fb530d81aa56944f701f6118b224.webp
 NDTVProfit.in@SD,NDTV Profit,https://cdn.broadcastatlas.com/logos/bf52dc7eb492829bec77be657eb9332b57e6ef4055555265addd90e5641185a0.webp
+AyushTV.in@SD,Ayush TV,https://cdn.broadcastatlas.com/logos/50e642d5d30d6ea1797257973a50fc44313cc17f3dcc60ba7a3c60723839c4d2.webp
 AlientoVision.us@SD,Aliento Vision,https://cdn.broadcastatlas.com/logos/3adc6bab375ce92cdc7a410192b890efeaa046d104df39c10f5c4a16a91f307a.webp
 MyTimeMovieNetworkEast.us@SD,MyTime Movie Network East,https://cdn.broadcastatlas.com/logos/0641ac6cd5077e442115ecc0110a5b5d13b7e16d80bdaebab69e9b184f429c5f.png
 TGCom24.it@SD,TGCom24,https://cdn.broadcastatlas.com/logos/ec14ea7744b681528ebfde4f2a43502a68fc783ec23761147411e0939359eca0.webp
-CCTV14.cn@HD,CCTV-14,
+CCTV14.cn@HD,CCTV-14,https://cdn.broadcastatlas.com/logos/477779fe11b85a220e8c17ab4f115d0bfe338da5f9aa0bb98645c09b4b54c28b.webp
+NDRFernsehen.de@Hamburg,NDR Fernsehen,https://cdn.broadcastatlas.com/logos/480ba44c767b2432d3491f9d3c9a6626014c9a4637504e012d3368b5d466e0cb.webp
+e1199b40-8ea1-4d39-9a9c-a03681a7230a,NDR Fernsehen,https://cdn.broadcastatlas.com/logos/480ba44c767b2432d3491f9d3c9a6626014c9a4637504e012d3368b5d466e0cb.webp
 PowerNationTV.us@SD,PowerNation TV,https://cdn.broadcastatlas.com/logos/f53c35e7fc6e344fe36016837f14e1dd779b69cf7cbe1d5d65883f8eade06889.png
 CBSNewsLosAngeles.us@SD,CBS News Los Angeles,https://cdn.broadcastatlas.com/logos/451e454116e52be7fea50a0aba6e3395e77249082225a99336825851fc234223.png
 DDUrdu.in@SD,DD Urdu,https://cdn.broadcastatlas.com/logos/4f2e18cf3944f45d6e15d9be889dde7c6d03e88fbc22bbc703254523f1bde1ea.webp
-MDRFernsehen.de@SachsenAnhalt,MDR Fernsehen — Sachsen Anhalt,
-FailArmy.us@Italy,FailArmy — Italy,
+MDRFernsehen.de@SachsenAnhalt,MDR Fernsehen — Sachsen Anhalt,https://cdn.broadcastatlas.com/logos/61b9f4b7d29fd14c0a0a7a0c8735faf0d07fa66c885a1f9a87f07fe6bc202b6d.webp
+FailArmy.us@Italy,FailArmy — Italy,https://cdn.broadcastatlas.com/logos/4644f5dee6ee00999b7031c88c32dae0ad12820d9d0854fca1adf2863f5371c9.webp
 GustoTV.ca@SD,Gusto TV,https://cdn.broadcastatlas.com/logos/098c7c701ae77c1e85040de7ff5e61a624b2ac8371131085a48a271dade96d3b.webp
 NTVTelugu.in@SD,NTV Telugu,https://cdn.broadcastatlas.com/logos/dfc41d118e9ee15f7a70a368975c32a5f3c7f7e682f137b5afdd06f0fec99146.webp
 SNLVault.us@SD,SNL Vault,https://cdn.broadcastatlas.com/logos/e4083f6eb5d40f6617a69358a71ccbf99f4449bb3968a542085e64e4f58ecea7.webp
+DDKisan.in@SD,DD Kisan,https://cdn.broadcastatlas.com/logos/fa124af349d6f44a03369693ca3f655eb09a8dd5bfde6ed49c3c7d6969dc4e8c.webp
 Wonder.uk@SD,Wonder,https://cdn.broadcastatlas.com/logos/34e9f5f17fc5cd7f9a1cf2b129d3f14ecbb3d8f343a76f4c18d3392b996b0992.webp
+R9.at@SD,R9,https://cdn.broadcastatlas.com/logos/6ffb70896a6ad9c56e62d5ced9cb134a4af98437751733ec7bd3cfe5ecc8cf53.webp
 ETVCinema.in@SD,ETV Cinema,https://cdn.broadcastatlas.com/logos/b11e532b46cf30f98cef85b72424582017a7ea623d6f786eea7f86e2e572e6fa.webp
 Mangas.fr@SD,Mangas,https://cdn.broadcastatlas.com/logos/5d8007016537f0b7f630316c906244e1220299cc61e43793c6a65bdddda88a0b.webp
 ABCTVPlus.au@Sydney,ABC TV Plus,https://cdn.broadcastatlas.com/logos/409afa600ab4c790db555202b00a99911cffb361a0ec843baa1f008ee8800ecf.webp
 MysteryTV.us@UK,Mystery TV,https://cdn.broadcastatlas.com/logos/33027e9a59fe9ce880b54ae04085d6f43ce936b923f776f89110b36c7678bd78.webp
-ORFIII.at@HD,ORF III,
+ORFIII.at@HD,ORF III,https://cdn.broadcastatlas.com/logos/162daf2b444242fb4223943d2ccc5f76020a445741785aea7484bc6a488a1b15.webp
 RepublicTV.in@SD,Republic TV,https://cdn.broadcastatlas.com/logos/34785c41a54265a5d44ee15f928019046451a15d002a6e7db99b2aac67e54bc2.webp
 BhojpuriCinema.in@SD,Bhojpuri Cinema,https://cdn.broadcastatlas.com/logos/d59022cc7f145bf0d8d22db44b6f665f6853565150e1fc93058c22627410500d.webp
 ThisOldHouse.us@SD,This Old House,https://cdn.broadcastatlas.com/logos/48d265de0ce39ae2a063f6aa13dc81bfbef749bb50df78b9bfd0fc1f3613e436.png
 EstrellaGames.us@SD,Estrella Games,https://cdn.broadcastatlas.com/logos/eeecce9366182f6b795fa667f6b06e7f2687d139fc8f96078b8ca3d45c046e45.webp
 talkSPORT.uk@SD,talkSPORT,https://cdn.broadcastatlas.com/logos/62553131a24b6edaccded1643ad268856b53a37e14dfc25333b4ed36f3cea5d9.png
 Okey.my@SD,Okey,https://cdn.broadcastatlas.com/logos/7071a3016557540b5eaf774b7cb31e041e8eae876b1719adfdec0b4b2fe92bf2.webp
+GoodnessTV.in@SD,Goodness TV,https://cdn.broadcastatlas.com/logos/01a061670b094d10983797c2dc9a75788e7d0ff9e84ac0d8bd818d8345cd7e0c.webp
 AniplusAsia.sg@SD,Aniplus Asia,https://cdn.broadcastatlas.com/logos/427303eb82a4ece13be975b50e54c7ce75ec842179e37a77941316d1fb37c3fc.webp
 TNAWrestlingChannel.pl@SD,TNA Wrestling Channel,https://cdn.broadcastatlas.com/logos/a7c647c0f85051701bc28e9d4c3a5ebdb2ddd1fad19eb5a2ca13fafb7fa48eeb.webp
 RealitateaPlus.ro@SD,Realitatea Plus,https://cdn.broadcastatlas.com/logos/8bcefc1431b254d299321f0240e3f355876fc7dfb970cb8e87f962ecfc88b62b.webp
@@ -773,6 +800,7 @@ CBSNewsMiami.us@SD,CBS News Miami,https://cdn.broadcastatlas.com/logos/9f9169f0d
 GameShowNetwork.us@East,Game Show Network,https://cdn.broadcastatlas.com/logos/4099f200ae4156d56f85a640c11567febeba0e7643f4b6d6760b2bcabdcf5ae4.webp
 LEquipe.fr@SD,L&apos;Equipe,https://cdn.broadcastatlas.com/logos/90e082bd6ccd1ed6f0744d22da90dc4b5428f2d2bd28de7e9402f8fcedd3339c.webp
 TopGear.uk@SD,Top Gear,https://cdn.broadcastatlas.com/logos/a33073538dc072862df8f07840419b7bd1f43e658b2b29a4528d12a49593c179.webp
+Cristovision.co@SD,Cristovision,https://cdn.broadcastatlas.com/logos/fa111989cd52ddb88003b8cf6bfb793590ad9e530b01979838575d928bae6ca3.webp
 MidsomerMurders.us@SD,Midsomer Murders,https://cdn.broadcastatlas.com/logos/2ba76694b24bbb158f10f22a73fe3dea35c26a87954e56d126423c3ee56dc746.png
 AfroLandTV.us@SD,AfroLandTV,https://cdn.broadcastatlas.com/logos/e20dcd20f0a1c236ed3da462b1d2629a6a97026d4010fbdac15ff9bde99be025.webp
 TV9Telugu.in@SD,TV9 Telugu,https://cdn.broadcastatlas.com/logos/9fabc3ec5bf57152375a07cdd08011014242baed24908e2553210a7d2d7ba84b.webp
@@ -788,7 +816,7 @@ C31Melbourne.au@SD,C31 Melbourne,https://cdn.broadcastatlas.com/logos/82f52f255e
 Animaux.fr@SD,Animaux,https://cdn.broadcastatlas.com/logos/eb2dc21d151efad88685ebb1e226645d4f7c98a5208edaccf9b40ac1ddebad31.webp
 MLB.us@SD,MLB,https://cdn.broadcastatlas.com/logos/7a99db7455a04ec683ac57ecbb0367d51198b20393dfe9e198fedbabaf95e9c7.webp
 TheWeatherChannel.us@SD,The Weather Channel,https://cdn.broadcastatlas.com/logos/84571659cb66e70a00d454bc006768cb1a0a63168602bf67c6d91ba7130e429b.webp
-BBCTwo.uk@HD,BBC Two,
+BBCTwo.uk@HD,BBC Two,https://cdn.broadcastatlas.com/logos/bfdf61eb576d8522a8013f690683a4b68f2fcf5ad5ee57ca19beb44ad58f225f.webp
 CCTVStormMusic.cn@HD,CCTV-Storm Music,https://cdn.broadcastatlas.com/logos/5153b0d71c96e63572e5d93a35a9b34a6832750cf0ac7663d480d4df00be81f4.webp
 ThePriceIsRightTheBarkerEra.us@SD,The Price Is Right: The Barker Era,https://cdn.broadcastatlas.com/logos/b6c6746f3a4b43429371fb07c5acfcdf529605e5f3c71319dc88823dea5dab5f.png
 ETVAndhraPradesh.in@SD,ETV Andhra Pradesh,https://cdn.broadcastatlas.com/logos/dd4e98429e0d40e5593d5bb2d37e8346d38137e12de3cfc6a75682ca61bfa06d.webp
@@ -797,6 +825,7 @@ f13e1b16-fa8f-40ca-9e28-0a0bff171d5e,GoodNews TV,https://cdn.broadcastatlas.com/
 TheDesignNetwork.us@SD,The Design Network,https://cdn.broadcastatlas.com/logos/5f229b5158463309e8460d1a78cf645c807e5f870a72d68d63f51845ba4a1015.png
 AajTak.in@SD,Aaj Tak,https://cdn.broadcastatlas.com/logos/cb143743902a0864cf0e2971281c3321c11f9a735ed3da604d9bf08800b3ef20.webp
 Prime9News.in@SD,Prime9 News,https://cdn.broadcastatlas.com/logos/283d55b25303e04e5519e70f55e1b3854a433fe6442848d11649b7c00668d2e5.webp
+EpicBhojpuri.in@SD,Epic Bhojpuri,https://cdn.broadcastatlas.com/logos/9992b2e67583365e26cb0c72bd62c847d1dafd2d0f55142997df375d0f421714.webp
 VevoRB.us@SD,Vevo R&amp;B,https://cdn.broadcastatlas.com/logos/eb843067df4f4bcea998a35805eb4d1254b5d485ddec36e023faba8003ecadc6.webp
 EspresoTV.ua@SD,Espreso TV,https://cdn.broadcastatlas.com/logos/5de96f82e188d30f4c472e7e72b3cd39872dee07a4d053dc20f06aee37452c68.webp
 StingrayDJAZZ.ca@SD,Stingray DJAZZ,https://cdn.broadcastatlas.com/logos/d38c853aa5886d56846c5b60b3c881ebe9f6b407358a070d150c1a284ad96846.webp
@@ -804,7 +833,7 @@ f3058ca4-8729-4903-8d70-fece3b6cc20d,Stingray DJAZZ,https://cdn.broadcastatlas.c
 WomensSportsNetwork.us@SD,Women&apos;s Sports Network,https://cdn.broadcastatlas.com/logos/6741268e996a42d9e52ceb1d19d7f6d8c7a953f4d1980231f8b6b154411d3051.webp
 Choppertown.us@SD,Choppertown,https://cdn.broadcastatlas.com/logos/907e3b91b1c27abac56ade62cc870d05d0438bf7926890a2fd696798c694ed7c.webp
 La1.es@SD,La 1,https://cdn.broadcastatlas.com/logos/ed365a20408d10ce8ad65c1e33172d5252500e0269046bde543d45da524f7538.svg
-WorldPokerTour.us@UK,World Poker Tour — UK,
+WorldPokerTour.us@UK,World Poker Tour — UK,https://cdn.broadcastatlas.com/logos/157d1511a4d022f44843ad28bf717fe4e98f0ab9454567579dd6c6eccc4a0a49.webp
 ToutelHistoire.fr@SD,Toute l&apos;Histoire,https://cdn.broadcastatlas.com/logos/9c7b8bb7746e2cc112c80afc4fc5733f117308965c71a60b15550c0f22355c24.webp
 France24.fr@English,France 24 — English,https://cdn.broadcastatlas.com/logos/2197ea3279337fb6dddd1c8c4a3645ce78a8565c6dc2f10a5a9a59b172b74483.webp
 f40d85c9-b3f9-4c39-b085-5118c1c1dfc6,France 24 — English,https://cdn.broadcastatlas.com/logos/2197ea3279337fb6dddd1c8c4a3645ce78a8565c6dc2f10a5a9a59b172b74483.webp
@@ -817,7 +846,7 @@ RACERInternational.pl@FAST,RACER International,https://cdn.broadcastatlas.com/lo
 Vevo2K.us@SD,Vevo 2K,https://cdn.broadcastatlas.com/logos/62b507e8f56c94c589a4cb46d9fa2ea3284a5d7e0cef5b22568e3e3026115f06.webp
 CNNenEspanol.us@SD,CNN en Espanol,https://cdn.broadcastatlas.com/logos/0d21454a9a4f6766590e3b3c002b28e5a24a7994162ac93bc46de4cd50291f67.webp
 Wired2FishTV.us@SD,Wired2FishTV,https://cdn.broadcastatlas.com/logos/1e953920b81aec14d8f04d941a698d1704f1696a31e46677cb1bd7ed0879a171.webp
-FIFAPlus.uk@HispanicAmerica,FIFA+ — Hispanic America,
+FIFAPlus.uk@HispanicAmerica,FIFA+ — Hispanic America,https://cdn.broadcastatlas.com/logos/6f088004e457ae967c8e82e821c86a62992ade67769c316559b8ab850a95e890.webp
 DeluxeRap.de@SD,Deluxe Rap,https://cdn.broadcastatlas.com/logos/4cbc7c288db148041ff831b021ad739665eab045e3ff24290307234c8ea1c49f.webp
 SparkTV.uk@SD,Spark TV,https://cdn.broadcastatlas.com/logos/4b4d7acd2cb536f45f23531b98c48703f7a991b5645aa14efead813b5a654e2c.webp
 MBCMasr.eg@SD,MBC Masr,https://cdn.broadcastatlas.com/logos/b374c177adba062f71285bb6c11f9c76d4e07dfaee60bc0c1a5c1aec353cd261.webp
@@ -826,7 +855,7 @@ StingrayKaraoke.ca@SD,Stingray Karaoke,https://cdn.broadcastatlas.com/logos/a53b
 f9883ba8-6285-4929-b5b8-01af902dfbb8,Stingray Karaoke,https://cdn.broadcastatlas.com/logos/a53b8b89caf98943c39e7ae5b59b1e8fe2634c43403f1a07abd2987606a12845.webp
 ABCNewsLive.us@SD,ABC News Live,https://cdn.broadcastatlas.com/logos/81604b3d73949ed5406c8abcd009156b8501d80d63cc41366783db9fd9a79a81.webp
 OneMusicTelevision.de@SD,One Music Television,https://cdn.broadcastatlas.com/logos/44d3988692685f6a8ec1272d4271f50ec5eeb8f048ec95a04c58b5627354498e.webp
-HalkTV.tr@SD,Halk TV,
+HalkTV.tr@SD,Halk TV,https://cdn.broadcastatlas.com/logos/2212d81793f9537c59811ff26874e6ab2d4a10a698b3d221bc9fb5e59c9e87ba.png
 BomCine.es@SD,Bom Cine,https://cdn.broadcastatlas.com/logos/46cec23884dbf5bc62e40b366e7db0a162933496c7146ce2f18cc91872e22d9a.png
 TinyHouseNation.us@SD,Tiny House Nation,https://cdn.broadcastatlas.com/logos/51dd5db5d9ecbae291f165db553c83747a96a0de915d5e5bb96e28d08aba0caa.png
 CCTV15.cn@SD,CCTV-15,https://cdn.broadcastatlas.com/logos/311666cc4c43c60c9f8672608477c3f91774f2e016939742dcfd7f11769f58c9.webp
@@ -835,7 +864,7 @@ RotanaClassic.sa@SD,Rotana Classic,https://cdn.broadcastatlas.com/logos/b0dff5d9
 DaystarTV.us@SD,Daystar TV,https://cdn.broadcastatlas.com/logos/92a7ecff19b2edc53f571ded714df3f343548120018b66d4b95e2c7deef9b107.webp
 SonyOneBlacklist.fr@HD,Sony One Blacklist,https://cdn.broadcastatlas.com/logos/7a3dbe378843ba7217c3e5ee206be4ab9cedef6031fa8411ef172c7dac8b1bc1.webp
 PBSNature.us@SD,PBS Nature,https://cdn.broadcastatlas.com/logos/05b57a4c0338805421f6206899d2bf0e65be3a5f556c7b4d8f409abc50429260.webp
-BBCNews.uk@Africa,BBC News — Africa,
+BBCNews.uk@Africa,BBC News — Africa,https://cdn.broadcastatlas.com/logos/a59d8d9d332064293e74e7231455bd49ee6e32e37554caf49b159f753057309c.webp
 TennisChannel.us@SD,Tennis Channel,https://cdn.broadcastatlas.com/logos/27899f9ed94d01a33d394d653a4825474a4e78eebefabf0ac17b059b5f077439.webp
 EuronewsItalian.fr@SD,Euronews Italian,https://cdn.broadcastatlas.com/logos/d3ab2e381ba1c4f4e8b582954067723db49cc904a08de2dd165d696bf3fb3e6e.webp
 RajDigitalPlus.in@SD,Raj Digital Plus,https://cdn.broadcastatlas.com/logos/2bff48b2c4c1fabf342ed8faf5fadf6f5cda78f8114448708c141f40c1f4cbd4.webp
