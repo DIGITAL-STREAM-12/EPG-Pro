@@ -136,6 +136,7 @@ Repretel 11,Repretel 11
 Sinart 13 CR,Sinart 13 CR
 quinceucr.cr,Quince UCR
 trivision.cr,Trivisión
+RetroTV.cr,Retro TV CR
 Extra TV 42,Extra TV 42
 I353.114182.schedulesdirect.org,FUTV
 Fox Sports CR,Fox Sports CR
