@@ -1,681 +1,596 @@
-# Fuente: https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml?sincompresion
-0000,Sin información disponible,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0000.png
-0001,Programación Variada,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0001.png
-0002,PPV Eventos,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0002.png
-0101,Telecanal,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0101.png
-0102,La Red,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0102.png
-0103,TV Más,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0103.png
-0104,TVN,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0104.png
-0105,Mega,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0105.png
-0106,Chilevisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0106.png
-0107,Canal 13,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0107.png
-0108,UCV TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0108.png
-0109,Mega 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0109.png
-0110,TVR,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0110.png
-0111,Zona Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0111.png
-0112,Via X,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0112.png
-0113,13c,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0113.png
-0114,13 Rec,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0114.png
-0115,UChile TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0115.png
-0116,TV Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0116.png
-0117,TVN 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0117.png
-0118,Suyai TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0118.png
-0119,DOCU,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0119.png
-0120,Vía X 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0120.png
-0121,Mega Ficción,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0121.png
-0122,El 3 de Conce,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0122.png
-0123,Bombi TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0123.png
-0124,ISB - Iglesia en San Bernardo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0124.png
-0125,MiRadio TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0125.png
-0126,Antofagasta TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0126.png
-0127,Visión Plus TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0127.png
-0128,Arica TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0128.png
-0129,Lanco TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0129.png
-0130,TVO San Vicente de Tagua Tagua,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0130.png
-0131,ATV Valdivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0131.png
-0132,Iquique TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0132.png
-0133,Canal 2 San Antonio,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0133.png
-0134,SextaVisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0134.png
-0135,UCV2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0135.png
-0137,Hobikka TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0137.png
-0138,Tevex,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0138.png
-0139,ContiVisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0139.png
-0140,El Pingüino TV Punta Arenas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0140.png
-0141,Patagonia Radio TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0141.png
-0142,TV Senado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0142.png
-0143,Cámara de Diputados Televisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0143.png
-0144,Holvoet TV Copiapó,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0144.png
-0145,ITV Patagonia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0145.png
-0146,Radio América TV La Serena,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0146.png
-0147,TV USACH,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0147.png
-0148,Telecanal Santa Cruz,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0148.png
-0149,Canal VTV Los Andes,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0149.png
-1149,Canal VTV Quillota,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0149.png
-0150,Sur TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0150.png
-0151,Calama TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0151.png
-0152,TV Más 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0152.png
-0153,Canal 9 Bío-Bío Televisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0153.png
-0155,Canal TVU,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0155.png
-0156,UESTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0156.png
-0157,UTalca TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0157.png
-0158,Ruidos TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0158.png
-0159,Puranoticia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0159.png
-0160,13 Realities,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0160.png
-0161,13 Cultura,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0161.png
-0162,13 Pop,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0162.png
-0163,13 Festival,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0163.png
-0164,13 Teleseries,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0164.png
-0165,Nativa TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0165.png
-0166,Chilevisión Contigo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0166.png
-0167,Marga Marga TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0167.png
-0168,Thema TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0168.png
-0169,Canal 2 Vallenar,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0169.png
-0170,TV 2 Choapa,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0170.png
-0171,Girovisual,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0171.png
-0172,Vox Populi Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0172.png
-0173,En Linea Maule,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0173.png
-0174,TV5 Linares,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0174.png
-0175,TeleAngol,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0175.png
-0176,Pucón TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0176.png
-0177,T-ViNet TV Digital,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0177.png
-0178,Décima TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0178.png
-0179,Canal 2 Quellón,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0179.png
-0180,CHV de Culto,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0180.png
-0181,Porcel TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0181.png
-0182,AE Radio,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0182.png
-0183,Agricultura TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0183.png
-0184,Canal 15 TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0184.png
-0185,Romántica TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0185.png
-0186,La Nuestra Radio Streaming,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0186.png
-0187,Radio Hoy,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0187.png
-0188,Radio Infinita,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0188.png
-0189,La Metro,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0189.png
-0190,Polar TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0190.png
-0191,Soberanía TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0191.png
-0192,Puerto Montt TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0192.png
-0193,Radio Beethoven,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0193.png
-0194,Silver TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0201,Canal 24 Horas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0201.png
-0202,CNN Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0202.png
-0203,BíoBío TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0203.png
-0204,Telesur,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0204.png
-0205,DW Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0205.png
-0206,France 24 Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0206.png
-0207,CHV Noticias,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0207.png
-0208,Meganoticias,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0208.png
-0209,RT Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0209.png
-0210,CNN en Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0210.png
-0211,DNews,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0211.png
-0212,NTN 24,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0212.png
-0213,EuroNews,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0213.png
-0214,T13 en Vivo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0214.png
-0215,CNN International,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0215.png
-0216,BBC News,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0216.png
-0217,Fox News Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0217.png
-0218,TVE 24h,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0218.png
-0219,NHK World,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0219.png
-0220,Rai Italia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0220.png
-0221,CGTN Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0221.png
-0222,NHK World Premium,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0222.png
-0223,Al Jazeera • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0223.png
-1223,Al Jazeera • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0223.png
-0224,TV5 Monde,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0224.png
-0225,Arirang TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0225.png
-0226,Megatiempo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0226.png
-0301,NTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0301.png
-0302,ETC TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0302.png
-0303,Nickelodeon • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png
-1303,Nickelodeon • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png
-0304,Disney Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png
-1304,Disney Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png
-0305,Cartoon Network • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0305.png
-1305,Cartoon Network • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0305.png
-0306,ZooMoo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0306.png
-0307,Nick Jr,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png
-0308,Tooncast,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0308.png
-0309,DreamWorks TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0309.png
-0310,BabyFirst TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0310.png
-0311,Disney Junior • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0311.png
-1311,Disney Junior • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0311.png
-0313,EnerGeek,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0313.png
-0314,EnerGeek FAN,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0314.png
-0315,Canal Infantil,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0315.png
-0316,Baby TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0316.png
-0317,Plim Plim TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0317.png
-0318,BitMe,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0318.png
-0319,FunBox,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0319.png
-0320,Senpai TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0320.png
-0321,Kidoo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0321.png
-0322,Vía X eSports,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0322.png
-0323,Discovery Kids • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0323.png
-1323,Discovery Kids • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0323.png
-0324,Cartoonito • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0324.png
-1324,Cartoonito • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0324.png
-0325,FMH Animotion,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0325.png
-0329,Fix y Foxi,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0329.png
-0401,TNT Sports Premium • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0401.png
-0403,TNT Sports • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png
-0404,TNT Sports Premium • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png
-0405,BeIN Sports Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0405.png
-0406,BeIN Sports Xtra Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0406.png
-0407,NBA TV • Canadá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0407.png
-1407,NBA TV • Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0407.png
-0408,Liga 1 Max • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0408.png
-0409,TyC Sports • Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png
-1409,TyC Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png
-2409,TyC Sports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/2409.png
-3409,TyC Sports 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/3409.png
-0410,Teletrak TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0410.png
-0411,ESPN • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-1411,ESPN • Argentina / Sur,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-3411,ESPN • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-4411,ESPN • México / Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0411.png
-0412,ESPN 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-1412,ESPN 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-3412,ESPN 2 • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-4412,ESPN 2 • Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-5412,ESPN 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-6412,ESPN 2 • Perú / Sur,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0412.png
-0413,ESPN 3 • Cono Sur,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0413.png
-1413,ESPN 3 • Norte,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0413.png
-2413,ESPN 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0413.png
-0414,ESPN 4 • Sudamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0414.png
-1414,ESPN 4 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0414.png
-2414,ESPN 4 • Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0414.png
-0415,ESPN 5 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0415.png
-1415,ESPN 5 • Sudamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0415.png
-2415,ESPN 5 • Centroamérica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0415.png
-3415,ESPN 5 • LATAM,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0415.png
-0416,ESPN 6 • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0416.png
-0417,ESPN 7 • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0417.png
-0418,ESPN Premium • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png
-1418,ESPN Premium • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png
-0419,Claro Sports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0419.png
-0420,Claro Sports 2 • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0420.png
-1420,Claro Sports 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0420.png
-0421,CDO 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0421.png
-0422,CDO Premium • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0422.png
-0423,Adrenalina Sports Network • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0423.png
-0424,DAZN F1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0424.png
-0425,ESPN Deportes • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0425.png
-0427,Eurosport 1 • España,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0427.png
-0428,Eurosport 2 • España,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0428.png
-0429,Win Sports • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0429.png
-0430,Win Sports Plus • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0430.png
-0431,DSports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0431.png
-1431,DSports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0431.png
-2431,DSports • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0431.png
-0432,DSports 2 • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0432.png
-1432,DSports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0432.png
-2432,DSports 2 • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0432.png
-0433,DSports Plus • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0433.png
-1433,DSports Plus • Chile,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0433.png
-0434,DeporTV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0434.png
-0436,Nación Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0436.png
-0437,Nación Deportes 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0437.png
-0438,Nación Deportes 3 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0438.png
-0439,Nación Deportes Premium • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0439.png
-0440,Fox Deportes • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0440.png
-0441,TUDN • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0441.png
-0442,Azteca Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0442.png
-0444,UFC • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0444.png
-0445,Tennis Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0445.png
-0446,Golf Channel • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0446.png
-1446,Golf Channel • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0446.png
-0447,RedBull TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0447.png
-0448,DSports Básico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0448.png
-0449,DSports Premium,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0449.png
-0451,Fox Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0451.png
-0452,Fox Sports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
-0453,Fox Sports 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
-0454,Liga 1 • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0455,Movistar Deportes • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0456,América Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0457,PX Sports • América Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0458,Tigo Sports • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0459,NFL Network • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0460,TVC Deportes • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0461,TVC Deportes 2 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0501,Stingray IConcerts,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0501.png
-0502,MTV Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0502.png
-0503,Concert Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0503.png
-0504,HTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0504.png
-0505,Kids Stars,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0505.png
-0507,TeleHit,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0507.png
-0508,Telehit Música,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0508.png
-0509,Telehit Música Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0509.png
-0510,Quiero Música en mi Idioma,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0510.png
-0511,MTV Live • USA,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0511.png
-0515,Teleritmo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0515.png
-0516,Bandamax,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0516.png
-0517,Mi Música Hits,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0517.png
-0518,Mi Música KPop,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0518.png
-0519,Mi Música Romántica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0519.png
-0520,Mi Música Popular,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0520.png
-0521,Mi Música Reggaetón,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0521.png
-0522,Mi Música Salsa,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0522.png
-0523,Mi Música Regional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0523.png
-0524,Mi Música Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0524.png
-0526,Karavana TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0526.png
-0527,Karavana Urbano,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0527.png
-0528,OLD Music,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0528.png
-0529,KPOP,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0529.png
-0530,Exa TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0530.png
-0531,MTV U,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0531.png
-0532,MTV Classic,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0532.png
-0533,Allegro,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0533.png
-0534,CM El canal de la música,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0534.png
-0535,VM Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0535.png
-0536,Carolina TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0536.png
-0538,Claro Música Sin Límites,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0538.png
-0539,OH! Jazz,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0539.png
-0540,Rumba TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0540.png
-0541,Telenostalgia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0541.png
-0542,TierraMia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0542.png
-0543,Music TOP,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0543.png
-0544,Video Rola,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0544.png
-0545,Trace Latina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-0601,Discovery Home &amp; Health • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
-1601,Discovery Home &amp; Health • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
-2601,Discovery Home &amp; Health • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
-3601,Discovery Home &amp; Health • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png
-0602,Discovery Turbo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0602.png
-0603,HGTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0603.png
-0604,Investigation Discovery • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0604.png
-1604,Investigation Discovery • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0604.png
-2604,Investigation Discovery • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0604.png
-0605,Love Nature,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0605.png
-0606,E! Entertainment TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0606.png
-0607,Discovery World,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0607.png
-0608,Food Network,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0608.png
-0609,Lifetime • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0609.png
-1609,Lifetime • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0609.png
-0610,El Gourmet • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0610.png
-1610,El Gourmet • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0610.png
-0611,Tlnovelas • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0611.png
-1611,Tlnovelas • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0611.png
-0612,Kanal D Drama,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0612.png
-0613,Pasiones • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0613.png
-1613,Pasiones • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0613.png
-0614,Sun Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0614.png
-0615,Telemundo Internacional • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
-1615,Telemundo Internacional • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
-0616,Univisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0616.png
-0617,Galavisión • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
-1617,Galavisión • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
-0618,Atreseries • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
-1618,Atreseries • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
-2618,Atreseries • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
-0619,AMC Series,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0619.png
-0620,ARTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0620.png
-0621,Eurochannel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0621.png
-0622,Europa Europa,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png
-0623,Enlace,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0623.png
-0624,Enlace Juvenil,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0624.png
-0625,EWTN • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0625.png
-1625,EWTN • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0625.png
-0626,Nuevo Tiempo,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0626.png
-0627,MaríaVisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0627.png
-0628,Bethel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0628.png
-0629,Canal Luz,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0629.png
-0630,Azteca Internacional • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0630.png
-1630,Azteca Internacional • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0630.png
-0631,Az Corazón,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0631.png
-0632,UCL TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0632.png
-0633,IVC Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0633.png
-0634,Unicable,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0634.png
-0635,Az Clic,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0635.png
-0636,TVE Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0636.png
-0637,Star TVE,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0637.png
-0638,ESNE TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0638.png
-0639,Cristovisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0639.png
-0640,Unife,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0640.png
-0641,Discovery Familia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0641.png
-0642,UniMás • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0642.png
-1642,UniMás • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0642.png
-0643,HispanTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0643.png
-0644,Novelísima,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0644.png
-0646,Universo • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0646.png
-1646,Universo • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0646.png
-0647,Telemundo Puerto Rico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0647.png
-0648,El Garage TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0648.png
-0649,Telemundo Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0649.png
-1649,Telemundo Oeste,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0649.png
-0701,Discovery Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
-1701,Discovery Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
-2701,Discovery Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
-3701,Discovery Channel • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
-0702,National Geographic • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0702.png
-2702,National Geographic • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0702.png
-0703,Discovery Science,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0703.png
-0704,Discovery Theater,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0704.png
-0705,Animal Planet • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0705.png
-1705,Animal Planet • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0705.png
-2705,Animal Planet • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0705.png
-0706,History Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0706.png
-1706,History Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0706.png
-2706,History Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0706.png
-0707,History 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0707.png
-0708,TLC • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
-1708,TLC • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
-2708,TLC • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0708.png
-0709,Atlas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0709.png
-0710,¡Hola! TV • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0710.png
-1710,¡Hola! TV • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0710.png
-0711,Curiosity Stream,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0711.png
-0712,13 Viajes,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0712.png
-0713,13 Cocina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0713.png
-0714,13 Deportes,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0714.png
-0715,INTI,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0715.png
-0716,Teatrix,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0716.png
-0801,Star Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0801.png
-1801,Star Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0801.png
-2801,Star Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0801.png
-3801,Star Channel • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0801.png
-0802,Canal DHE,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0802.png
-0804,Universal TV • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
-1804,Universal TV • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
-2804,Universal TV • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0804.png
-0805,TNT • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
-1805,TNT • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
-2805,TNT • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
-3805,TNT • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0805.png
-0806,Sony Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
-1806,Sony Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
-3806,Sony Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0806.png
-0807,TCM,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0807.png
-0808,A&amp;E • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0808.png
-1808,A&amp;E • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0808.png
-0809,USA Network,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png
-0810,Sony Movies,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0810.png
-0811,FX • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0811.png
-1811,FX • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0811.png
-0812,Comedy Central • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0812.png
-1812,Comedy Central • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0812.png
-0813,HBO • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
-1813,HBO • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
-2813,HBO • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0813.png
-0814,HBO 2 • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0814.png
-1814,HBO 2 • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0814.png
-0815,HBO Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0815.png
-0816,HBO Family,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0816.png
-0817,HBO Signature,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0817.png
-0818,HBO Mundi,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0818.png
-0819,HBO Pop,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0819.png
-0820,HBO Xtreme,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0820.png
-0821,Golden • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0821.png
-1821,Golden • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0821.png
-0822,Golden Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0822.png
-0823,Golden Edge • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0823.png
-1823,Golden Edge • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0823.png
-0824,Golden Premier,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0824.png
-1824,Golden Premier 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0824.png
-0825,Cine Familiar,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0825.png
-0826,Cine Hispano,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0826.png
-0827,Cine Premium,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0827.png
-0828,Cine Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png
-0829,Space • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
-1829,Space • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
-2829,Space • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
-3829,Space • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0829.png
-0830,De Película • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0830.png
-1830,De Película • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0830.png
-0831,Clover Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0831.png
-0832,Warner Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0832.png
-1832,Warner Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0832.png
-0833,TNT Series • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
-2833,TNT Series • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0833.png
-0834,Studio Universal • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
-1834,Studio Universal • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
-2834,Studio Universal • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0834.png
-0835,TNT Novelas,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0835.png
-0836,AMC • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0836.png
-1836,AMC • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0836.png
-0837,Las Estrellas • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-1837,Las Estrellas • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-3837,Las Estrellas • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-4837,Las Estrellas • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0837.png
-0838,MultiPremier,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0838.png
-0839,Multicinema,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0839.png
-0840,Cinemax • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
-1840,Cinemax • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
-2840,Cinemax • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0840.png
-0841,Universal Cinema • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
-1841,Universal Cinema • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0841.png
-0842,Universal Crime • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0842.png
-1842,Universal Crime • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0842.png
-0843,Universal Reality • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0843.png
-1843,Universal Reality • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0843.png
-0844,Universal Premiere • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0844.png
-1844,Universal Premiere • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0844.png
-0845,Universal Comedy • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0845.png
-1845,Universal Comedy • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0845.png
-0846,Cinecanal • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
-1846,Cinecanal • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
-2846,Cinecanal • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0846.png
-0847,AXN • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
-1847,AXN • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
-2847,AXN • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
-3847,AXN • Feed 4,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0847.png
-0848,Az Cinema,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0848.png
-0850,Adult Swim • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0850.png
-1850,Adult Swim • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0850.png
-0851,Film &amp; Arts • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0851.png
-1851,Film &amp; Arts • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0851.png
-0852,FMH Movies,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0852.png
-0853,FMH Family,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0853.png
-0854,FMH Kids,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0854.png
-0855,Pánico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0855.png
-0856,Antena 3 Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0856.png
-0857,Canal Claro,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0857.png
-0858,Claro Cinema,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0858.png
-0859,Mórbido TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0859.png
-0863,Five Star Max,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0863.png
-0864,Action Max,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0864.png
-0865,More Max,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0865.png
-0866,Daystar en Español,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0866.png
-0867,De Película Clásico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0867.png
-0868,De Película Plus,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0868.png
-0870,A3 Cine,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0870.png
-0901,Zapping Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0901.png
-0902,KNino TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0902.png
-0906,TV Globo Brasil • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
-2906,TV Globo Brasil • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0906.png
-0973,ZTV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0973.png
-0974,ZTV 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0974.png
-0975,ZKids,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0975.png
-0976,AVI,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0976.png
-0977,AVI Rewind,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0977.png
-0978,AVI Kids,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0978.png
-0979,AVI Retrotoons,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0979.png
-0980,AVI Action,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0980.png
-0981,AVI Horizon,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0981.png
-0982,AVI Garage,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0982.png
-0983,AVI Music,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0983.png
-0984,AVI Concert,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0984.png
-0985,ENT Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0985.png
-0986,ENT Movies,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0986.png
-0987,ENT Family,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0987.png
-0988,ENT Extreme,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0988.png
-0989,ENT Comedy,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0989.png
-0990,ENT Drama,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0990.png
-0991,ENT Classic,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0991.png
-0992,ENT Life,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0992.png
-0993,Totalmusic,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0993.png
-0994,Totalmusic 80s,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0994.png
-0995,Totalmusic 2000s,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0995.png
-0996,AVI Jr,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-ar0001,Canal Siete • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0001.png
-ar0002,Telefe • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0002.png
-ar1002,Telefe • Córdoba, Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar1002.png
-ar2002,Telefe • Rosario, Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0002.png
-ar3002,Telefe • Santa Fe, Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0002.png
-ar4002,Telefe • Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar4002.png
-ar0003,El Trece • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0003.png
-ar0004,El Nueve • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0004.png
-ar0005,América TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0005.png
-ar0006,Net TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0006.png
-ar0007,Alpha TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0007.png
-ar0008,Encuentro • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0008.png
-ar0009,Mix TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0009.png
-ar0010,Paka Paka • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0010.png
-ar0011,TN • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0011.png
-ar0012,C5N • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0012.png
-ar0013,Crónica TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0013.png
-ar0014,Canal 26 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0014.png
-ar0015,LN+ • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0015.png
-ar0016,A24 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0016.png
-ar0017,IP Noticias • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0017.png
-ar0018,Multivisión Federal • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0018.png
-ar0019,Tele 10 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0019.jpg
-ar0020,Canal 11 de Salta • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0020.jpg
-ar0021,Argentinísima Satelital • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0021.png
-ar0022,Metro • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0022.png
-ar0023,Canal de la Ciudad • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0023.png
-ar0024,24-7 Canal de Noticias • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0024.jpg
-ar0025,Canal Rural • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0025.png
-ar0026,Telediario • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0026.jpg
-ar0027,T5 Satelital • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0027.png
-ar0028,Ciudad Magazine • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0028.png
-ar0029,Telemax • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0029.png
-ar0030,Canal 7 Santiago del Estero • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0030.jpg
-ar0031,Canal 12 Córdoba • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0031.jpg
-ar0032,Canal 10 Córdoba • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0032.jpg
-ar0033,Doce TV Posadas • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0033.jpg
-ar0034,Canal 14 de Tic • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0034.jpg
-ar0035,+Perfil • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/ar0035.jpg
-ar0036,Chacra TV • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0036.png
-bo0001,Bolivia TV (Canal 7),https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0002,Unitel • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0003,Red Uno • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0004,ATB • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0005,Bolivisión • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0006,PAT • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0007,Cadena A • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0008,RTP • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-bo0009,F10 • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/bo0009.jpg
-bo0010,Gigavisión • Bolivia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/bo0010.jpg
-co0001,Caracol Televisión • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png
-co1001,Caracol TV • Internacional,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co1001.png
-co0002,Canal RCN • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png
-co0003,Canal 1 • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-co0004,Señal Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png
-co0005,Canal Institucional • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0005.png
-co0006,Teleantioquia • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0006.png
-co0007,Telepacífico • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png
-co0008,Canal Trece • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0008.png
-co0009,Canal Capital • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0009.png
-co0010,Citytv • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/co0010.jpg
-co0011,Cablenoticias • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0011.png
-co0012,El Tiempo Televisión • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-co0014,Telecafé • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0014.png
-co0015,Telecaribe • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0015.png
-co0016,Canal TRO • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/co0016.jpg
-co0017,Teleislas • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0017.png
-co0018,TV Agro • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0018.png
-co0019,Teleamiga • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0019.png
-co0020,Telemedellín • Colombia,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0020.png
-cr0001,Teletica (Canal 7) • Costa Rica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-cr0002,Repretel (Canal 6) • Costa Rica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-cr0003,Repretel (Canal 11) • Costa Rica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-cr0004,Trece Costa Rica TV (Sinart),https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-cr0005,Multimedios CR • Costa Rica,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-do0001,Telesistema (Canal 11) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-do0002,Color Visión (Canal 9) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-do0003,Telemicro (Canal 5) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/do0003.png
-do0004,CDN (Canal 37) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-do0005,CERTV (Canal 4) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-do0006,Teleantillas (Canal 2) • Rep. Dominicana,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-ec0001,Ecuavisa • Ecuador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ec0001.png
-ec0002,Teleamazonas • Ecuador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ec0002.png
-ec0003,TC Televisión • Ecuador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ec0003.png
-ec0004,Gamavisión • Ecuador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ec0004.png
-ec0005,RTS • Ecuador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-ec0006,Ecuador TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ec0006.png
-gt0001,Canal 3 • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-gt0002,Televisiete (Canal 7) • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-gt0003,Teleonce (Canal 11) • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-gt0004,Trecevisión (Canal 13) • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-gt0005,TN23 • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-gt0006,Guatevisión • Guatemala,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/gt0006.png
-hn0001,Canal 5 (El Líder) • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-hn0002,TSI (Telecadena 7 y 4) • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-hn0003,Mega (Canal 3) • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-hn0004,TNH (Canal 8) • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-hn0005,Canal 11 • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-hn0006,HCH • Honduras,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-mx0002,Azteca Uno • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0002.png
-mx0003,Canal 5 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0003.png
-mx0004,Azteca 7 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0004.png
-mx0005,Imagen Televisión • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0005.png
-mx0006,Canal 6 Multimedios • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-mx0007,Canal Once (IPN) • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0007.png
-mx0008,Canal 22 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0008.png
-mx0009,Canal Nueve • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0009.png
-mx0010,Foro TV • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0010.png
-mx0011,adn40 • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/mx0011.png
-mx0012,Milenio Televisión • México,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pa0001,TVN (Canal 2) • Panamá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pa0002,Telemetro • Panamá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pa0002.png
-pa0003,RPC TV • Panamá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pa0004,TV Max (Canal 9) • Panamá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pa0004.png
-pa0005,SERTV (Canal 11) • Panamá,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0001,América Televisión • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0002,Latina Televisión • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0003,ATV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0003.png
-pe0004,Panamericana Televisión • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0005,TV Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png
-pe0006,Global Televisión • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0007,Canal N • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0007.png
-pe0008,ATV+ • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0008.png
-pe0009,Willax Televisión • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0009.png
-pe0010,RPP TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png
-pe0011,A La Cocina TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0011.png
-pe0012,PBO • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0012.png
-pe0013,Telelima • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/pe0013.jpg
-pe0014,Exitosa TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0015,Juntos TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0016,TV Libertad • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0017,Rumbo Minero • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0018,Trivu • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0019,TV Perú Noticias,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0020,La Tele • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0021,Viva TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0022,Canal IPe • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0023,Congreso TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0024,Justicia TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-pe0025,USMP TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0001,SNT (Canal 9) • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0002,Telefuturo • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0003,Trece (Canal 13) • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0004,Latele • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0005,América TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0006,Paraguay TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0007,GEN • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0008,C9N • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0009,NPY • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0010,Unicanal • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0011,Estación 40 • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0011.png
-py0012,Monumental TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-py0013,Mega TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0001,Canal 2 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0002,Canal 4 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0003,Canal 6 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0004,Canal 10 • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0005,Canal 12 • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-sv0006,Canal 21 • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-uy0001,Canal 5 (Medios Públicos) • Uruguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-uy0002,Canal 10 (Saeta) • Uruguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
-uy0003,Teledoce • Uruguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/uy0003.png
-uy0004,Canal 4 • Uruguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/uy0004.png
-uy0005,TV Ciudad • Uruguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/uy0005.png
-XXX0,Canal para adultos • Portal adultos,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/XXX0.jpg
-XXX1,Playboy TV • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX1.png
-XXX2,Venus • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX2.png
-XXX3,Sextreme • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX3.png
-XXX4,Hustler TV • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX4.png
-XXX5,Brazzer TV • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX5.png
-XXX6,Juicy • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX6.png
-XXX7,Penthouse • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX7.png
-XXX8,XTSY • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX8.png
-XXX9,Sexy Hot • Adultos Desbloqueado,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX9.png
+# Fuente: https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz
+I1.82970.schedulesdirect.org,HOLA TV,https://zpmc.tmsimg.com/h3/NowShowing/82970/s82970_ld_h15_aa.png
+I2.92054.schedulesdirect.org,HOLA TV,https://zpmc.tmsimg.com/h3/NowShowing/92054/s82970_ld_h15_aa.png
+I3.62161.schedulesdirect.org,HOLA TV,https://zpmc.tmsimg.com/h3/NowShowing/62161/s82970_ld_h15_aa.png
+I4.10002.schedulesdirect.org,3 Angels Broadcasting Network,https://zpmc.tmsimg.com/h3/NowShowing/10002/s10002_ld_h15_aa.png
+I5.104892.schedulesdirect.org,A MAS (Izzi),https://zpmc.tmsimg.com/h3/NowShowing/104892/s116157_ld_h15_ab.png
+I7.87004.schedulesdirect.org,A&amp;E,https://zpmc.tmsimg.com/h3/NowShowing/87004/s10035_ld_h15_ab.png
+I8.18955.schedulesdirect.org,A&amp;E,https://zpmc.tmsimg.com/h3/NowShowing/18955/s10035_ld_h15_ab.png
+I9.101373.schedulesdirect.org,XHIMTTDT2,https://zpmc.tmsimg.com/h3/NowShowing/101373/s116157_ld_h15_ab.png
+I10.108082.schedulesdirect.org,ABC ESP HD,https://zpmc.tmsimg.com/h3/NowShowing/108082/s10003_ld_h15_ac.png
+I11.105654.schedulesdirect.org,ACUSTIK TV,
+I15.83166.schedulesdirect.org,Adrenalina Sports Network,https://zpmc.tmsimg.com/h3/NowShowing/83166/s83162_ld_h15_ad.png
+I16.83162.schedulesdirect.org,Adrenalina Sports Network,https://zpmc.tmsimg.com/h3/NowShowing/83162/s83162_ld_h15_ad.png
+I17.16496.schedulesdirect.org,Adult Swim,https://zpmc.tmsimg.com/h3/NowShowing/16496/s16496_ld_h15_ad.png
+I18.68223.schedulesdirect.org,Adult Swim,https://zpmc.tmsimg.com/h3/NowShowing/68223/s68223_ld_h15_ad.png
+I19.148503.schedulesdirect.org,Adult Swim,https://zpmc.tmsimg.com/h3/NowShowing/148503/s148503_ld_h15_aa.png
+I20.108507.schedulesdirect.org,Afizzionados HD,https://zpmc.tmsimg.com/h3/NowShowing/108507/s108506_ld_h15_ab.png
+I21.108506.schedulesdirect.org,Afizzionados SD,https://zpmc.tmsimg.com/h3/NowShowing/108506/s108506_ld_h15_ab.png
+I22.47605.schedulesdirect.org,Aguascalientes TV,
+I23.111165.schedulesdirect.org,Al Jazeera,https://zpmc.tmsimg.com/h3/NowShowing/111165/s49968_ld_h15_ac.png
+I24.102458.schedulesdirect.org,Al Jazeera HD,https://zpmc.tmsimg.com/h3/NowShowing/102458/s49968_ld_h15_ac.png
+I25.90852.schedulesdirect.org,AMC,https://zpmc.tmsimg.com/h3/NowShowing/90852/s90653_ld_h15_ad.png
+I26.90653.schedulesdirect.org,AMC,https://zpmc.tmsimg.com/h3/NowShowing/90653/s90653_ld_h15_ad.png
+I28.18649.schedulesdirect.org,Animal Planet,https://zpmc.tmsimg.com/h3/NowShowing/18649/s18649_ll_h15_af.png
+I29.107374.schedulesdirect.org,Animal Planet,https://zpmc.tmsimg.com/h3/NowShowing/107374/s18649_ll_h15_af.png
+I30.96445.schedulesdirect.org,Animal Planet,https://zpmc.tmsimg.com/h3/NowShowing/96445/s18649_ll_h15_af.png
+I32.90309.schedulesdirect.org,Antena 3,https://zpmc.tmsimg.com/h3/NowShowing/90309/s90309_ld_h9_ab.png
+I33.16800.schedulesdirect.org,Antena 3 Internacional,https://zpmc.tmsimg.com/h3/NowShowing/16800/s16800_ld_h9_ab.png
+I34.83230.schedulesdirect.org,Antena 3 Internacional,https://zpmc.tmsimg.com/h3/NowShowing/83230/s83230_ld_h9_aa.png
+I35.87915.schedulesdirect.org,Aprende+,https://zpmc.tmsimg.com/h3/NowShowing/87915/s87915_ld_h15_ab.png
+I36.28452.schedulesdirect.org,Arirang,https://zpmc.tmsimg.com/h3/NowShowing/28452/s28452_ld_h15_aa.png
+I37.120581.schedulesdirect.org,Arirang,https://zpmc.tmsimg.com/h3/NowShowing/120581/s28452_ld_h15_aa.png
+I40.36250.schedulesdirect.org,ARTS,
+I41.82808.schedulesdirect.org,A3 Cine,https://zpmc.tmsimg.com/h3/NowShowing/82808/s82808_ld_h15_aa.png
+I42.90917.schedulesdirect.org,Atreseries,https://zpmc.tmsimg.com/h3/NowShowing/90917/s90917_ld_h15_ac.png
+I43.90898.schedulesdirect.org,A3S Atreseries,https://zpmc.tmsimg.com/h3/NowShowing/90898/s90917_ld_h15_ac.png
+I44.102943.schedulesdirect.org,Atreseries HD,https://zpmc.tmsimg.com/h3/NowShowing/102943/s90917_ld_h15_ac.png
+I46.40279.schedulesdirect.org,DLADULT,https://zpmc.tmsimg.com/h3/NowShowing/40279/s38800_ld_h15_aa.png
+I47.37862.schedulesdirect.org,BLUESDL,https://zpmc.tmsimg.com/h3/NowShowing/37862/s38800_ld_h15_aa.png
+I48.41758.schedulesdirect.org,CLSINST,https://zpmc.tmsimg.com/h3/NowShowing/41758/s38800_ld_h15_aa.png
+I49.37863.schedulesdirect.org,DLADANC,https://zpmc.tmsimg.com/h3/NowShowing/37863/s38800_ld_h15_aa.png
+I50.39713.schedulesdirect.org,DISCODL,https://zpmc.tmsimg.com/h3/NowShowing/39713/s38800_ld_h15_aa.png
+I51.39109.schedulesdirect.org,EUROHTS,https://zpmc.tmsimg.com/h3/NowShowing/39109/s38800_ld_h15_aa.png
+I52.41299.schedulesdirect.org,EXIT50S,https://zpmc.tmsimg.com/h3/NowShowing/41299/s38800_ld_h15_aa.png
+I53.41077.schedulesdirect.org,EXITO80,https://zpmc.tmsimg.com/h3/NowShowing/41077/s38800_ld_h15_aa.png
+I54.41078.schedulesdirect.org,EXITO90,https://zpmc.tmsimg.com/h3/NowShowing/41078/s38800_ld_h15_aa.png
+I56.41080.schedulesdirect.org,EXITOIT,https://zpmc.tmsimg.com/h3/NowShowing/41080/s38800_ld_h15_aa.png
+I57.40285.schedulesdirect.org,SAMBAPA,https://zpmc.tmsimg.com/h3/NowShowing/40285/s38800_ld_h15_aa.png
+I58.41301.schedulesdirect.org,GRANDES,https://zpmc.tmsimg.com/h3/NowShowing/41301/s38800_ld_h15_aa.png
+I59.41073.schedulesdirect.org,ORQUEST,https://zpmc.tmsimg.com/h3/NowShowing/41073/s38800_ld_h15_aa.png
+I60.40281.schedulesdirect.org,GRVEDL,https://zpmc.tmsimg.com/h3/NowShowing/40281/s38800_ld_h15_aa.png
+I61.38803.schedulesdirect.org,DLAHOTH,https://zpmc.tmsimg.com/h3/NowShowing/38803/s38800_ld_h15_aa.png
+I62.41524.schedulesdirect.org,INFANTE,https://zpmc.tmsimg.com/h3/NowShowing/41524/s38800_ld_h15_aa.png
+I64.39711.schedulesdirect.org,JAZZLAT,https://zpmc.tmsimg.com/h3/NowShowing/39711/s38800_ld_h15_aa.png
+I65.38149.schedulesdirect.org,ALATINA,https://zpmc.tmsimg.com/h3/NowShowing/38149/s38800_ld_h15_aa.png
+I68.42609.schedulesdirect.org,TIPHIT,https://zpmc.tmsimg.com/h3/NowShowing/42609/s38800_ld_h15_aa.png
+I69.41964.schedulesdirect.org,MUSPOPB,https://zpmc.tmsimg.com/h3/NowShowing/41964/s38800_ld_h15_aa.png
+I71.41960.schedulesdirect.org,DLAWAVE,https://zpmc.tmsimg.com/h3/NowShowing/41960/s38800_ld_h15_aa.png
+I72.37865.schedulesdirect.org,OPERADL,https://zpmc.tmsimg.com/h3/NowShowing/37865/s38800_ld_h15_aa.png
+I73.37866.schedulesdirect.org,PIANODL,https://zpmc.tmsimg.com/h3/NowShowing/37866/s38800_ld_h15_aa.png
+I74.39426.schedulesdirect.org,POWERHT,https://zpmc.tmsimg.com/h3/NowShowing/39426/s38800_ld_h15_aa.png
+I75.54805.schedulesdirect.org,REGTON,https://zpmc.tmsimg.com/h3/NowShowing/54805/s38800_ld_h15_aa.png
+I76.41305.schedulesdirect.org,CARIBE,https://zpmc.tmsimg.com/h3/NowShowing/41305/s38800_ld_h15_aa.png
+I78.39714.schedulesdirect.org,ROCKLAT,https://zpmc.tmsimg.com/h3/NowShowing/39714/s38800_ld_h15_aa.png
+I79.39715.schedulesdirect.org,RCKPESA,https://zpmc.tmsimg.com/h3/NowShowing/39715/s38800_ld_h15_aa.png
+I80.37867.schedulesdirect.org,DLASALS,https://zpmc.tmsimg.com/h3/NowShowing/37867/s38800_ld_h15_aa.png
+I81.41957.schedulesdirect.org,SALSMER,https://zpmc.tmsimg.com/h3/NowShowing/41957/s38800_ld_h15_aa.png
+I82.39114.schedulesdirect.org,SINFON,https://zpmc.tmsimg.com/h3/NowShowing/39114/s38800_ld_h15_aa.png
+I84.46504.schedulesdirect.org,POP40,https://zpmc.tmsimg.com/h3/NowShowing/46504/s38800_ld_h15_aa.png
+I86.39428.schedulesdirect.org,DLABEAT,https://zpmc.tmsimg.com/h3/NowShowing/39428/s38800_ld_h15_aa.png
+I87.72534.schedulesdirect.org,AXN,https://zpmc.tmsimg.com/h3/NowShowing/72534/s72534_ld_h15_ab.png
+I88.17484.schedulesdirect.org,AXN,https://zpmc.tmsimg.com/h3/NowShowing/17484/s17484_ld_h15_ab.png
+I89.34863.schedulesdirect.org,AyM Sports,https://zpmc.tmsimg.com/h3/NowShowing/34863/GNLZZGG0036Y9JW.png
+I90.105163.schedulesdirect.org,AyM Sports HD,https://zpmc.tmsimg.com/h3/NowShowing/105163/GNLZZGG0036Y9JW.png
+I91.103803.schedulesdirect.org,Azteca 13-Delay HD,
+I92.56276.schedulesdirect.org,Azteca 24 HD,https://zpmc.tmsimg.com/h3/NowShowing/56276/s116154_ld_h15_ac.png
+I95.142411.schedulesdirect.org,Azteca Deportes,https://zpmc.tmsimg.com/h3/NowShowing/142411/s141773_ld_h15_ab.png
+I96.141773.schedulesdirect.org,Azteca Deportes,https://zpmc.tmsimg.com/h3/NowShowing/141773/s141773_ld_h15_ab.png
+I97.79968.schedulesdirect.org,Azteca Internacional,https://zpmc.tmsimg.com/h3/NowShowing/79968/s79968_ld_h15_af.png
+I98.100599.schedulesdirect.org,Azteca Internacional,https://zpmc.tmsimg.com/h3/NowShowing/100599/s79968_ld_h15_af.png
+I99.46607.schedulesdirect.org,Azteca Uno,https://zpmc.tmsimg.com/h3/NowShowing/46607/s46607_ld_h15_aa.png
+I101.123854.schedulesdirect.org,XHDFID7,
+I102.102456.schedulesdirect.org,XHDF2DH,https://zpmc.tmsimg.com/h3/NowShowing/102456/s116153_ld_h15_ab.png
+I103.100034.schedulesdirect.org,XHDFTDT2,https://zpmc.tmsimg.com/h3/NowShowing/100034/s116153_ld_h15_ab.png
+I104.56036.schedulesdirect.org,Baby Tv,https://zpmc.tmsimg.com/h3/NowShowing/56036/s56036_ld_h15_ab.png
+I105.123604.schedulesdirect.org,Baby1,https://zpmc.tmsimg.com/h3/NowShowing/123604/s50338_ld_h15_ab.png
+I106.78831.schedulesdirect.org,BabyFirst,https://zpmc.tmsimg.com/h3/NowShowing/78831/s78831_ld_h15_aa.png
+I107.50338.schedulesdirect.org,BabyFirst TV,https://zpmc.tmsimg.com/h3/NowShowing/50338/s50338_ld_h15_ab.png
+I108.18101.schedulesdirect.org,Bandamax,https://zpmc.tmsimg.com/h3/NowShowing/18101/s18101_ld_h15_ac.png
+I110.109081.schedulesdirect.org,BBC News (Latin America) HD,https://zpmc.tmsimg.com/h3/NowShowing/109081/s36844_ld_h15_ad.png
+I111.89542.schedulesdirect.org,BBC News (North America),https://zpmc.tmsimg.com/h3/NowShowing/89542/s89542_ld_h15_ab.png
+I112.72801.schedulesdirect.org,Bitme,https://zpmc.tmsimg.com/h3/NowShowing/72801/s72801_ld_h15_ab.png
+I113.114666.schedulesdirect.org,Bloomberg Business Television HD 4K,https://zpmc.tmsimg.com/h3/NowShowing/114666/s14755_ld_h15_ab.png
+I115.51343.schedulesdirect.org,Cablevision Especial Channel,
+I116.50572.schedulesdirect.org,Cablevision Infocable,
+I117.73337.schedulesdirect.org,Cablevision Mex WOPGTV,
+I118.69242.schedulesdirect.org,CABLEVISION MEXICO INFORMATION HD,
+I119.59826.schedulesdirect.org,Cablevision Mosaico Noticias,
+I120.60226.schedulesdirect.org,Cablevision MX Cable HD,
+I121.111582.schedulesdirect.org,Cadena Trendy,https://zpmc.tmsimg.com/h3/NowShowing/111582/s111582_ld_h15_aa.png
+I122.80064.schedulesdirect.org,Cali TV,https://zpmc.tmsimg.com/h3/NowShowing/80064/s80064_ld_h15_aa.png
+I124.90518.schedulesdirect.org,Canal 14,https://zpmc.tmsimg.com/h3/NowShowing/90518/GNLZZGG0023XQ01.png
+I125.92395.schedulesdirect.org,Canal 14 HD,https://zpmc.tmsimg.com/h3/NowShowing/92395/GNLZZGG0023XQ01.png
+I127.91060.schedulesdirect.org,CANAL 22 INTERNACIONAL,https://zpmc.tmsimg.com/h3/NowShowing/91060/s91071_ld_h15_aa.png
+I128.91071.schedulesdirect.org,CANAL 22 INTERNACIONAL HD,https://zpmc.tmsimg.com/h3/NowShowing/91071/s91071_ld_h15_aa.png
+I129.20742.schedulesdirect.org,Canal 24 Horas HD,https://zpmc.tmsimg.com/h3/NowShowing/20742/s20742_ld_h9_aa.png
+I130.90353.schedulesdirect.org,Canal 24H,https://zpmc.tmsimg.com/h3/NowShowing/90353/s90353_ld_h15_aa.png
+I133.47604.schedulesdirect.org,Canal 7 Cancun,
+I134.20548.schedulesdirect.org,Canal del Congreso,https://zpmc.tmsimg.com/h3/NowShowing/20548/s20548_ld_h15_aa.png
+I136.81623.schedulesdirect.org,Canal DHE HD,https://zpmc.tmsimg.com/h3/NowShowing/81623/s81623_ld_h15_aa.png
+I137.47425.schedulesdirect.org,Canal Local,
+I138.16466.schedulesdirect.org,XEQ,https://zpmc.tmsimg.com/h3/NowShowing/16466/s116171_ld_h15_aa.png
+I141.70312.schedulesdirect.org,Canal Sony,https://zpmc.tmsimg.com/h3/NowShowing/70312/s70312_ld_h15_ab.png
+I142.19385.schedulesdirect.org,Canal Sony,https://zpmc.tmsimg.com/h3/NowShowing/19385/s19385_ld_h15_ac.png
+I143.88517.schedulesdirect.org,Canal Sony,https://zpmc.tmsimg.com/h3/NowShowing/88517/s19385_ld_h15_ac.png
+I144.104904.schedulesdirect.org,Caracol Internacional HD,https://zpmc.tmsimg.com/h3/NowShowing/104904/s39719_ld_h15_ab.png
+I149.60048.schedulesdirect.org,Cartoon Network HD,https://zpmc.tmsimg.com/h3/NowShowing/60048/s60048_ld_h15_ac.png
+I152.10098.schedulesdirect.org,CBS Corporation (CBS Television Network),https://zpmc.tmsimg.com/h3/NowShowing/10098/s10098_ll_h15_ac.png
+I156.44479.schedulesdirect.org,CGTN Español,https://zpmc.tmsimg.com/h3/NowShowing/44479/s44479_ld_h15_ab.png
+I157.145043.schedulesdirect.org,Cindie TV,https://zpmc.tmsimg.com/h3/NowShowing/145043/s145043_ld_h15_ab.png
+I159.15296.schedulesdirect.org,Cine Latino,https://zpmc.tmsimg.com/h3/NowShowing/15296/s15296_ld_h9_ab.png
+I160.16424.schedulesdirect.org,Cine Mexicano,https://zpmc.tmsimg.com/h3/NowShowing/16424/s16424_ld_h9_aa.png
+I161.44714.schedulesdirect.org,Cine Mexicano US Feed,https://zpmc.tmsimg.com/h3/NowShowing/44714/s44714_ld_h15_aa.png
+I163.70424.schedulesdirect.org,Cinecanal,https://zpmc.tmsimg.com/h3/NowShowing/70424/s105609_ld_h15_aa.png
+I164.104919.schedulesdirect.org,Cinecanal,https://zpmc.tmsimg.com/h3/NowShowing/104919/s105609_ld_h15_aa.png
+I165.16435.schedulesdirect.org,CineCanal,https://zpmc.tmsimg.com/h3/NowShowing/16435/s105609_ld_h15_aa.png
+I166.82428.schedulesdirect.org,Cinecanal,https://zpmc.tmsimg.com/h3/NowShowing/82428/s105609_ld_h15_aa.png
+I167.67687.schedulesdirect.org,Cinecanal,https://zpmc.tmsimg.com/h3/NowShowing/67687/s105609_ld_h15_aa.png
+I168.105154.schedulesdirect.org,Azteca Cinema,https://zpmc.tmsimg.com/h3/NowShowing/105154/s95687_ld_h15_ad.png
+I169.95687.schedulesdirect.org,Cinema,https://zpmc.tmsimg.com/h3/NowShowing/95687/s95687_ld_h15_ad.png
+I170.16522.schedulesdirect.org,Cinema Platino,https://zpmc.tmsimg.com/h3/NowShowing/16522/s16522_ld_h15_aa.png
+I171.38486.schedulesdirect.org,Cinema Platino 2,https://zpmc.tmsimg.com/h3/NowShowing/38486/s16522_ld_h15_aa.png
+I172.47398.schedulesdirect.org,Cinema Platino Multiplex,https://zpmc.tmsimg.com/h3/NowShowing/47398/s16522_ld_h15_aa.png
+I173.101730.schedulesdirect.org,Cinemax,https://zpmc.tmsimg.com/h3/NowShowing/101730/s16794_ld_h15_ab.png
+I175.16794.schedulesdirect.org,Cinemax,https://zpmc.tmsimg.com/h3/NowShowing/16794/s16794_ld_h15_ab.png
+I177.110045.schedulesdirect.org,Clan,https://zpmc.tmsimg.com/h3/NowShowing/110045/s110045_ld_h15_aa.png
+I178.97501.schedulesdirect.org,Claro Cinema,https://zpmc.tmsimg.com/h3/NowShowing/97501/s106711_ld_h15_aa.png
+I179.106711.schedulesdirect.org,Claro Cinema HD,https://zpmc.tmsimg.com/h3/NowShowing/106711/s106711_ld_h15_aa.png
+I181.72291.schedulesdirect.org,Claro Sports,https://zpmc.tmsimg.com/h3/NowShowing/72291/s72291_ld_h15_ab.png
+I182.115714.schedulesdirect.org,Claro Sports,https://zpmc.tmsimg.com/h3/NowShowing/115714/s72291_ld_h15_ab.png
+I183.86779.schedulesdirect.org,Claro Sports,https://zpmc.tmsimg.com/h3/NowShowing/86779/s86779_ld_h15_ab.png
+I184.115713.schedulesdirect.org,Claro Sports,https://zpmc.tmsimg.com/h3/NowShowing/115713/s72291_ld_h15_ab.png
+I186.16325.schedulesdirect.org,Classic Arts Showcase,https://zpmc.tmsimg.com/h3/NowShowing/16325/s16325_ld_h6_aa.png
+I187.111305.schedulesdirect.org,Clic,https://zpmc.tmsimg.com/h3/NowShowing/111305/s92197_ld_h15_ae.png
+I188.92197.schedulesdirect.org,Clic,https://zpmc.tmsimg.com/h3/NowShowing/92197/s92197_ld_h15_ae.png
+I189.89006.schedulesdirect.org,Club MTV,https://zpmc.tmsimg.com/h3/NowShowing/89006/s89006_ld_h15_ac.png
+I190.24214.schedulesdirect.org,Club MTV,https://zpmc.tmsimg.com/h3/NowShowing/24214/s24214_ld_h15_ae.png
+I191.58780.schedulesdirect.org,CNBC HD,https://zpmc.tmsimg.com/h3/NowShowing/58780/GNLZZGG002NF45H.png
+I192.27773.schedulesdirect.org,CNN en Español,https://zpmc.tmsimg.com/h3/NowShowing/27773/s17054_ld_h15_ab.png
+I193.58646.schedulesdirect.org,CNN HD,https://zpmc.tmsimg.com/h3/NowShowing/58646/s58646_ld_h15_ac.png
+I194.20436.schedulesdirect.org,CNN Headline News LatinAm,https://zpmc.tmsimg.com/h3/NowShowing/20436/s20436_ld_h15_aa.png
+I195.17664.schedulesdirect.org,CNN International,https://zpmc.tmsimg.com/h3/NowShowing/17664/s17664_ld_h15_ab.png
+I196.91065.schedulesdirect.org,CNN International HD,https://zpmc.tmsimg.com/h3/NowShowing/91065/s91065_ld_h9_aa.png
+I197.15192.schedulesdirect.org,CNNI Latin America,https://zpmc.tmsimg.com/h3/NowShowing/15192/s15192_ld_h9_aa.png
+I198.74906.schedulesdirect.org,Comedy Central,https://zpmc.tmsimg.com/h3/NowShowing/74906/s100848_ld_h15_ac.png
+I199.106112.schedulesdirect.org,Comedy Central,https://zpmc.tmsimg.com/h3/NowShowing/106112/s76326_ld_h15_ab.png
+I201.74528.schedulesdirect.org,Comedy Central,https://zpmc.tmsimg.com/h3/NowShowing/74528/s76326_ld_h15_ab.png
+I203.100594.schedulesdirect.org,Corazon,https://zpmc.tmsimg.com/h3/NowShowing/100594/s61404_ld_h15_ad.png
+I204.110951.schedulesdirect.org,CuriosityStream,https://zpmc.tmsimg.com/h3/NowShowing/110951/GNLZZGG003RM3XF.png
+I205.95679.schedulesdirect.org,CV SHOPPING,https://zpmc.tmsimg.com/h3/NowShowing/95679/s95679_ld_h15_ab.png
+I206.132423.schedulesdirect.org,Daystar Español,https://zpmc.tmsimg.com/h3/NowShowing/132423/s132423_ll_h15_aa.png
+I207.19736.schedulesdirect.org,De Pelicula,https://zpmc.tmsimg.com/h3/NowShowing/19736/s16288_ld_h15_ac.png
+I208.16288.schedulesdirect.org,De Película,https://zpmc.tmsimg.com/h3/NowShowing/16288/s16288_ld_h15_ac.png
+I209.33628.schedulesdirect.org,De Pelicula Clasico,https://zpmc.tmsimg.com/h3/NowShowing/33628/s33628_ld_h15_ac.png
+I210.74016.schedulesdirect.org,De Pelicula Plus,https://zpmc.tmsimg.com/h3/NowShowing/74016/s74016_ld_h15_ab.png
+I211.85720.schedulesdirect.org,Deutsche Welle Latin America English,https://zpmc.tmsimg.com/h3/NowShowing/85720/s64230_ld_h15_ag.png
+I212.96307.schedulesdirect.org,Discovery Channel,https://zpmc.tmsimg.com/h3/NowShowing/96307/s15798_ld_h15_ae.png
+I213.91515.schedulesdirect.org,Discovery Channel,https://zpmc.tmsimg.com/h3/NowShowing/91515/s15798_ld_h15_ae.png
+I214.25788.schedulesdirect.org,Discovery Channel,https://zpmc.tmsimg.com/h3/NowShowing/25788/s15798_ld_h15_ae.png
+I215.83573.schedulesdirect.org,Discovery Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/83573/s83573_ld_h15_ac.png
+I216.97928.schedulesdirect.org,Discovery Home &amp; Health,https://zpmc.tmsimg.com/h3/NowShowing/97928/s97571_ld_h15_ab.png
+I217.59582.schedulesdirect.org,Discovery Home &amp; Health,https://zpmc.tmsimg.com/h3/NowShowing/59582/s24424_ld_h15_ae.png
+I218.91959.schedulesdirect.org,Discovery Home &amp; Health,https://zpmc.tmsimg.com/h3/NowShowing/91959/s97571_ld_h15_ab.png
+I219.76960.schedulesdirect.org,Discovery Home &amp; Health,https://zpmc.tmsimg.com/h3/NowShowing/76960/s97571_ld_h15_ab.png
+I221.45955.schedulesdirect.org,Discovery Kids,https://zpmc.tmsimg.com/h3/NowShowing/45955/s16680_ld_h15_ab.png
+I222.89909.schedulesdirect.org,Discovery Kids,https://zpmc.tmsimg.com/h3/NowShowing/89909/s16680_ld_h15_ab.png
+I223.110960.schedulesdirect.org,Discovery Science,https://zpmc.tmsimg.com/h3/NowShowing/110960/s48527_ld_h15_aa.png
+I224.46610.schedulesdirect.org,Discovery Science,https://zpmc.tmsimg.com/h3/NowShowing/46610/s48527_ld_h15_aa.png
+I225.65940.schedulesdirect.org,Discovery Theater HD,https://zpmc.tmsimg.com/h3/NowShowing/65940/s65940_ll_h15_ab.png
+I226.107611.schedulesdirect.org,Discovery Turbo,https://zpmc.tmsimg.com/h3/NowShowing/107611/s46608_ld_h15_aa.png
+I227.46608.schedulesdirect.org,Discovery Turbo,https://zpmc.tmsimg.com/h3/NowShowing/46608/s46608_ld_h15_aa.png
+I228.66488.schedulesdirect.org,Discovery World,https://zpmc.tmsimg.com/h3/NowShowing/66488/s66488_ld_h15_aa.png
+I229.79589.schedulesdirect.org,Disney Channel,https://zpmc.tmsimg.com/h3/NowShowing/79589/s79589_ld_h15_aa.png
+I230.19234.schedulesdirect.org,Disney Channel,https://zpmc.tmsimg.com/h3/NowShowing/19234/s19234_ld_h15_ab.png
+I231.61311.schedulesdirect.org,Disney Junior,https://zpmc.tmsimg.com/h3/NowShowing/61311/s60506_ld_h15_ab.png
+I232.70506.schedulesdirect.org,Disney Junior,https://zpmc.tmsimg.com/h3/NowShowing/70506/s60506_ld_h15_ab.png
+I233.114439.schedulesdirect.org,Disney Junior,https://zpmc.tmsimg.com/h3/NowShowing/114439/s60506_ld_h15_ab.png
+I234.110962.schedulesdirect.org,Disney XD,https://zpmc.tmsimg.com/h3/NowShowing/110962/s54930_ld_h15_ab.png
+I235.55980.schedulesdirect.org,Distrito Comedia,https://zpmc.tmsimg.com/h3/NowShowing/55980/s55980_ld_h15_aa.png
+I236.37520.schedulesdirect.org,MEGTIPS,https://zpmc.tmsimg.com/h3/NowShowing/37520/s38800_ld_h15_aa.png
+I248.19012.schedulesdirect.org,CONTEM,https://zpmc.tmsimg.com/h3/NowShowing/19012/s50415_ld_h9_aa.png
+I249.21418.schedulesdirect.org,FTROP,https://zpmc.tmsimg.com/h3/NowShowing/21418/s50415_ld_h9_aa.png
+I250.21419.schedulesdirect.org,HTJAMZ,https://zpmc.tmsimg.com/h3/NowShowing/21419/s50415_ld_h9_aa.png
+I252.19792.schedulesdirect.org,LTECLAS,https://zpmc.tmsimg.com/h3/NowShowing/19792/s50415_ld_h9_aa.png
+I253.19804.schedulesdirect.org,GDOLD,https://zpmc.tmsimg.com/h3/NowShowing/19804/s50415_ld_h9_aa.png
+I256.29912.schedulesdirect.org,RBCLAS,https://zpmc.tmsimg.com/h3/NowShowing/29912/s50415_ld_h9_aa.png
+I257.19007.schedulesdirect.org,SILKYSL,https://zpmc.tmsimg.com/h3/NowShowing/19007/s50415_ld_h9_aa.png
+I264.123872.schedulesdirect.org,Dreamworks,https://zpmc.tmsimg.com/h3/NowShowing/123872/s123192_ld_h15_aa.png
+I267.102415.schedulesdirect.org,Duplicate XEIMT TV Metropolitan (Canal 22),https://zpmc.tmsimg.com/h3/NowShowing/102415/s116168_ld_h15_aa.png
+I268.102405.schedulesdirect.org,Duplicate XEIPN-TV Canal 11 (Once TV),https://zpmc.tmsimg.com/h3/NowShowing/102405/GNLZZGG003NY4FL.png
+I270.102406.schedulesdirect.org,Duplicate XHIMT Canal 7 TV Azteca,https://zpmc.tmsimg.com/h3/NowShowing/102406/s116154_ld_h15_ac.png
+I271.102784.schedulesdirect.org,Duplicate XHTV-TDT,https://zpmc.tmsimg.com/h3/NowShowing/102784/s66635_ld_h15_ac.png
+I273.64230.schedulesdirect.org,Deutsche Welle Español,https://zpmc.tmsimg.com/h3/NowShowing/64230/s64230_ld_h15_ag.png
+I274.101734.schedulesdirect.org,E! Entertainment TV,https://zpmc.tmsimg.com/h3/NowShowing/101734/s30259_ld_h15_aa.png
+I275.30259.schedulesdirect.org,E! Entertainment TV,https://zpmc.tmsimg.com/h3/NowShowing/30259/s30259_ld_h15_aa.png
+I276.63328.schedulesdirect.org,Efekto Tv,https://zpmc.tmsimg.com/h3/NowShowing/63328/s63328_ld_h15_ac.png
+I277.87311.schedulesdirect.org,El Financiero,https://zpmc.tmsimg.com/h3/NowShowing/87311/s87311_ld_h15_ab.png
+I278.95630.schedulesdirect.org,El Financiero - Bloomberg TV HD,https://zpmc.tmsimg.com/h3/NowShowing/95630/s95630_ld_h15_ad.png
+I279.45910.schedulesdirect.org,El Gourmet,https://zpmc.tmsimg.com/h3/NowShowing/45910/s25553_ld_h15_ad.png
+I280.99509.schedulesdirect.org,El Gourmet,https://zpmc.tmsimg.com/h3/NowShowing/99509/s25553_ld_h15_ad.png
+I281.25553.schedulesdirect.org,El Gourmet,https://zpmc.tmsimg.com/h3/NowShowing/25553/s25553_ld_h15_ad.png
+I282.100602.schedulesdirect.org,El Gourmet,https://zpmc.tmsimg.com/h3/NowShowing/100602/s25553_ld_h15_ad.png
+I283.46421.schedulesdirect.org,El Sembrador,https://zpmc.tmsimg.com/h3/NowShowing/46421/s46421_ld_h9_aa.png
+I284.49258.schedulesdirect.org,Enlace Juvenil,https://zpmc.tmsimg.com/h3/NowShowing/49258/s49258_ld_h15_aa.png
+I285.20286.schedulesdirect.org,ENLACE TV,https://zpmc.tmsimg.com/h3/NowShowing/20286/s20286_ld_h15_ab.png
+I287.19158.schedulesdirect.org,ESPN,https://zpmc.tmsimg.com/h3/NowShowing/19158/s17725_ld_h15_ac.png
+I288.96535.schedulesdirect.org,ESPN,https://zpmc.tmsimg.com/h3/NowShowing/96535/s17725_ld_h15_ac.png
+I289.110964.schedulesdirect.org,ESPN,https://zpmc.tmsimg.com/h3/NowShowing/110964/s17725_ld_h15_ac.png
+I291.10180.schedulesdirect.org,ESPN 2,https://zpmc.tmsimg.com/h3/NowShowing/10180/s88735_ld_h15_ac.png
+I292.37747.schedulesdirect.org,ESPN 2,https://zpmc.tmsimg.com/h3/NowShowing/37747/s88735_ld_h15_ac.png
+I293.96876.schedulesdirect.org,ESPN 2,https://zpmc.tmsimg.com/h3/NowShowing/96876/s88735_ld_h15_ac.png
+I294.90293.schedulesdirect.org,ESPN 2,https://zpmc.tmsimg.com/h3/NowShowing/90293/s88735_ld_h15_ac.png
+I295.79042.schedulesdirect.org,ESPN 3,https://zpmc.tmsimg.com/h3/NowShowing/79042/s73833_ld_h15_aa.png
+I296.121144.schedulesdirect.org,ESPN 4 Latinoamerica,https://zpmc.tmsimg.com/h3/NowShowing/121144/s65930_ld_h15_ae.png
+I297.65930.schedulesdirect.org,ESPN 4 LatinoAmerica HD,https://zpmc.tmsimg.com/h3/NowShowing/65930/s65930_ld_h15_ae.png
+I298.30392.schedulesdirect.org,ESPN 5 Centroamerica,https://zpmc.tmsimg.com/h3/NowShowing/30392/s122027_ld_h15_ab.png
+I299.79923.schedulesdirect.org,ESPN 6,https://zpmc.tmsimg.com/h3/NowShowing/79923/s79923_ld_h15_ad.png
+I300.47374.schedulesdirect.org,ESPN 6,https://zpmc.tmsimg.com/h3/NowShowing/47374/s47374_ld_h15_ad.png
+I301.25595.schedulesdirect.org,ESPN Deportes,https://zpmc.tmsimg.com/h3/NowShowing/25595/s25595_ld_h15_aa.png
+I302.79049.schedulesdirect.org,ESPN 3 LatinoAmerica HD,https://zpmc.tmsimg.com/h3/NowShowing/79049/s73833_ld_h15_aa.png
+I303.33527.schedulesdirect.org,ETBN Enlace USA,https://zpmc.tmsimg.com/h3/NowShowing/33527/s33527_ld_h15_aa.png
+I304.16574.schedulesdirect.org,Euro Channel,https://zpmc.tmsimg.com/h3/NowShowing/16574/s16574_ld_h15_aa.png
+I305.40704.schedulesdirect.org,euronews,https://zpmc.tmsimg.com/h3/NowShowing/40704/s40704_ld_h15_aa.png
+I306.27741.schedulesdirect.org,Europa Europa,https://zpmc.tmsimg.com/h3/NowShowing/27741/s27741_ld_h15_aa.png
+I307.99979.schedulesdirect.org,Europa Europa,https://zpmc.tmsimg.com/h3/NowShowing/99979/s27741_ld_h15_aa.png
+I309.52649.schedulesdirect.org,EWTN Español,https://zpmc.tmsimg.com/h3/NowShowing/52649/s52649_ld_h15_ab.png
+I310.16350.schedulesdirect.org,EWTN Latin America,https://zpmc.tmsimg.com/h3/NowShowing/16350/s16350_ld_h9_ab.png
+I311.47403.schedulesdirect.org,EXA TV,https://zpmc.tmsimg.com/h3/NowShowing/47403/s47403_ld_h15_aa.png
+I312.82353.schedulesdirect.org,Excelsior Television,https://zpmc.tmsimg.com/h3/NowShowing/82353/s82353_ld_h15_aa.png
+I313.97187.schedulesdirect.org,Excelsior Television HD,https://zpmc.tmsimg.com/h3/NowShowing/97187/s82353_ld_h15_aa.png
+I314.76978.schedulesdirect.org,SMESP02,https://zpmc.tmsimg.com/h3/NowShowing/76978/s95856_ld_h15_aa.png
+I316.120844.schedulesdirect.org,FashionBox,https://zpmc.tmsimg.com/h3/NowShowing/120844/s78762_ld_h15_ab.png
+I317.83458.schedulesdirect.org,Fastnfunbox,https://zpmc.tmsimg.com/h3/NowShowing/83458/s83458_ld_h15_aa.png
+I318.100309.schedulesdirect.org,Fastnfunbox HD,https://zpmc.tmsimg.com/h3/NowShowing/100309/s100309_ld_h15_aa.png
+I319.114635.schedulesdirect.org,Festival 4K,https://zpmc.tmsimg.com/h3/NowShowing/114635/s114635_ld_h9_aa.png
+I320.78763.schedulesdirect.org,FightBox,https://zpmc.tmsimg.com/h3/NowShowing/78763/s78763_ld_h15_ab.png
+I322.106731.schedulesdirect.org,Film &amp; Arts,https://zpmc.tmsimg.com/h3/NowShowing/106731/s87687_ld_h15_aa.png
+I323.16215.schedulesdirect.org,Film &amp; Arts,https://zpmc.tmsimg.com/h3/NowShowing/16215/s87687_ld_h15_aa.png
+I324.88305.schedulesdirect.org,Film &amp; Arts,https://zpmc.tmsimg.com/h3/NowShowing/88305/s87687_ld_h15_aa.png
+I325.83525.schedulesdirect.org,FilmBox Arthouse,https://zpmc.tmsimg.com/h3/NowShowing/83525/s83525_ld_h15_aa.png
+I326.123013.schedulesdirect.org,Fix&amp;Foxi Channel,https://zpmc.tmsimg.com/h3/NowShowing/123013/s119825_ld_h15_aa.png
+I327.91989.schedulesdirect.org,Food Network,https://zpmc.tmsimg.com/h3/NowShowing/91989/s91919_ld_h15_aa.png
+I328.44718.schedulesdirect.org,Food Network,https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/600/600/skychb3590.png
+I329.91919.schedulesdirect.org,Food Network,https://zpmc.tmsimg.com/h3/NowShowing/91919/s91919_ld_h15_aa.png
+I330.115731.schedulesdirect.org,XHUAATDT2,https://zpmc.tmsimg.com/h3/NowShowing/115731/s66635_ld_h15_ac.png
+I331.72313.schedulesdirect.org,Foro TV HD,https://zpmc.tmsimg.com/h3/NowShowing/72313/s66635_ld_h15_ac.png
+I332.101732.schedulesdirect.org,Fox Life,
+I334.110959.schedulesdirect.org,Fox News,https://zpmc.tmsimg.com/h3/NowShowing/110959/s110959_ld_h15_aa.png
+I335.46163.schedulesdirect.org,Fox News Channel,https://zpmc.tmsimg.com/h3/NowShowing/46163/s46163_ld_h15_aa.png
+I336.16374.schedulesdirect.org,Fox News Channel,https://zpmc.tmsimg.com/h3/NowShowing/16374/s16374_ld_h15_ab.png
+I337.60179.schedulesdirect.org,Fox News Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/60179/s60179_ld_h15_ab.png
+I338.61704.schedulesdirect.org,Fox Sports,https://zpmc.tmsimg.com/h3/NowShowing/61704/GNLZZGG003ZBTT1.png
+I339.30262.schedulesdirect.org,FOX Sports (Cono Sur Argentina),https://zpmc.tmsimg.com/h3/NowShowing/30262/GNLZZGG003ZBTT1.png
+I340.41677.schedulesdirect.org,Fox Sports,https://zpmc.tmsimg.com/h3/NowShowing/41677/GNLZZGG003ZBTT1.png
+I341.71328.schedulesdirect.org,Fox Sports 2,https://zpmc.tmsimg.com/h3/NowShowing/71328/GNLZZGG003ZBTQ6.png
+I342.66365.schedulesdirect.org,Fox Sports 2,https://zpmc.tmsimg.com/h3/NowShowing/66365/s66365_ld_h15_ab.png
+I343.112239.schedulesdirect.org,Fox Sports 3,https://zpmc.tmsimg.com/h3/NowShowing/112239/GNLZZGG003ZBWGG.png
+I344.105005.schedulesdirect.org,Fox Sports 3,https://zpmc.tmsimg.com/h3/NowShowing/105005/GNLZZGG003ZBWGG.png
+I345.105006.schedulesdirect.org,Fox Sports 3,https://zpmc.tmsimg.com/h3/NowShowing/105006/s105006_ld_h15_aa.png
+I346.123582.schedulesdirect.org,ESPN Premium,https://zpmc.tmsimg.com/h3/NowShowing/123582/s123582_ld_h15_aa.png
+I347.58685.schedulesdirect.org,France 24,https://zpmc.tmsimg.com/h3/NowShowing/58685/s58685_ld_h15_aa.png
+I348.105781.schedulesdirect.org,France 24,https://zpmc.tmsimg.com/h3/NowShowing/105781/s105780_ld_h15_ab.png
+I349.70130.schedulesdirect.org,France 24 English,https://zpmc.tmsimg.com/h3/NowShowing/70130/s70130_ld_h15_aa.png
+I351.116115.schedulesdirect.org,FUEL TV,https://zpmc.tmsimg.com/h3/NowShowing/116115/s116115_ld_h15_aa.png
+I352.101676.schedulesdirect.org,Fusion,https://zpmc.tmsimg.com/h3/NowShowing/101676/s83173_ld_h15_ab.png
+I353.114182.schedulesdirect.org,FUTV,https://zpmc.tmsimg.com/h3/NowShowing/114182/s114182_ld_h15_ab.png
+I354.77617.schedulesdirect.org,FX,https://zpmc.tmsimg.com/h3/NowShowing/77617/s105689_ld_h15_aa.png
+I355.46442.schedulesdirect.org,FX,https://zpmc.tmsimg.com/h3/NowShowing/46442/s46442_ld_h15_aa.png
+I356.49756.schedulesdirect.org,FX,https://zpmc.tmsimg.com/h3/NowShowing/49756/s46442_ld_h15_aa.png
+I357.104538.schedulesdirect.org,FX,https://zpmc.tmsimg.com/h3/NowShowing/104538/s105689_ld_h15_aa.png
+I358.78807.schedulesdirect.org,FX LATIN AMERICA (Central Feed),https://zpmc.tmsimg.com/h3/NowShowing/78807/s46442_ld_h15_aa.png
+I359.82819.schedulesdirect.org,FX LATIN AMERICA HD (Central Feed),https://zpmc.tmsimg.com/h3/NowShowing/82819/s105689_ld_h15_aa.png
+I360.14988.schedulesdirect.org,FXM,https://zpmc.tmsimg.com/h3/NowShowing/14988/s14988_ld_h15_aa.png
+I361.17672.schedulesdirect.org,Galicia TV America,https://zpmc.tmsimg.com/h3/NowShowing/17672/s17672_ld_h15_aa.png
+I363.175969.schedulesdirect.org,Gametoon,https://zpmc.tmsimg.com/h3/NowShowing/175969/s102301_ld_h15_aa.png
+I366.59836.schedulesdirect.org,GIGABITV,https://zpmc.tmsimg.com/h3/NowShowing/59836/s59836_ld_h9_aa.png
+I367.84094.schedulesdirect.org,GIGABITV HD,https://zpmc.tmsimg.com/h3/NowShowing/84094/s59836_ld_h9_aa.png
+I368.66136.schedulesdirect.org,Gigacable Aguascalientes TV,
+I369.62009.schedulesdirect.org,Gigacable Canal Tecnico,
+I370.125039.schedulesdirect.org,Ginx TV International,https://zpmc.tmsimg.com/h3/NowShowing/125039/s118698_ld_h9_ab.png
+I371.118698.schedulesdirect.org,Ginx TV International,https://zpmc.tmsimg.com/h3/NowShowing/118698/s118698_ld_h9_ab.png
+I372.24459.schedulesdirect.org,Glitz,https://zpmc.tmsimg.com/h3/NowShowing/24459/s61514_ld_h15_aa.png
+I373.16298.schedulesdirect.org,Golden,https://zpmc.tmsimg.com/h3/NowShowing/16298/s50709_ld_h15_aa.png
+I374.16423.schedulesdirect.org,Golden Edge,https://zpmc.tmsimg.com/h3/NowShowing/16423/s16423_ll_h15_ac.png
+I376.19737.schedulesdirect.org,Golden Multiplex,https://zpmc.tmsimg.com/h3/NowShowing/19737/s50709_ld_h15_aa.png
+I377.68317.schedulesdirect.org,Golden Plus,https://zpmc.tmsimg.com/h3/NowShowing/68317/GNLZZGG00284G3Y.png
+I378.80804.schedulesdirect.org,Golden Premier,https://zpmc.tmsimg.com/h3/NowShowing/80804/s80596_ld_h15_ab.png
+I379.80660.schedulesdirect.org,Golden Premier,https://zpmc.tmsimg.com/h3/NowShowing/80660/s80596_ld_h15_ab.png
+I380.80596.schedulesdirect.org,Golden Premier,https://zpmc.tmsimg.com/h3/NowShowing/80596/s80596_ld_h15_ab.png
+I381.80805.schedulesdirect.org,Golden Premier 2,https://zpmc.tmsimg.com/h3/NowShowing/80805/s80596_ld_h15_ab.png
+I382.14899.schedulesdirect.org,Golf Channel,https://zpmc.tmsimg.com/h3/NowShowing/14899/GNLZZGG002RFK1J.png
+I383.61854.schedulesdirect.org,Golf Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/61854/GNLZZGG002RFQBE.png
+I384.33561.schedulesdirect.org,Guatevision,https://zpmc.tmsimg.com/h3/NowShowing/33561/s33561_ld_h15_ab.png
+I385.84823.schedulesdirect.org,HBO,https://zpmc.tmsimg.com/h3/NowShowing/84823/s12288_ld_h15_ab.png
+I386.16795.schedulesdirect.org,HBO,https://zpmc.tmsimg.com/h3/NowShowing/16795/s12288_ld_h15_ab.png
+I388.15361.schedulesdirect.org,HBO,https://zpmc.tmsimg.com/h3/NowShowing/15361/s15361_ld_h15_ab.png
+I390.68140.schedulesdirect.org,HBO 2,https://zpmc.tmsimg.com/h3/NowShowing/68140/s68140_ld_h15_ad.png
+I391.34879.schedulesdirect.org,HBO Family,https://zpmc.tmsimg.com/h3/NowShowing/34879/s34879_ll_h15_ae.png
+I393.80118.schedulesdirect.org,HBO Family,https://zpmc.tmsimg.com/h3/NowShowing/80118/s34879_ll_h15_ae.png
+I394.56092.schedulesdirect.org,HBO Family,https://zpmc.tmsimg.com/h3/NowShowing/56092/s56092_ld_h15_ab.png
+I397.69097.schedulesdirect.org,HBO Mundi,https://zpmc.tmsimg.com/h3/NowShowing/69097/s69097_ld_h15_ac.png
+I399.75537.schedulesdirect.org,HBO Plus,https://zpmc.tmsimg.com/h3/NowShowing/75537/s34725_ld_h15_ab.png
+I400.113954.schedulesdirect.org,HBO Plus,https://zpmc.tmsimg.com/h3/NowShowing/113954/s34725_ld_h15_ab.png
+I401.70545.schedulesdirect.org,HBO Pop,https://zpmc.tmsimg.com/h3/NowShowing/70545/s68134_ld_h15_ab.png
+I402.68301.schedulesdirect.org,HBO POP,https://zpmc.tmsimg.com/h3/NowShowing/68301/s68134_ld_h15_ab.png
+I403.92951.schedulesdirect.org,HBO Pop,https://zpmc.tmsimg.com/h3/NowShowing/92951/s68134_ld_h15_ab.png
+I404.68134.schedulesdirect.org,HBO Pop,https://zpmc.tmsimg.com/h3/NowShowing/68134/s68134_ld_h15_ab.png
+I405.75590.schedulesdirect.org,HBO Pop,https://zpmc.tmsimg.com/h3/NowShowing/75590/s75590_ll_h15_ad.png
+I406.74450.schedulesdirect.org,HBO Signature,https://zpmc.tmsimg.com/h3/NowShowing/74450/s80120_ld_h15_ac.png
+I407.80120.schedulesdirect.org,HBO Signature,https://zpmc.tmsimg.com/h3/NowShowing/80120/s80120_ld_h15_ac.png
+I408.74530.schedulesdirect.org,HBO Signature,https://zpmc.tmsimg.com/h3/NowShowing/74530/s74530_ld_h15_ac.png
+I409.34887.schedulesdirect.org,HBO Xtreme,https://zpmc.tmsimg.com/h3/NowShowing/34887/s80211_ld_h15_ab.png
+I410.80115.schedulesdirect.org,HBO Xtreme,https://zpmc.tmsimg.com/h3/NowShowing/80115/s80211_ld_h15_ab.png
+I411.80199.schedulesdirect.org,HBO Xtreme,https://zpmc.tmsimg.com/h3/NowShowing/80199/s80211_ld_h15_ab.png
+I413.104742.schedulesdirect.org,HBO Xtreme SD,https://zpmc.tmsimg.com/h3/NowShowing/104742/s104742_ld_h15_ab.png
+I414.111249.schedulesdirect.org,Heraldo TV,https://zpmc.tmsimg.com/h3/NowShowing/111249/s111249_ld_h15_aa.png
+I415.21257.schedulesdirect.org,HGTV,https://zpmc.tmsimg.com/h3/NowShowing/21257/s21257_ld_h15_ad.png
+I416.111055.schedulesdirect.org,HGTV,https://zpmc.tmsimg.com/h3/NowShowing/111055/s111055_ld_h15_aa.png
+I417.111077.schedulesdirect.org,HGTV,https://zpmc.tmsimg.com/h3/NowShowing/111077/s111055_ld_h15_aa.png
+I418.150272.schedulesdirect.org,Hi Sports,https://zpmc.tmsimg.com/h3/NowShowing/150272/s144778_ld_h15_aa.png
+I419.144778.schedulesdirect.org,Hi! Sports,https://zpmc.tmsimg.com/h3/NowShowing/144778/s144778_ld_h15_aa.png
+I420.70669.schedulesdirect.org,History,https://zpmc.tmsimg.com/h3/NowShowing/70669/s40137_ld_h15_ac.png
+I421.40137.schedulesdirect.org,History,https://zpmc.tmsimg.com/h3/NowShowing/40137/s40137_ld_h15_ac.png
+I422.100817.schedulesdirect.org,History 2,https://zpmc.tmsimg.com/h3/NowShowing/100817/s80374_ld_h15_ae.png
+I423.80374.schedulesdirect.org,H2 Latinoamerica,https://zpmc.tmsimg.com/h3/NowShowing/80374/s80374_ld_h15_ae.png
+I424.89610.schedulesdirect.org,History 2,https://zpmc.tmsimg.com/h3/NowShowing/89610/s80374_ld_h15_ae.png
+I425.113876.schedulesdirect.org,HLN,https://zpmc.tmsimg.com/h3/NowShowing/113876/s113876_ld_h15_aa.png
+I427.15969.schedulesdirect.org,HTV,https://zpmc.tmsimg.com/h3/NowShowing/15969/s15969_ld_h15_aa.png
+I428.110785.schedulesdirect.org,HTV,https://zpmc.tmsimg.com/h3/NowShowing/110785/s15969_ld_h15_aa.png
+I429.76951.schedulesdirect.org,Hustler TV,https://zpmc.tmsimg.com/h3/NowShowing/76951/s102775_ld_h15_ab.png
+I430.25793.schedulesdirect.org,Discovery ID Latino,https://zpmc.tmsimg.com/h3/NowShowing/25793/s25743_ld_h15_ac.png
+I431.109896.schedulesdirect.org,ID HD,https://zpmc.tmsimg.com/h3/NowShowing/109896/s25743_ld_h15_ac.png
+I432.101096.schedulesdirect.org,Imagen,https://zpmc.tmsimg.com/h3/NowShowing/101096/s101096_ld_h15_aa.png
+I433.101111.schedulesdirect.org,Imagen TV HD,https://zpmc.tmsimg.com/h3/NowShowing/101111/s101096_ld_h15_aa.png
+I434.59287.schedulesdirect.org,Inova,https://zpmc.tmsimg.com/h3/NowShowing/59287/s59287_ld_h15_aa.png
+I435.65342.schedulesdirect.org,Investigation Discovery HD,https://zpmc.tmsimg.com/h3/NowShowing/65342/s65342_ld_h15_ac.png
+I437.59724.schedulesdirect.org,izzi,https://zpmc.tmsimg.com/h3/NowShowing/59724/s59724_ld_h9_aa.png
+I438.98718.schedulesdirect.org,izzi HD,
+I439.109610.schedulesdirect.org,IZZI2,
+I440.100795.schedulesdirect.org,Jesus Christ Network,https://zpmc.tmsimg.com/h3/NowShowing/100795/s100795_ld_h6_aa.png
+I441.62629.schedulesdirect.org,JUICY Spanish,https://zpmc.tmsimg.com/h3/NowShowing/62629/s58684_ld_h15_aa.png
+I444.130329.schedulesdirect.org,Kanal D Drama,https://zpmc.tmsimg.com/h3/NowShowing/130329/s112558_ld_h15_ab.png
+I445.114680.schedulesdirect.org,La Habana,https://zpmc.tmsimg.com/h3/NowShowing/114680/s95856_ld_h15_aa.png
+I446.52300.schedulesdirect.org,La Liga Sky Sports Mexico,https://zpmc.tmsimg.com/h3/NowShowing/52300/s52300_ld_h9_aa.png
+I447.105747.schedulesdirect.org,La Mejor TV,https://zpmc.tmsimg.com/h3/NowShowing/105747/s105747_ld_h15_ab.png
+I450.45831.schedulesdirect.org,XEWTDT,https://zpmc.tmsimg.com/h3/NowShowing/45831/s116151_ld_h15_ac.png
+I451.16257.schedulesdirect.org,Las Estrellas Internacional,https://zpmc.tmsimg.com/h3/NowShowing/16257/s16257_ld_h15_ab.png
+I453.106396.schedulesdirect.org,Latin Angels,https://zpmc.tmsimg.com/h3/NowShowing/106396/s106396_ld_h15_aa.png
+I454.114644.schedulesdirect.org,Latino Urbano,https://zpmc.tmsimg.com/h3/NowShowing/114644/s95856_ld_h15_aa.png
+I455.90682.schedulesdirect.org,Lifetime,https://zpmc.tmsimg.com/h3/NowShowing/90682/s89197_ld_h15_ab.png
+I456.106095.schedulesdirect.org,Lifetime,https://zpmc.tmsimg.com/h3/NowShowing/106095/s89197_ld_h15_ab.png
+I457.105818.schedulesdirect.org,LIGA MEXICANA DEL PACIFICO,
+I461.12034.schedulesdirect.org,Maria Vision,https://zpmc.tmsimg.com/h3/NowShowing/12034/s12034_ld_h15_aa.png
+I462.110114.schedulesdirect.org,María Vision Italia,https://zpmc.tmsimg.com/h3/NowShowing/110114/s12034_ld_h15_aa.png
+I465.18329.schedulesdirect.org,MC,https://zpmc.tmsimg.com/h3/NowShowing/18329/s18329_ld_h15_ab.png
+I467.50706.schedulesdirect.org,Megacable Sports HD,https://zpmc.tmsimg.com/h3/NowShowing/50706/s83421_ld_h15_aa.png
+I468.43099.schedulesdirect.org,Megacanal GDL,https://zpmc.tmsimg.com/h3/NowShowing/43099/s43099_ld_h15_aa.png
+I469.16292.schedulesdirect.org,Meganoticias MX,https://zpmc.tmsimg.com/h3/NowShowing/16292/s16292_ld_h9_ab.png
+I470.83421.schedulesdirect.org,MegaSports 1,https://zpmc.tmsimg.com/h3/NowShowing/83421/s83421_ld_h15_aa.png
+I471.83474.schedulesdirect.org,MegaSports 2,https://zpmc.tmsimg.com/h3/NowShowing/83474/s83421_ld_h15_aa.png
+I473.61719.schedulesdirect.org,Milenio,https://zpmc.tmsimg.com/h3/NowShowing/61719/s61719_ld_h15_ab.png
+I474.99566.schedulesdirect.org,Milenio TV HD,https://zpmc.tmsimg.com/h3/NowShowing/99566/s61719_ld_h15_ab.png
+I477.119829.schedulesdirect.org,Moto ADV,https://zpmc.tmsimg.com/h3/NowShowing/119829/s119829_ld_h9_aa.png
+I478.12712.schedulesdirect.org,MTV,https://zpmc.tmsimg.com/h3/NowShowing/12712/s12712_ld_h15_ab.png
+I479.84432.schedulesdirect.org,MTV,https://zpmc.tmsimg.com/h3/NowShowing/84432/s12712_ld_h15_ab.png
+I480.60964.schedulesdirect.org,MTV - Music Television HD,https://zpmc.tmsimg.com/h3/NowShowing/60964/s60964_ld_h15_aa.png
+I481.120767.schedulesdirect.org,MTV 00s,
+I483.65060.schedulesdirect.org,MTV 80s,https://zpmc.tmsimg.com/h3/NowShowing/65060/s65060_ld_h15_aa.png
+I484.67787.schedulesdirect.org,MTV Hits,https://zpmc.tmsimg.com/h3/NowShowing/67787/s67787_ld_h15_aa.png
+I485.66419.schedulesdirect.org,MTV Live,https://zpmc.tmsimg.com/h3/NowShowing/66419/s66419_ld_h15_aa.png
+I486.72139.schedulesdirect.org,Much Music HD,https://zpmc.tmsimg.com/h3/NowShowing/72139/GNLZZGG002GNVJH.png
+I487.99620.schedulesdirect.org,Multimedios Plus,https://zpmc.tmsimg.com/h3/NowShowing/99620/s99620_ld_h15_aa.png
+I489.109612.schedulesdirect.org,Multimedios TV,https://zpmc.tmsimg.com/h3/NowShowing/109612/s91505_ld_h15_ab.png
+I490.91505.schedulesdirect.org,MULTIMEDIOS TV HD,https://zpmc.tmsimg.com/h3/NowShowing/91505/s91505_ld_h15_ab.png
+I491.50500.schedulesdirect.org,MULTIMEDIOS TV SD,https://zpmc.tmsimg.com/h3/NowShowing/50500/s91505_ld_h15_ab.png
+I492.18169.schedulesdirect.org,Multipremier,https://zpmc.tmsimg.com/h3/NowShowing/18169/s18169_ld_h15_ac.png
+I495.15213.schedulesdirect.org,MVS TV,https://zpmc.tmsimg.com/h3/NowShowing/15213/GNLZZGG003R7F4D.png
+I497.109982.schedulesdirect.org,MVS TV (Dish),https://zpmc.tmsimg.com/h3/NowShowing/109982/GNLZZGG003R7F4D.png
+I498.101361.schedulesdirect.org,XEIMTTDT2,https://zpmc.tmsimg.com/h3/NowShowing/101361/s101361_ld_h15_aa.png
+I500.16462.schedulesdirect.org,XHTV,https://zpmc.tmsimg.com/h3/NowShowing/16462/s66635_ld_h15_ac.png
+I501.105877.schedulesdirect.org,Nat Geo KIDS,https://zpmc.tmsimg.com/h3/NowShowing/105877/s104524_ld_h15_aa.png
+I502.105878.schedulesdirect.org,Nat Geo Kids HD,
+I503.88533.schedulesdirect.org,National Geographic,https://zpmc.tmsimg.com/h3/NowShowing/88533/s25068_ld_h15_ab.png
+I504.25068.schedulesdirect.org,National Geographic,https://zpmc.tmsimg.com/h3/NowShowing/25068/s25068_ld_h15_ab.png
+I505.32281.schedulesdirect.org,NBA TV,https://zpmc.tmsimg.com/h3/NowShowing/32281/s32281_ld_h15_ad.png
+I506.84532.schedulesdirect.org,NBA TV International (Spanish),https://zpmc.tmsimg.com/h3/NowShowing/84532/s62829_ld_h15_ab.png
+I507.112907.schedulesdirect.org,NBA TV International (Spanish) HD,https://zpmc.tmsimg.com/h3/NowShowing/112907/s62829_ld_h15_ab.png
+I508.88828.schedulesdirect.org,NBA TV International HD,https://zpmc.tmsimg.com/h3/NowShowing/88828/s62829_ld_h15_ab.png
+I509.108081.schedulesdirect.org,NBC ESP HD,https://zpmc.tmsimg.com/h3/NowShowing/108081/s10991_ld_h15_ad.png
+I510.34710.schedulesdirect.org,NFL Network,https://zpmc.tmsimg.com/h3/NowShowing/34710/s34710_ld_h15_aa.png
+I511.45399.schedulesdirect.org,NFL Network HD,https://zpmc.tmsimg.com/h3/NowShowing/45399/s45399_ld_h15_aa.png
+I512.19733.schedulesdirect.org,NHK TV World Premium,https://zpmc.tmsimg.com/h3/NowShowing/19733/s19733_ld_h9_ab.png
+I513.59155.schedulesdirect.org,NHK World TV,https://zpmc.tmsimg.com/h3/NowShowing/59155/s59155_ld_h15_aa.png
+I514.16707.schedulesdirect.org,Nick,https://zpmc.tmsimg.com/h3/NowShowing/16707/s16707_ld_h15_ac.png
+I515.101731.schedulesdirect.org,Nick,https://zpmc.tmsimg.com/h3/NowShowing/101731/s101208_ld_h15_ab.png
+I516.60295.schedulesdirect.org,Nick Jr.,https://zpmc.tmsimg.com/h3/NowShowing/60295/s60295_ld_h15_aa.png
+I517.84412.schedulesdirect.org,Nick Jr.,https://zpmc.tmsimg.com/h3/NowShowing/84412/s60295_ld_h15_aa.png
+I519.90209.schedulesdirect.org,Nickmusic,https://zpmc.tmsimg.com/h3/NowShowing/90209/s90209_ld_h15_ac.png
+I521.120979.schedulesdirect.org,Novelisima,https://zpmc.tmsimg.com/h3/NowShowing/120979/s120979_ld_h15_aa.png
+I523.91644.schedulesdirect.org,NU Music,https://zpmc.tmsimg.com/h3/NowShowing/91644/s47403_ld_h15_aa.png
+I524.114360.schedulesdirect.org,XEQIZD,https://zpmc.tmsimg.com/h3/NowShowing/114360/s59528_ld_h15_aa.png
+I525.36139.schedulesdirect.org,Once,https://zpmc.tmsimg.com/h3/NowShowing/36139/GNLZZGG003NY4FL.png
+I526.105162.schedulesdirect.org,Once,https://zpmc.tmsimg.com/h3/NowShowing/105162/GNLZZGG003NY4FL.png
+I528.124934.schedulesdirect.org,Outdoor Channel,https://zpmc.tmsimg.com/h3/NowShowing/124934/s14776_ld_h15_ab.png
+I529.14776.schedulesdirect.org,Outdoor Channel,https://zpmc.tmsimg.com/h3/NowShowing/14776/s14776_ld_h15_ab.png
+I531.46737.schedulesdirect.org,Outdoor Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/46737/s46737_ld_h15_ab.png
+I532.73535.schedulesdirect.org,Panico,https://zpmc.tmsimg.com/h3/NowShowing/73535/s73535_ld_h15_aa.png
+I533.106214.schedulesdirect.org,Paramount,https://zpmc.tmsimg.com/h3/NowShowing/106214/s106214_ld_h15_aa.png
+I534.91029.schedulesdirect.org,Paramount Network,https://zpmc.tmsimg.com/h3/NowShowing/91029/s91120_ld_h15_ab.png
+I535.91120.schedulesdirect.org,Paramount Network,https://zpmc.tmsimg.com/h3/NowShowing/91120/s91120_ld_h15_ab.png
+I536.106215.schedulesdirect.org,Paramount Network,https://zpmc.tmsimg.com/h3/NowShowing/106215/s106215_ld_h15_aa.png
+I537.71621.schedulesdirect.org,Pasiones TV Latin America,https://zpmc.tmsimg.com/h3/NowShowing/71621/s71621_ld_h15_aa.png
+I538.91978.schedulesdirect.org,Pasiones TV Latin America HD,https://zpmc.tmsimg.com/h3/NowShowing/91978/s71621_ld_h15_aa.png
+I539.73704.schedulesdirect.org,Penthouse,https://zpmc.tmsimg.com/h3/NowShowing/73704/s73704_ld_h15_aa.png
+I541.80466.schedulesdirect.org,Planeta Futbol 1 HD,
+I542.54335.schedulesdirect.org,Playboy,https://zpmc.tmsimg.com/h3/NowShowing/54335/s54335_ld_h15_aa.png
+I543.70673.schedulesdirect.org,Playboy Latin America HD,https://zpmc.tmsimg.com/h3/NowShowing/70673/s70673_ld_h15_aa.png
+I544.16788.schedulesdirect.org,Playboy TV Latin America,https://zpmc.tmsimg.com/h3/NowShowing/16788/s16788_ld_h15_aa.png
+I545.37021.schedulesdirect.org,PPE BARKER,
+I546.24102.schedulesdirect.org,PPE-1 Cablevision PPV,
+I547.107338.schedulesdirect.org,Presumiendo Mexico Television,https://zpmc.tmsimg.com/h3/NowShowing/107338/s107338_ld_h15_aa.png
+I548.72625.schedulesdirect.org,PX Sports,https://zpmc.tmsimg.com/h3/NowShowing/72625/s72625_ld_h15_ab.png
+I549.84072.schedulesdirect.org,PX Sports HD,https://zpmc.tmsimg.com/h3/NowShowing/84072/s72625_ld_h15_ab.png
+I550.78573.schedulesdirect.org,Quickies - New Frontier,https://zpmc.tmsimg.com/h3/NowShowing/78573/s78573_ld_h15_aa.png
+I551.33629.schedulesdirect.org,Quiero Tv,https://zpmc.tmsimg.com/h3/NowShowing/33629/s33629_ll_h9_ac.png
+I552.40283.schedulesdirect.org,R&amp;B Clasico,https://zpmc.tmsimg.com/h3/NowShowing/40283/s38800_ld_h15_aa.png
+I553.36479.schedulesdirect.org,Radio y Television de Veracruz (RTV),https://zpmc.tmsimg.com/h3/NowShowing/36479/s36479_ld_h15_aa.png
+I554.75785.schedulesdirect.org,RAI International Spanish,https://zpmc.tmsimg.com/h3/NowShowing/75785/s75785_ld_h15_aa.png
+I556.17250.schedulesdirect.org,Rai Italia,https://zpmc.tmsimg.com/h3/NowShowing/17250/s75785_ld_h15_aa.png
+I557.109462.schedulesdirect.org,Rai Italia HD,https://zpmc.tmsimg.com/h3/NowShowing/109462/s75785_ld_h15_aa.png
+I558.46481.schedulesdirect.org,RCG Acuna Canal 36,
+I559.109784.schedulesdirect.org,Real Madrid TV,https://zpmc.tmsimg.com/h3/NowShowing/109784/s109784_ld_h15_ab.png
+I560.109786.schedulesdirect.org,Real Madrid TV HD,https://zpmc.tmsimg.com/h3/NowShowing/109786/s109784_ld_h15_ab.png
+I561.50798.schedulesdirect.org,Rede Globo INTL 2,https://zpmc.tmsimg.com/h3/NowShowing/50798/s50798_ll_h15_cc.png
+I562.97340.schedulesdirect.org,Rede Globo TV Internacional HD,https://zpmc.tmsimg.com/h3/NowShowing/97340/s97340_ll_h15_af.png
+I563.39708.schedulesdirect.org,Rock Alternativo,https://zpmc.tmsimg.com/h3/NowShowing/39708/s38800_ld_h15_aa.png
+I564.138947.schedulesdirect.org,Romance Channel,https://zpmc.tmsimg.com/h3/NowShowing/138947/s138947_ld_h15_aa.png
+I565.142035.schedulesdirect.org,Romance Channel SD,
+I566.69367.schedulesdirect.org,RT en Español,https://zpmc.tmsimg.com/h3/NowShowing/69367/s69367_ld_h6_aa.png
+I567.72143.schedulesdirect.org,SeXtreme,https://zpmc.tmsimg.com/h3/NowShowing/72143/s72143_ld_h15_aa.png
+I568.56088.schedulesdirect.org,Sexy Hot,https://zpmc.tmsimg.com/h3/NowShowing/56088/s56088_ll_h15_ac.png
+I571.67454.schedulesdirect.org,Shorts TV,https://zpmc.tmsimg.com/h3/NowShowing/67454/s67454_ld_h15_aa.png
+I572.79893.schedulesdirect.org,Show Business TV,https://zpmc.tmsimg.com/h3/NowShowing/79893/s79893_ld_h9_aa.png
+I573.32207.schedulesdirect.org,Siraj TV,https://zpmc.tmsimg.com/h3/NowShowing/32207/s32207_ld_h9_ab.png
+I574.47418.schedulesdirect.org,SKY Local News,
+I575.50367.schedulesdirect.org,SKY One Mexico,https://zpmc.tmsimg.com/h3/NowShowing/50367/s50367_ld_h9_aa.png
+I576.47421.schedulesdirect.org,Sky Portal Interactivo,
+I577.47423.schedulesdirect.org,SKY Special Weekends,
+I582.66349.schedulesdirect.org,Space,https://zpmc.tmsimg.com/h3/NowShowing/66349/s68021_ld_h15_aa.png
+I583.60801.schedulesdirect.org,SPACE,https://zpmc.tmsimg.com/h3/NowShowing/60801/s16499_ld_h15_aa.png
+I584.81785.schedulesdirect.org,Star Channel,https://zpmc.tmsimg.com/h3/NowShowing/81785/s81785_ld_h15_ab.png
+I585.88534.schedulesdirect.org,Star Channel,https://zpmc.tmsimg.com/h3/NowShowing/88534/s88534_ld_h15_aa.png
+I586.15688.schedulesdirect.org,Star Channel,https://zpmc.tmsimg.com/h3/NowShowing/15688/s75423_ld_h15_ac.png
+I587.87056.schedulesdirect.org,Star Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/87056/s87056_ld_h15_aa.png
+I588.106724.schedulesdirect.org,Star TVE,https://zpmc.tmsimg.com/h3/NowShowing/106724/s106724_ll_h15_ac.png
+I636.28751.schedulesdirect.org,STGJUI,https://zpmc.tmsimg.com/h3/NowShowing/28751/s28751_ld_h15_aa.png
+I678.90605.schedulesdirect.org,Studio Universal,https://zpmc.tmsimg.com/h3/NowShowing/90605/s90605_ld_h15_aa.png
+I679.29017.schedulesdirect.org,Studio Universal,https://zpmc.tmsimg.com/h3/NowShowing/29017/s29017_ld_h15_aa.png
+I681.19246.schedulesdirect.org,TCM,https://zpmc.tmsimg.com/h3/NowShowing/19246/s19246_ld_h15_ac.png
+I682.72294.schedulesdirect.org,TeenNick,
+I683.77783.schedulesdirect.org,TeenNick,https://zpmc.tmsimg.com/h3/NowShowing/77783/s77783_ld_h15_ab.png
+I684.16189.schedulesdirect.org,Telefe Internacional,https://zpmc.tmsimg.com/h3/NowShowing/16189/s100066_ld_h15_ad.png
+I685.34344.schedulesdirect.org,Teleformula,https://zpmc.tmsimg.com/h3/NowShowing/34344/s34344_ld_h15_aa.png
+I686.87167.schedulesdirect.org,Teleformula HD,https://zpmc.tmsimg.com/h3/NowShowing/87167/s87167_ld_h15_aa.png
+I687.15211.schedulesdirect.org,Telehit,https://zpmc.tmsimg.com/h3/NowShowing/15211/s15211_ll_h15_ac.png
+I688.15210.schedulesdirect.org,Telehit Musica,https://zpmc.tmsimg.com/h3/NowShowing/15210/s34394_ld_h15_ae.png
+I689.73070.schedulesdirect.org,Telehit Musica Plus,https://zpmc.tmsimg.com/h3/NowShowing/73070/s73070_ld_h15_ab.png
+I690.102862.schedulesdirect.org,Telemundo Internacional,https://zpmc.tmsimg.com/h3/NowShowing/102862/s102862_ld_h15_aa.png
+I691.64835.schedulesdirect.org,Telemundo Internacional,https://zpmc.tmsimg.com/h3/NowShowing/64835/s64835_ld_h15_ac.png
+I693.32749.schedulesdirect.org,TeleRitmo,https://zpmc.tmsimg.com/h3/NowShowing/32749/s32749_ld_h15_ab.png
+I694.45710.schedulesdirect.org,Telesecundaria 3 (TS3),https://zpmc.tmsimg.com/h3/NowShowing/45710/s45710_ld_h15_ab.png
+I695.61033.schedulesdirect.org,Golf Channel Latinoamerica,https://zpmc.tmsimg.com/h3/NowShowing/61033/s61033_ld_h15_ab.png
+I696.101736.schedulesdirect.org,The Golf Channel Latinoamerica HD,https://zpmc.tmsimg.com/h3/NowShowing/101736/s61033_ld_h15_ab.png
+I697.107373.schedulesdirect.org,TLC,https://zpmc.tmsimg.com/h3/NowShowing/107373/s73822_ld_h15_ae.png
+I698.74420.schedulesdirect.org,TLC,https://zpmc.tmsimg.com/h3/NowShowing/74420/s73822_ld_h15_ae.png
+I699.37232.schedulesdirect.org,TLNovelas,https://zpmc.tmsimg.com/h3/NowShowing/37232/s37232_ld_h15_ab.png
+I700.80807.schedulesdirect.org,TNT,https://zpmc.tmsimg.com/h3/NowShowing/80807/s71727_ld_h15_aa.png
+I701.19384.schedulesdirect.org,TNT,https://zpmc.tmsimg.com/h3/NowShowing/19384/s71148_ll_h15_ag.png
+I702.89899.schedulesdirect.org,TNT,https://zpmc.tmsimg.com/h3/NowShowing/89899/s71727_ld_h15_aa.png
+I703.83143.schedulesdirect.org,TNT,https://zpmc.tmsimg.com/h3/NowShowing/83143/s71148_ll_h15_ag.png
+I706.106709.schedulesdirect.org,TNT Series,https://zpmc.tmsimg.com/h3/NowShowing/106709/s91993_ld_h15_ab.png
+I707.92075.schedulesdirect.org,TNT Series,https://zpmc.tmsimg.com/h3/NowShowing/92075/s91993_ld_h15_ab.png
+I708.107365.schedulesdirect.org,TNT Series,https://zpmc.tmsimg.com/h3/NowShowing/107365/s91993_ld_h15_ab.png
+I709.107366.schedulesdirect.org,TNT Series,https://zpmc.tmsimg.com/h3/NowShowing/107366/s91993_ld_h15_ab.png
+I710.91993.schedulesdirect.org,TNT Series,https://zpmc.tmsimg.com/h3/NowShowing/91993/s91993_ld_h15_ab.png
+I711.63109.schedulesdirect.org,Tooncast,https://zpmc.tmsimg.com/h3/NowShowing/63109/s63109_ld_h15_aa.png
+I713.89128.schedulesdirect.org,Trace Sport Stars International,https://zpmc.tmsimg.com/h3/NowShowing/89128/s89128_ld_h15_aa.png
+I714.101446.schedulesdirect.org,Trace Sports Stars International HD,https://zpmc.tmsimg.com/h3/NowShowing/101446/s101446_ld_h6_aa.png
+I715.102898.schedulesdirect.org,Travel XP 4K,https://zpmc.tmsimg.com/h3/NowShowing/102898/s102898_ld_h15_aa.png
+I716.10153.schedulesdirect.org,truTV,https://zpmc.tmsimg.com/h3/NowShowing/10153/s10153_ld_h15_ad.png
+I717.38683.schedulesdirect.org,TUDN,https://zpmc.tmsimg.com/h3/NowShowing/38683/s65129_ld_h15_aa.png
+I718.65129.schedulesdirect.org,TUDN,https://zpmc.tmsimg.com/h3/NowShowing/65129/s65129_ld_h15_aa.png
+I719.77068.schedulesdirect.org,TUDN,https://zpmc.tmsimg.com/h3/NowShowing/77068/s89113_ld_h15_ac.png
+I722.47558.schedulesdirect.org,TV Hidalgo,
+I723.28440.schedulesdirect.org,TV Mexiquense,https://zpmc.tmsimg.com/h3/NowShowing/28440/s28440_ld_h9_aa.png
+I724.92422.schedulesdirect.org,TV Mexiquense HD,https://zpmc.tmsimg.com/h3/NowShowing/92422/s28440_ld_h9_aa.png
+I725.47664.schedulesdirect.org,TV Tabasquena,
+I726.114312.schedulesdirect.org,TV UNAM,https://zpmc.tmsimg.com/h3/NowShowing/114312/s116169_ld_h15_aa.png
+I727.16422.schedulesdirect.org,TV5 Latin America,https://zpmc.tmsimg.com/h3/NowShowing/16422/s16422_ld_h15_aa.png
+I728.95641.schedulesdirect.org,TV5 Monde Europe HD,https://zpmc.tmsimg.com/h3/NowShowing/95641/GNLZZGG002M09E0.png
+I729.60855.schedulesdirect.org,TVC Delay Feed,https://zpmc.tmsimg.com/h3/NowShowing/60855/s16292_ld_h9_ab.png
+I730.57580.schedulesdirect.org,TVC Deportes,https://zpmc.tmsimg.com/h3/NowShowing/57580/s57580_ld_h15_aa.png
+I731.124049.schedulesdirect.org,TVC DEPORTES,https://zpmc.tmsimg.com/h3/NowShowing/124049/s57580_ld_h15_aa.png
+I732.76283.schedulesdirect.org,TVC Deportes 2,https://zpmc.tmsimg.com/h3/NowShowing/76283/s76283_ld_h15_aa.png
+I733.16217.schedulesdirect.org,TVE,https://zpmc.tmsimg.com/h3/NowShowing/16217/s16217_ld_h15_aa.png
+I734.76112.schedulesdirect.org,TVE,https://zpmc.tmsimg.com/h3/NowShowing/76112/s76112_ld_h15_aa.png
+I735.90400.schedulesdirect.org,TVG,https://zpmc.tmsimg.com/h3/NowShowing/90400/s90400_ld_h15_aa.png
+I737.62043.schedulesdirect.org,TyC Sports International,https://zpmc.tmsimg.com/h3/NowShowing/62043/GNLZZGG0034VR6Y.png
+I738.114732.schedulesdirect.org,U-Beat HD,https://zpmc.tmsimg.com/h3/NowShowing/114732/s114732_ld_h15_aa.png
+I739.84425.schedulesdirect.org,Unicable,https://zpmc.tmsimg.com/h3/NowShowing/84425/s16521_ld_h15_ad.png
+I740.16521.schedulesdirect.org,Unicable,https://zpmc.tmsimg.com/h3/NowShowing/16521/s16521_ld_h15_ad.png
+I741.29058.schedulesdirect.org,UniMas,https://zpmc.tmsimg.com/h3/NowShowing/29058/s29058_ld_h15_ab.png
+I742.122767.schedulesdirect.org,Universal Cinema,https://zpmc.tmsimg.com/h3/NowShowing/122767/s121869_ld_h15_aa.png
+I743.122548.schedulesdirect.org,Universal Cinema HD,https://zpmc.tmsimg.com/h3/NowShowing/122548/s121869_ld_h15_aa.png
+I744.122769.schedulesdirect.org,Universal Comedy,https://zpmc.tmsimg.com/h3/NowShowing/122769/s121870_ld_h15_aa.png
+I745.122550.schedulesdirect.org,Universal Comedy HD,https://zpmc.tmsimg.com/h3/NowShowing/122550/s121870_ld_h15_aa.png
+I746.122765.schedulesdirect.org,Universal Crime,https://zpmc.tmsimg.com/h3/NowShowing/122765/s121868_ld_h15_aa.png
+I747.122551.schedulesdirect.org,Universal Crime HD,https://zpmc.tmsimg.com/h3/NowShowing/122551/s121868_ld_h15_aa.png
+I748.122761.schedulesdirect.org,Universal Premiere,https://zpmc.tmsimg.com/h3/NowShowing/122761/s121866_ld_h15_aa.png
+I749.122545.schedulesdirect.org,Universal Premiere HD,https://zpmc.tmsimg.com/h3/NowShowing/122545/s121866_ld_h15_aa.png
+I750.122763.schedulesdirect.org,Universal Reality,https://zpmc.tmsimg.com/h3/NowShowing/122763/s121867_ld_h15_aa.png
+I751.122552.schedulesdirect.org,Universal Reality HD,https://zpmc.tmsimg.com/h3/NowShowing/122552/s121867_ld_h15_aa.png
+I752.77534.schedulesdirect.org,Universal TV,https://zpmc.tmsimg.com/h3/NowShowing/77534/s53218_ld_h15_ab.png
+I753.16799.schedulesdirect.org,Universal Channel America Latina,https://zpmc.tmsimg.com/h3/NowShowing/16799/s53218_ld_h15_ab.png
+I754.11118.schedulesdirect.org,Univision Network,https://zpmc.tmsimg.com/h3/NowShowing/11118/s11118_ld_h15_ab.png
+I755.75951.schedulesdirect.org,Univision TDN,https://zpmc.tmsimg.com/h3/NowShowing/75951/s75176_ld_h15_ae.png
+I756.56727.schedulesdirect.org,USA,https://zpmc.tmsimg.com/h3/NowShowing/56727/s56727_ld_h15_ad.png
+I757.101327.schedulesdirect.org,USA,https://zpmc.tmsimg.com/h3/NowShowing/101327/s56727_ld_h15_ad.png
+I758.99240.schedulesdirect.org,Ve Plus,https://zpmc.tmsimg.com/h3/NowShowing/99240/s99240_ld_h15_aa.png
+I759.16498.schedulesdirect.org,Venus,https://zpmc.tmsimg.com/h3/NowShowing/16498/s16498_ld_h15_aa.png
+I760.42567.schedulesdirect.org,VH1,https://zpmc.tmsimg.com/h3/NowShowing/42567/s42567_ld_h15_aa.png
+I761.88942.schedulesdirect.org,VH1,https://zpmc.tmsimg.com/h3/NowShowing/88942/s42567_ld_h15_aa.png
+I762.74162.schedulesdirect.org,VH1 Megahits,https://zpmc.tmsimg.com/h3/NowShowing/74162/s74162_ld_h15_ab.png
+I764.97509.schedulesdirect.org,Vibe TV,https://zpmc.tmsimg.com/h3/NowShowing/97509/s97509_ld_h15_ab.png
+I765.70239.schedulesdirect.org,Vibra TV,https://zpmc.tmsimg.com/h3/NowShowing/70239/s70239_ld_h9_aa.png
+I766.25615.schedulesdirect.org,Video Rola,https://zpmc.tmsimg.com/h3/NowShowing/25615/s25615_ld_h15_ad.png
+I767.88813.schedulesdirect.org,Video Rola HD,https://zpmc.tmsimg.com/h3/NowShowing/88813/s25615_ld_h15_ad.png
+I768.16213.schedulesdirect.org,Warner Channel,https://zpmc.tmsimg.com/h3/NowShowing/16213/GNLZZGG003294GG.png
+I769.98111.schedulesdirect.org,Warner Channel,https://zpmc.tmsimg.com/h3/NowShowing/98111/GNLZZGG003294GG.png
+I770.80808.schedulesdirect.org,Warner Channel Mexico HD,https://zpmc.tmsimg.com/h3/NowShowing/80808/GNLZZGG003294GG.png
+I771.111816.schedulesdirect.org,Wizz Sports Lite (IZZI),https://zpmc.tmsimg.com/h3/NowShowing/111816/s111815_ld_h15_aa.png
+I772.59014.schedulesdirect.org,WOBI,https://zpmc.tmsimg.com/h3/NowShowing/59014/s59014_ld_h15_aa.png
+I773.64046.schedulesdirect.org,World Fishing Network HD (US),https://zpmc.tmsimg.com/h3/NowShowing/64046/s64046_ld_h15_aa.png
+I1000.55719.schedulesdirect.org,Cartoonito,https://zpmc.tmsimg.com/h3/NowShowing/55719/s26089_ld_h15_ac.png
+I1000.80112.schedulesdirect.org,HBO Plus,https://zpmc.tmsimg.com/h3/NowShowing/80112/s34725_ld_h15_ab.png
+I1000.60939.schedulesdirect.org,Mexico Travel Channel,https://zpmc.tmsimg.com/h3/NowShowing/60939/s60939_ld_h15_aa.png
+I1000.123692.schedulesdirect.org,Sony Movies,https://zpmc.tmsimg.com/h3/NowShowing/123692/s124605_ld_h15_aa.png
+I1001.47617.schedulesdirect.org,VERACRU,
+I1001.123192.schedulesdirect.org,Dreamworks HD,https://zpmc.tmsimg.com/h3/NowShowing/123192/s123192_ld_h15_aa.png
+I1002.140027.schedulesdirect.org,TNT Novelas,https://zpmc.tmsimg.com/h3/NowShowing/140027/s140026_ld_h15_aa.png
+I1002.15178.schedulesdirect.org,XEIPN,https://zpmc.tmsimg.com/h3/NowShowing/15178/GNLZZGG003NY4FL.png
+I1003.16463.schedulesdirect.org,XHGC,https://zpmc.tmsimg.com/h3/NowShowing/16463/s116152_ld_h15_aa.png
+I1004.16461.schedulesdirect.org,Las Estrellas,https://zpmc.tmsimg.com/h3/NowShowing/16461/s116151_ld_h15_ac.png
+I1004.32279.schedulesdirect.org,XHTVM,https://zpmc.tmsimg.com/h3/NowShowing/32279/GNLZZGG002BFC89.png
+I1004.87595.schedulesdirect.org,XEIMTTDT,https://zpmc.tmsimg.com/h3/NowShowing/87595/s116168_ld_h15_aa.png
+I1005.59528.schedulesdirect.org,XEQTDT,https://zpmc.tmsimg.com/h3/NowShowing/59528/s59528_ld_h15_aa.png
+I1006.110816.schedulesdirect.org,Cartoonito,https://zpmc.tmsimg.com/h3/NowShowing/110816/s26089_ld_h15_ac.png
+I1006.80652.schedulesdirect.org,HBO 2,https://zpmc.tmsimg.com/h3/NowShowing/80652/s68140_ld_h15_ad.png
+I1007.68053.schedulesdirect.org,CNNEUVM,https://zpmc.tmsimg.com/h3/NowShowing/68053/s68053_ld_h15_aa.png
+I1007.140026.schedulesdirect.org,TNT Novelas,https://zpmc.tmsimg.com/h3/NowShowing/140026/s140026_ld_h15_aa.png
+I1008.70314.schedulesdirect.org,Cinemax,https://zpmc.tmsimg.com/h3/NowShowing/70314/s16794_ld_h15_ab.png
+I1010.106094.schedulesdirect.org,H2 Hisotry LatinoAmerica,https://zpmc.tmsimg.com/h3/NowShowing/106094/s80374_ld_h15_ae.png
+I1011.80560.schedulesdirect.org,HBO Mundi,https://zpmc.tmsimg.com/h3/NowShowing/80560/s70081_ld_h15_ab.png
+I1012.52628.schedulesdirect.org,XHDFTDT,https://zpmc.tmsimg.com/h3/NowShowing/52628/s116153_ld_h15_ab.png
+I1013.68119.schedulesdirect.org,HBO Mundi,https://zpmc.tmsimg.com/h3/NowShowing/68119/s70081_ld_h15_ab.png
+I1014.102301.schedulesdirect.org,Gametoon,https://zpmc.tmsimg.com/h3/NowShowing/102301/s102301_ld_h15_aa.png
+I1015.16464.schedulesdirect.org,XHIMT,https://zpmc.tmsimg.com/h3/NowShowing/16464/s116154_ld_h15_ac.png
+I1016.123193.schedulesdirect.org,Dreamworks,https://zpmc.tmsimg.com/h3/NowShowing/123193/s123192_ld_h15_aa.png
+I1018.97155.schedulesdirect.org,XHUDGTDT,https://zpmc.tmsimg.com/h3/NowShowing/97155/s116227_ld_h15_aa.png
+I1019.61404.schedulesdirect.org,Corazon,https://zpmc.tmsimg.com/h3/NowShowing/61404/s61404_ld_h15_ad.png
+I1020.148508.schedulesdirect.org,A MAS HD,https://zpmc.tmsimg.com/h3/NowShowing/148508/s116157_ld_h15_ab.png
+I1020.123608.schedulesdirect.org,Sony Movies,https://zpmc.tmsimg.com/h3/NowShowing/123608/s124605_ld_h15_aa.png
+I1023.119198.schedulesdirect.org,Kanal D Drama,https://zpmc.tmsimg.com/h3/NowShowing/119198/s112558_ld_h15_ab.png
+I1023.124935.schedulesdirect.org,Outdoor Channel HD,https://zpmc.tmsimg.com/h3/NowShowing/124935/s46737_ld_h15_ab.png
+I1028.118937.schedulesdirect.org,Claro Sports 2,https://zpmc.tmsimg.com/h3/NowShowing/118937/s119143_ld_h15_aa.png
+I1036.82003.schedulesdirect.org,HBO Plus LatinoAmerica HD,https://zpmc.tmsimg.com/h3/NowShowing/82003/s34725_ld_h15_ab.png
+I1037.80550.schedulesdirect.org,HBO Family,https://zpmc.tmsimg.com/h3/NowShowing/80550/s34879_ll_h15_ae.png
+I1040.101735.schedulesdirect.org,Cartoon Network,
+I1040.102694.schedulesdirect.org,XEWHD,https://zpmc.tmsimg.com/h3/NowShowing/102694/s16257_ld_h15_ab.png
+I1058.99621.schedulesdirect.org,Multimedios Plus HD,https://zpmc.tmsimg.com/h3/NowShowing/99621/s99620_ld_h15_aa.png
+I1063.10145.schedulesdirect.org,HLN,https://zpmc.tmsimg.com/h3/NowShowing/10145/s10145_ld_h15_ac.png
+I1091.98192.schedulesdirect.org,XHOPMA-TDT (SD Feed),https://zpmc.tmsimg.com/h3/NowShowing/98192/GNLZZGG0023XQ01.png
+I1232.62681.schedulesdirect.org,XTSY Spanish,https://zpmc.tmsimg.com/h3/NowShowing/62681/s62681_ld_h15_aa.png
+I1234.100564.schedulesdirect.org,Zee Mundo,https://zpmc.tmsimg.com/h3/NowShowing/100564/s100564_ll_h9_ab.png
+I1235.111684.schedulesdirect.org,Zee Mundo,https://zpmc.tmsimg.com/h3/NowShowing/111684/s100564_ll_h9_ab.png
+I1236.89973.schedulesdirect.org,ZooMoo,https://zpmc.tmsimg.com/h3/NowShowing/89973/s89920_ld_h15_ab.png

@@ -1,339 +1,477 @@
-# Fuente: https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz
-+TELEVISIÓN.HD.uy,+TELEVISIÓN HD,
-26.TV.uy,26 TV,https://www.reportv.com.ar/buscador/img/Logos/19598961.jpg
-A.and.E.MUNDO.HD.uy,A and E MUNDO HD,
-A24.HD.uy,A24 HD,https://www.reportv.com.ar/buscador/img/Logos/48806494.jpg
-ADRENALINA.SPORTS.NETWORK.HD.uy,ADRENALINA SPORTS NETWORK HD,https://www.reportv.com.ar/buscador/img/Logos/8808830.jpg
-ALLEGRO.HD.uy,ALLEGRO HD,https://www.reportv.com.ar/buscador/img/Logos/1901324.jpg
-AMC.HD.uy,AMC HD,https://www.reportv.com.ar/buscador/img/Logos/1901668.jpg
-AMERICA.SPORTS.uy,AMERICA SPORTS,https://www.reportv.com.ar/buscador/img/Logos/9241773.jpg
-AMERICA.TV.uy,AMERICA TV,https://www.reportv.com.ar/buscador/img/Logos/11515101.jpg
-ANIMAL.PLANET.HD.uy,ANIMAL PLANET HD,https://www.reportv.com.ar/buscador/img/Logos/9181931.jpg
-ASPEN.uy,ASPEN,https://www.reportv.com.ar/buscador/img/Logos/36775420.jpg
-AXN.HD.uy,AXN HD,https://www.reportv.com.ar/buscador/img/Logos/2207703.jpg
-BLOOMBERG.HD.uy,BLOOMBERG HD,
-CANAL.10.HD.uy,CANAL 10 HD,https://www.reportv.com.ar/buscador/img/Logos/1988476719.jpg
-CANAL.11.HD.uy,CANAL 11 HD,https://www.reportv.com.ar/buscador/img/Logos/1901907.jpg
-CANAL.12.HD.uy,CANAL 12 HD,https://www.reportv.com.ar/buscador/img/Logos/30158345.jpg
-CANAL.24.HS.uy,CANAL 24 HS,https://www.reportv.com.ar/buscador/img/Logos/3061075.jpg
-CANAL.33.uy,CANAL 33,
-CANAL.7.HD.uy,CANAL 7 HD,https://www.reportv.com.ar/buscador/img/Logos/5751935.jpg
-CANAL.A.HD.uy,CANAL A HD,
-CANAL.EVENTOS.1001.uy,CANAL EVENTOS 1001,
-CANAL.EVENTOS.32.uy,CANAL EVENTOS 32,
-CANAL.LUZ.uy,CANAL LUZ,
-CANAL.RURAL.uy,CANAL RURAL,https://www.reportv.com.ar/buscador/img/Logos/1901392.jpg
-CANAL.VASCO.uy,CANAL VASCO,https://www.reportv.com.ar/buscador/img/Logos/1990982113.jpg
-CARTOON.NETWORK.HD.uy,CARTOON NETWORK HD,https://www.reportv.com.ar/buscador/img/Logos/9259654.jpg
-CARTOONITO.uy,CARTOONITO,
-CINECANAL.HD.uy,CINECANAL HD,https://www.reportv.com.ar/buscador/img/Logos/7923674.jpg
-CINEMAX.HD.uy,CINEMAX HD,https://www.reportv.com.ar/buscador/img/Logos/1901958.jpg
-CNN.EN.ESPAÑOL.HD.uy,CNN EN ESPAÑOL HD,https://www.reportv.com.ar/buscador/img/Logos/1901376.jpg
-CNN.HD.uy,CNN HD,
-COMEDY.CENTRAL.HD.uy,COMEDY CENTRAL HD,https://www.reportv.com.ar/buscador/img/Logos/9245617.jpg
-CONCERT.CHANNEL.HD.uy,CONCERT CHANNEL HD,
-CRONICA.uy,CRONICA,https://www.reportv.com.ar/buscador/img/Logos/33228636.jpg
-DE.PELICULA.HD.uy,DE PELICULA HD,https://www.reportv.com.ar/buscador/img/Logos/13178529.jpg
-DE.PELICULA.PLUS.HD.uy,DE PELICULA PLUS HD,https://www.reportv.com.ar/buscador/img/Logos/13177981.jpg
-DISCOVERY.H.and.H.HD.uy,DISCOVERY H and H HD,https://www.reportv.com.ar/buscador/img/Logos/1990431831.jpg
-DISCOVERY.HD.uy,DISCOVERY HD,https://www.reportv.com.ar/buscador/img/Logos/10337979.jpg
-DISCOVERY.ID.HD.uy,DISCOVERY ID HD,https://www.reportv.com.ar/buscador/img/Logos/12130531.jpg
-DISCOVERY.KIDS.HD.uy,DISCOVERY KIDS HD,
-DISCOVERY.KIDS.uy,DISCOVERY KIDS,
-DISCOVERY.SCIENCE.HD.uy,DISCOVERY SCIENCE HD,https://www.reportv.com.ar/buscador/img/Logos/1901665.jpg
-DISCOVERY.THEATER.HD.uy,DISCOVERY THEATER HD,https://www.reportv.com.ar/buscador/img/Logos/1901561.jpg
-DISCOVERY.TLC.HD.uy,DISCOVERY TLC HD,https://www.reportv.com.ar/buscador/img/Logos/4099578.jpg
-DISCOVERY.TURBO.HD.uy,DISCOVERY TURBO HD,https://www.reportv.com.ar/buscador/img/Logos/1901403.jpg
-DISCOVERY.WORLD.HD.uy,DISCOVERY WORLD HD,https://www.reportv.com.ar/buscador/img/Logos/1901309.jpg
-DISNEY.JR.HD.uy,DISNEY JR HD,https://www.reportv.com.ar/buscador/img/Logos/40184726.jpg
-DISNEY.uy,DISNEY,https://www.reportv.com.ar/buscador/img/Logos/1949431670.jpg
-DISTRITO.COMEDIA.HD.uy,DISTRITO COMEDIA HD,https://www.reportv.com.ar/buscador/img/Logos/8372303.jpg
-DW.ESPAÑOL.HD.uy,DW ESPAÑOL HD,https://www.reportv.com.ar/buscador/img/Logos/8939523.jpg
-EL.GOURMET.HD.uy,EL GOURMET HD,https://www.reportv.com.ar/buscador/img/Logos/27012035.jpg
-EL.TRECE.INTER.HD.uy,EL TRECE INTER HD,https://www.reportv.com.ar/buscador/img/Logos/53286837.jpg
-ENCUENTRO.uy,ENCUENTRO,
-ENTERTAINMENT.TELEVISION.uy,ENTERTAINMENT TELEVISION,
-ESPN.2.HD.uy,ESPN 2 HD,https://www.reportv.com.ar/buscador/img/Logos/12501501.jpg
-ESPN.3.HD.uy,ESPN 3 HD,https://www.reportv.com.ar/buscador/img/Logos/12502468.jpg
-ESPN.4.HD.uy,ESPN 4 HD,https://www.reportv.com.ar/buscador/img/Logos/17771812.jpg
-ESPN.5.HD.uy,ESPN 5 HD,https://www.reportv.com.ar/buscador/img/Logos/33802939.jpg
-ESPN.6.HD.uy,ESPN 6 HD,https://www.reportv.com.ar/buscador/img/Logos/33803580.jpg
-ESPN.7.HD.uy,ESPN 7 HD,https://www.reportv.com.ar/buscador/img/Logos/33803781.jpg
-ESPN.HD.uy,ESPN HD,https://www.reportv.com.ar/buscador/img/Logos/12502617.jpg
-EUROCHANNEL.HD.uy,EUROCHANNEL HD,https://www.reportv.com.ar/buscador/img/Logos/2207705.jpg
-EUROPA.EUROPA.HD.uy,EUROPA EUROPA HD,https://www.reportv.com.ar/buscador/img/Logos/1901912.jpg
-EVENTOS.DEPORTIVOS.2.HD.uy,EVENTOS DEPORTIVOS 2 HD,
-EWTN.uy,EWTN,https://www.reportv.com.ar/buscador/img/Logos/5967155.jpg
-FILM.and.ARTS.HD.uy,FILM and ARTS HD,https://www.reportv.com.ar/buscador/img/Logos/2207706.jpg
-FOOD.NETWORK.HD.uy,FOOD NETWORK HD,https://www.reportv.com.ar/buscador/img/Logos/14264866.jpg
-FRANCE.24.ESPAÑOL.HD.uy,FRANCE 24 ESPAÑOL HD,
-FRANCE.24.INGLES.HD.uy,FRANCE 24 INGLES HD,
-FX.uy,FX,https://www.reportv.com.ar/buscador/img/Logos/1901675.jpg
-GALICIA.TV.uy,GALICIA TV,https://www.reportv.com.ar/buscador/img/Logos/28980394.jpg
-GOL.TV.HD.uy,GOL TV HD,
-GOLDEN.EDGE.HD.uy,GOLDEN EDGE HD,https://www.reportv.com.ar/buscador/img/Logos/12665570.jpg
-GOLDEN.HD.uy,GOLDEN HD,https://www.reportv.com.ar/buscador/img/Logos/12665437.jpg
-GOLDEN.PLUS.HD.uy,GOLDEN PLUS HD,https://www.reportv.com.ar/buscador/img/Logos/12665595.jpg
-HBO.2.HD.uy,HBO 2 HD,https://www.reportv.com.ar/buscador/img/Logos/1947707939.jpg
-HBO.FAMILY.HD.uy,HBO FAMILY HD,https://www.reportv.com.ar/buscador/img/Logos/13715717.jpg
-HBO.HD.uy,HBO HD,https://www.reportv.com.ar/buscador/img/Logos/1901547.jpg
-HBO.MUNDI.HD.uy,HBO MUNDI HD,https://www.reportv.com.ar/buscador/img/Logos/10973510.jpg
-HBO.PLUS.HD.uy,HBO PLUS HD,https://www.reportv.com.ar/buscador/img/Logos/9313202.jpg
-HBO.POP.HD.uy,HBO POP HD,https://www.reportv.com.ar/buscador/img/Logos/10973525.jpg
-HBO.SIGNATURE.HD.uy,HBO SIGNATURE HD,https://www.reportv.com.ar/buscador/img/Logos/2035893.jpg
-HBO.XTREME.HD.uy,HBO XTREME HD,https://www.reportv.com.ar/buscador/img/Logos/10973534.jpg
-HGTV.HD.uy,HGTV HD,https://www.reportv.com.ar/buscador/img/Logos/11084226.jpg
-HISTORY.2.HD.uy,HISTORY 2 HD,https://www.reportv.com.ar/buscador/img/Logos/19245039.jpg
-HISTORY.HD.uy,HISTORY HD,https://www.reportv.com.ar/buscador/img/Logos/19233379.jpg
-HOLA.TV.HD.uy,HOLA TV HD,https://www.reportv.com.ar/buscador/img/Logos/1901645.jpg
-HTV.uy,HTV,https://www.reportv.com.ar/buscador/img/Logos/1901397.jpg
-KANAL.D.HD.uy,KANAL D HD,https://www.reportv.com.ar/buscador/img/Logos/8373892.jpg
-LA.NACION.HD.uy,LA NACION HD,https://www.reportv.com.ar/buscador/img/Logos/2804005.jpg
-LA.RED.uy,LA RED,https://www.reportv.com.ar/buscador/img/Logos/12045151.jpg
-LAS.ESTRELLAS.HD.uy,LAS ESTRELLAS HD,https://www.reportv.com.ar/buscador/img/Logos/11599965.jpg
-LIFETIME.HD.uy,LIFETIME HD,
-MAGAZINE.HD.uy,MAGAZINE HD,https://www.reportv.com.ar/buscador/img/Logos/4634546.jpg
-MAROÑAS.HD.uy,MAROÑAS HD,https://www.reportv.com.ar/buscador/img/Logos/1901725.jpg
-MAS.CHIC.HD.uy,MAS CHIC HD,https://www.reportv.com.ar/buscador/img/Logos/1986999948.jpg
-MONTECARLO.HD.uy,MONTECARLO HD,https://www.reportv.com.ar/buscador/img/Logos/9236222.jpg
-NATGEO.HD.uy,NATGEO HD,https://www.reportv.com.ar/buscador/img/Logos/22787567.jpg
-NICKELODEON.HD.uy,NICKELODEON HD,https://www.reportv.com.ar/buscador/img/Logos/29400362.jpg
-PLAYBOY.ETIQUETA.uy,PLAYBOY ETIQUETA,https://www.reportv.com.ar/buscador/img/Logos/11084112.jpg
-PLIM.PLIM.uy,PLIM PLIM,https://www.reportv.com.ar/buscador/img/Logos/26835698.jpg
-QUIERO.HD.uy,QUIERO HD,https://www.reportv.com.ar/buscador/img/Logos/9332822.jpg
-RAI.HD.uy,RAI HD,https://www.reportv.com.ar/buscador/img/Logos/9347708.jpg
-REDE.RECORD.uy,REDE RECORD,https://www.reportv.com.ar/buscador/img/Logos/30909021.jpg
-REDE.TV.HD.uy,REDE TV HD,https://www.reportv.com.ar/buscador/img/Logos/10219720.jpg
-SONY.HD.uy,SONY HD,https://www.reportv.com.ar/buscador/img/Logos/29246853.jpg
-SPACE.HD.uy,SPACE HD,https://www.reportv.com.ar/buscador/img/Logos/1901753.jpg
-STAR.CHANNEL.HD.uy,STAR CHANNEL HD,https://www.reportv.com.ar/buscador/img/Logos/13375784.jpg
-STUDIO.UNIVERSAL.HD.uy,STUDIO UNIVERSAL HD,https://www.reportv.com.ar/buscador/img/Logos/3278483.jpg
-TCM.uy,TCM,https://www.reportv.com.ar/buscador/img/Logos/2023825.jpg
-TELEFE.INTERNACIONAL.HD.uy,TELEFE INTERNACIONAL HD,https://www.reportv.com.ar/buscador/img/Logos/8567050.jpg
-TELEHIT.HD.uy,TELEHIT HD,https://www.reportv.com.ar/buscador/img/Logos/12251538.jpg
-TELEHIT.MÚSICA.HD.uy,TELEHIT MÚSICA HD,https://www.reportv.com.ar/buscador/img/Logos/12164247.jpg
-TELEHIT.MÚSICA.PLUS.HD.uy,TELEHIT MÚSICA PLUS HD,https://www.reportv.com.ar/buscador/img/Logos/12164256.jpg
-TELEMUNDO.HD.uy,TELEMUNDO HD,https://www.reportv.com.ar/buscador/img/Logos/1901828.jpg
-TLNOVELAS.HD.uy,TLNOVELAS HD,https://www.reportv.com.ar/buscador/img/Logos/12531651.jpg
-TN.HD.uy,TN HD,https://www.reportv.com.ar/buscador/img/Logos/2437537.jpg
-TNT.HD.uy,TNT HD,https://www.reportv.com.ar/buscador/img/Logos/1948572621.jpg
-TNT.NOVELAS.uy,TNT NOVELAS,https://www.reportv.com.ar/buscador/img/Logos/1948575507.jpg
-TNT.SERIES.HD.uy,TNT SERIES HD,https://www.reportv.com.ar/buscador/img/Logos/1948575575.jpg
-TOONCAST.HD.uy,TOONCAST HD,https://www.reportv.com.ar/buscador/img/Logos/1901890.jpg
-TV.5.uy,TV 5,https://www.reportv.com.ar/buscador/img/Logos/1998262341.jpg
-TV.NACIONAL.HD.uy,TV NACIONAL HD,https://www.reportv.com.ar/buscador/img/Logos/52772661.jpg
-TV.PUBLICA.uy,TV PUBLICA,
-TVE.HD.uy,TVE HD,https://www.reportv.com.ar/buscador/img/Logos/1901625.jpg
-TVN.CHILE.HD.uy,TVN CHILE HD,https://www.reportv.com.ar/buscador/img/Logos/17601570.jpg
-TYC.SPORTS.HD.uy,TYC SPORTS HD,https://www.reportv.com.ar/buscador/img/Logos/1992717886.jpg
-UNIVERSAL.CINEMA.HD.uy,UNIVERSAL CINEMA HD,https://www.reportv.com.ar/buscador/img/Logos/18749271.jpg
-UNIVERSAL.COMEDY.HD.uy,UNIVERSAL COMEDY HD,https://www.reportv.com.ar/buscador/img/Logos/18749427.jpg
-UNIVERSAL.CRIME.HD.uy,UNIVERSAL CRIME HD,https://www.reportv.com.ar/buscador/img/Logos/18749487.jpg
-UNIVERSAL.HD.uy,UNIVERSAL HD,https://www.reportv.com.ar/buscador/img/Logos/8133117.jpg
-UNIVERSAL.PREMIERE.HD.uy,UNIVERSAL PREMIERE HD,https://www.reportv.com.ar/buscador/img/Logos/18749541.jpg
-UNIVERSAL.REALITY.HD.uy,UNIVERSAL REALITY HD,https://www.reportv.com.ar/buscador/img/Logos/1988476869.jpg
-UNIVISION.HD.uy,UNIVISION HD,https://www.reportv.com.ar/buscador/img/Logos/11290216.jpg
-USA.NETWORK.HD.uy,USA NETWORK HD,https://www.reportv.com.ar/buscador/img/Logos/29510821.jpg
-VENUS.ETIQUETA.uy,VENUS ETIQUETA,https://www.reportv.com.ar/buscador/img/Logos/11276175.jpg
-VTV+.HD.uy,VTV+ HD,
-VTV.HD.uy,VTV HD,
-WARNER.HD.uy,WARNER HD,https://www.reportv.com.ar/buscador/img/Logos/1991260896.jpg
-WOOHOO.uy,WOOHOO,
-[ADCOHOL].DMX.Adult.Contemporary.Holiday.uy,[ADCOHOL] DMX Adult Contemporary Holiday,http://dtil.tmsimg.com/assets/s50415_ll_h9_aa.png?w=360&amp;h=270
-[ADSLA].Adult.Swim.uy,[ADSLA] Adult Swim,http://dtil.tmsimg.com/assets/s16496_ll_h15_ad.png?w=360&amp;h=270
-[AEMX].A&amp;E.uy,[AEMX] A&amp;E,http://dtil.tmsimg.com/assets/s10035_ll_h15_ab.png?w=360&amp;h=270
-[ALATINA].AUDIO.DLA.LATINA.uy,[ALATINA] AUDIO DLA LATINA,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[ALTERN].DMX:.Alternative.uy,[ALTERN] DMX: Alternative,http://dtil.tmsimg.com/assets/s19680_ll_h9_aa.png?w=360&amp;h=270
-[AMCMEX].AMC.uy,[AMCMEX] AMC,http://dtil.tmsimg.com/assets/s90653_ll_h15_ad.png?w=360&amp;h=270
-[AMETVA].América.TV.uy,[AMETVA] América TV,http://dtil.tmsimg.com/assets/s16395_ll_h15_ac.png?w=360&amp;h=270
-[AMSAT].América.Tv.uy,[AMSAT] América Tv,http://dtil.tmsimg.com/assets/s16395_ll_h15_ac.png?w=360&amp;h=270
-[ANIPL].Animal.Planet.uy,[ANIPL] Animal Planet,http://dtil.tmsimg.com/assets/s18649_ll_h15_af.png?w=360&amp;h=270
-[ANT3I].Antena.3.Internacional.uy,[ANT3I] Antena 3 Internacional,http://dtil.tmsimg.com/assets/s16800_ll_h9_ab.png?w=360&amp;h=270
-[ATRESSD].Atreseries.uy,[ATRESSD] Atreseries,http://dtil.tmsimg.com/assets/s90917_ll_h15_ac.png?w=360&amp;h=270
-[AXNARG].AXN.uy,[AXNARG] AXN,http://dtil.tmsimg.com/assets/s17484_ll_h15_ab.png?w=360&amp;h=270
-[AXNHD].AXN.uy,[AXNHD] AXN,http://dtil.tmsimg.com/assets/s72534_ll_h15_ab.png?w=360&amp;h=270
-[BABYTVL].Baby.Tv.uy,[BABYTVL] Baby Tv,http://dtil.tmsimg.com/assets/s56036_ll_h15_ab.png?w=360&amp;h=270
-[BBCASP].BBC.News.uy,[BBCASP] BBC News,http://dtil.tmsimg.com/assets/s107709_ll_h15_ab.png?w=360&amp;h=270
-[BBCWDNA].BBC.News.(North.America).uy,[BBCWDNA] BBC News (North America),http://dtil.tmsimg.com/assets/s89542_ll_h15_ab.png?w=360&amp;h=270
-[BLOOMI].Bloomberg.Tv.uy,[BLOOMI] Bloomberg Tv,http://dtil.tmsimg.com/assets/s14755_ll_h15_ab.png?w=360&amp;h=270
-[C5NARG].C5N.uy,[C5NARG] C5N,http://dtil.tmsimg.com/assets/s75994_ll_h15_aa.png?w=360&amp;h=270
-[CABLENO].CABLENOTICIAS.uy,[CABLENO] CABLENOTICIAS,http://dtil.tmsimg.com/assets/s37483_ll_h9_aa.png?w=360&amp;h=270
-[CABTELE].Telemundo.Internacional.uy,[CABTELE] Telemundo Internacional,http://dtil.tmsimg.com/assets/s64835_ll_h15_ac.png?w=360&amp;h=270
-[CALUZ].Canal.Luz.uy,[CALUZ] Canal Luz,http://dtil.tmsimg.com/assets/s77367_ll_h15_aa.png?w=360&amp;h=270
-[CAMPOTV].Campo.Rural.Tv.uy,[CAMPOTV] Campo Rural Tv,http://dtil.tmsimg.com/assets/s120284_ll_h9_aa.png?w=360&amp;h=270
-[CAN24].Canal.24.Horas.HD.uy,[CAN24] Canal 24 Horas HD,http://dtil.tmsimg.com/assets/s20742_ll_h9_aa.png?w=360&amp;h=270
-[CAN26SD].Canal.26.uy,[CAN26SD] Canal 26,http://dtil.tmsimg.com/assets/s103103_ll_h15_ab.png?w=360&amp;h=270
-[CARAI].CARACOL.INTERNATIONAL.uy,[CARAI] CARACOL INTERNATIONAL,http://dtil.tmsimg.com/assets/s39719_ll_h15_ab.png?w=360&amp;h=270
-[CARA].Caracol.TV.Canal.1.uy,[CARA] Caracol TV Canal 1,http://dtil.tmsimg.com/assets/s18567_ll_h15_ab.png?w=360&amp;h=270
-[CARTOAM].Cartoonito.uy,[CARTOAM] Cartoonito,http://dtil.tmsimg.com/assets/s26089_ll_h15_ac.png?w=360&amp;h=270
-[CARTOM].Cartoonito.uy,[CARTOM] Cartoonito,http://dtil.tmsimg.com/assets/s26089_ll_h15_ac.png?w=360&amp;h=270
-[CCANAL].Cinecanal.uy,[CCANAL] Cinecanal,http://dtil.tmsimg.com/assets/s105609_ll_h15_aa.png?w=360&amp;h=270
-[CGTNE].CGTN.Español.uy,[CGTNE] CGTN Español,http://dtil.tmsimg.com/assets/s44479_ll_h15_ab.png?w=360&amp;h=270
-[CHATV].Chacra.TV.uy,[CHATV] Chacra TV,http://dtil.tmsimg.com/assets/s139926_ll_h15_aa.png?w=360&amp;h=270
-[CINL].Cine.Latino.uy,[CINL] Cine Latino,http://dtil.tmsimg.com/assets/s15296_ll_h9_ab.png?w=360&amp;h=270
-[CLASSRB].DMX:.Classic.R&amp;B.uy,[CLASSRB] DMX: Classic R&amp;B,http://dtil.tmsimg.com/assets/s19347_ll_h9_aa.png?w=360&amp;h=270
-[CLSINST].AUDIO.DLA.CLASICOS.INSTRUMENTALES.uy,[CLSINST] AUDIO DLA CLASICOS INSTRUMENTALES,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[CNLDHE].Canal.DHE.uy,[CNLDHE] Canal DHE,http://dtil.tmsimg.com/assets/s81622_ll_h15_aa.png?w=360&amp;h=270
-[CNNCH].CNN.Chile.uy,[CNNCH] CNN Chile,http://dtil.tmsimg.com/assets/s104408_ll_h15_aa.png?w=360&amp;h=270
-[CNNL].CNN.En.Español.uy,[CNNL] CNN En Español,http://dtil.tmsimg.com/assets/s17054_ll_h15_ab.png?w=360&amp;h=270
-[CNUR].Union.Radio.Noticias.uy,[CNUR] Union Radio Noticias,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[COMCELA].Comedy.Central.uy,[COMCELA] Comedy Central,http://dtil.tmsimg.com/assets/s76326_ll_h15_ab.png?w=360&amp;h=270
-[CRON].Cronica.TV.uy,[CRON] Cronica TV,http://dtil.tmsimg.com/assets/s16258_ll_h15_ab.png?w=360&amp;h=270
-[CRU].Canal.Rural.uy,[CRU] Canal Rural,http://dtil.tmsimg.com/assets/s38704_ll_h15_ab.png?w=360&amp;h=270
-[CTIEMPO].El.Tiempo.Televisión.uy,[CTIEMPO] El Tiempo Televisión,http://dtil.tmsimg.com/assets/s79980_ll_h15_aa.png?w=360&amp;h=270
-[CXB10].CANAL.10.uy,[CXB10] CANAL 10,http://dtil.tmsimg.com/assets/s82021_ll_h15_aa.png?w=360&amp;h=270
-[DEP1300].Deportiva.1300.uy,[DEP1300] Deportiva 1300,http://dtil.tmsimg.com/assets/s75773_ll_h15_aa.png?w=360&amp;h=270
-[DEPEL].De.Película.uy,[DEPEL] De Película,http://dtil.tmsimg.com/assets/s16288_ll_h15_ac.png?w=360&amp;h=270
-[DHEALM].Discovery.Home.&amp;.Health.uy,[DHEALM] Discovery Home &amp; Health,http://dtil.tmsimg.com/assets/s24424_ll_h15_ae.png?w=360&amp;h=270
-[DISCCH].Discovery.Channel.uy,[DISCCH] Discovery Channel,http://dtil.tmsimg.com/assets/s15798_ll_h15_ae.png?w=360&amp;h=270
-[DISNJMX].Disney.Junior.uy,[DISNJMX] Disney Junior,http://dtil.tmsimg.com/assets/s60506_ll_h15_ab.png?w=360&amp;h=270
-[DISNLS].Disney.Channel.uy,[DISNLS] Disney Channel,http://dtil.tmsimg.com/assets/s41223_ll_h15_aa.png?w=360&amp;h=270
-[DKNLAEH].Discovery.Kids.uy,[DKNLAEH] Discovery Kids,http://dtil.tmsimg.com/assets/s90849_ll_h15_aa.png?w=360&amp;h=270
-[DKNLM].Discovery.Kids.uy,[DKNLM] Discovery Kids,http://dtil.tmsimg.com/assets/s16680_ll_h15_ab.png?w=360&amp;h=270
-[DLADANC].AUDIO.DLA.DANCE.uy,[DLADANC] AUDIO DLA DANCE,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[DLAHOTH].AUDIO.DLA.HOT.HITS.uy,[DLAHOTH] AUDIO DLA HOT HITS,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[DLALOVE].AUDIO.DLA.LOVE.MUSIC.uy,[DLALOVE] AUDIO DLA LOVE MUSIC,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[DLAMEX].AUDIO.DLA.REGIONAL.MEXICAN.uy,[DLAMEX] AUDIO DLA REGIONAL MEXICAN,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[DLASALS].AUDIO.DLA.SALSA.uy,[DLASALS] AUDIO DLA SALSA,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[DSTRESP].Daystar.Español.uy,[DSTRESP] Daystar Español,http://dtil.tmsimg.com/assets/s132423_ll_h15_aa.png?w=360&amp;h=270
-[DT2SPT].DirecTV2.Sports.uy,[DT2SPT] DirecTV2 Sports,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[DTHLIHD].Discovery.Theater.HD.uy,[DTHLIHD] Discovery Theater HD,http://dtil.tmsimg.com/assets/s65940_ll_h15_ab.png?w=360&amp;h=270
-[DTURBOL].Discovery.Turbo.uy,[DTURBOL] Discovery Turbo,http://dtil.tmsimg.com/assets/s46608_ll_h15_aa.png?w=360&amp;h=270
-[DTVGEN].DirecTV.Generic.uy,[DTVGEN] DirecTV Generic,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[DWEUR].DW.uy,[DWEUR] DW,http://dtil.tmsimg.com/assets/s79318_ll_h15_ab.png?w=360&amp;h=270
-[DWLA].DW.en.español.uy,[DWLA] DW en español,http://dtil.tmsimg.com/assets/s64230_ll_h15_ag.png?w=360&amp;h=270
-[DWRLDHD].Discovery.World.uy,[DWRLDHD] Discovery World,http://dtil.tmsimg.com/assets/s66488_ll_h15_aa.png?w=360&amp;h=270
-[ENCU].Encuentro.uy,[ENCU] Encuentro,http://dtil.tmsimg.com/assets/s75767_ll_h15_ab.png?w=360&amp;h=270
-[ENLACE].ENLACE.TV.uy,[ENLACE] ENLACE TV,http://dtil.tmsimg.com/assets/s20286_ll_h15_ab.png?w=360&amp;h=270
-[EPN2HAA].ESPN2.Argentina.uy,[EPN2HAA] ESPN2 Argentina,http://dtil.tmsimg.com/assets/s17725_ll_h15_ac.png?w=360&amp;h=270
-[ESHUSTL].Hustler.TV.uy,[ESHUSTL] Hustler TV,http://dtil.tmsimg.com/assets/s102775_ll_h15_ab.png?w=360&amp;h=270
-[ESP2LS].ESPN.2.uy,[ESP2LS] ESPN 2,http://dtil.tmsimg.com/assets/s88735_ll_h15_ac.png?w=360&amp;h=270
-[ESP2ME].ESPN.2.uy,[ESP2ME] ESPN 2,http://dtil.tmsimg.com/assets/s88735_ll_h15_ac.png?w=360&amp;h=270
-[ESPN3].ESPN3.uy,[ESPN3] ESPN3,http://dtil.tmsimg.com/assets/s73833_ll_h15_aa.png?w=360&amp;h=270
-[ESPN5SD].ESPN.5.uy,[ESPN5SD] ESPN 5,http://dtil.tmsimg.com/assets/s90856_ll_h15_ac.png?w=360&amp;h=270
-[ESPN5SH].ESPN.5.uy,[ESPN5SH] ESPN 5,http://dtil.tmsimg.com/assets/s122027_ll_h15_ab.png?w=360&amp;h=270
-[ESPN6SD].ESPN.6.uy,[ESPN6SD] ESPN 6,http://dtil.tmsimg.com/assets/s124752_ll_h15_ab.png?w=360&amp;h=270
-[ESPN7SS].ESPN.7.uy,[ESPN7SS] ESPN 7,http://dtil.tmsimg.com/assets/s73935_ll_h15_ac.png?w=360&amp;h=270
-[ETVLN].E!.Entertainment.TV.uy,[ETVLN] E! Entertainment TV,http://dtil.tmsimg.com/assets/s30259_ll_h15_aa.png?w=360&amp;h=270
-[EUROPA].Europa.Europa.uy,[EUROPA] Europa Europa,http://dtil.tmsimg.com/assets/s27741_ll_h15_aa.png?w=360&amp;h=270
-[EWTNL].EWTN.Latin.America.uy,[EWTNL] EWTN Latin America,http://dtil.tmsimg.com/assets/s16350_ll_h9_ab.png?w=360&amp;h=270
-[EXITO70].Audio.DLA.Éxitos.de.los.70.uy,[EXITO70] Audio DLA Éxitos de los 70,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[EXITO80].Audio.DLA.Éxitos.de.los.80.uy,[EXITO80] Audio DLA Éxitos de los 80,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[EXITO90].Audio.DLA.Éxitos.de.los.90.uy,[EXITO90] Audio DLA Éxitos de los 90,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[FABL].Film.&amp;.Arts.uy,[FABL] Film &amp; Arts,http://dtil.tmsimg.com/assets/s87687_ll_h15_aa.png?w=360&amp;h=270
-[FIGHTNO].Fight.Sports.uy,[FIGHTNO] Fight Sports,http://dtil.tmsimg.com/assets/s100285_ll_h9_aa.png?w=360&amp;h=270
-[FOODLA].Food.Network.uy,[FOODLA] Food Network,http://dtil.tmsimg.com/assets/s91919_ll_h15_aa.png?w=360&amp;h=270
-[FXL].FX.uy,[FXL] FX,http://dtil.tmsimg.com/assets/s46442_ll_h15_aa.png?w=360&amp;h=270
-[GLDENEH].Golden.uy,[GLDENEH] Golden,http://dtil.tmsimg.com/assets/s50709_ll_h15_aa.png?w=360&amp;h=270
-[GOLDEDG].Golden.Edge.uy,[GOLDEDG] Golden Edge,http://dtil.tmsimg.com/assets/s16423_ll_h15_ac.png?w=360&amp;h=270
-[GOLFLA].The.Golf.Channel.Latinoamerica.uy,[GOLFLA] The Golf Channel Latinoamerica,http://dtil.tmsimg.com/assets/s61033_ll_h15_ab.png?w=360&amp;h=270
-[GOLF].Golf.Channel.uy,[GOLF] Golf Channel,http://dtil.tmsimg.com/assets/GNLZZGG002RFK1J.png?w=360&amp;h=270
-[GOLTVL].GolTV.Latin.America.uy,[GOLTVL] GolTV Latin America,http://dtil.tmsimg.com/assets/s54541_ll_h15_aa.png?w=360&amp;h=270
-[GOURMETN].El.Gourmet.uy,[GOURMETN] El Gourmet,http://dtil.tmsimg.com/assets/s25553_ll_h15_ad.png?w=360&amp;h=270
-[H2LAME].History.2.uy,[H2LAME] History 2,http://dtil.tmsimg.com/assets/s80374_ll_h15_ae.png?w=360&amp;h=270
-[HBO2EHD].HBO.2.uy,[HBO2EHD] HBO 2,http://dtil.tmsimg.com/assets/s68140_ll_h15_ad.png?w=360&amp;h=270
-[HBO2ENG].HBO.2.uy,[HBO2ENG] HBO 2,http://dtil.tmsimg.com/assets/s68140_ll_h15_ad.png?w=360&amp;h=270
-[HBO2LA].HBO.2.uy,[HBO2LA] HBO 2,http://dtil.tmsimg.com/assets/s68140_ll_h15_ad.png?w=360&amp;h=270
-[HBOFAME].HBO.Family.uy,[HBOFAME] HBO Family,http://dtil.tmsimg.com/assets/s34879_ll_h15_ae.png?w=360&amp;h=270
-[HBOLAT].HBO.Latino.uy,[HBOLAT] HBO Latino,http://dtil.tmsimg.com/assets/s24553_ll_h9_ab.png?w=360&amp;h=270
-[HBOL].HBO.uy,[HBOL] HBO,http://dtil.tmsimg.com/assets/s12288_ll_h15_ab.png?w=360&amp;h=270
-[HBOSLA].HBO.Signature.uy,[HBOSLA] HBO Signature,http://dtil.tmsimg.com/assets/s80120_ll_h15_ac.png?w=360&amp;h=270
-[HBOXMXE].HBO.Xtreme.uy,[HBOXMXE] HBO Xtreme,http://dtil.tmsimg.com/assets/s80211_ll_h15_ab.png?w=360&amp;h=270
-[HCLI].History.uy,[HCLI] History,http://dtil.tmsimg.com/assets/s40137_ll_h15_ac.png?w=360&amp;h=270
-[HGTVLAS].HGTV.uy,[HGTVLAS] HGTV,http://dtil.tmsimg.com/assets/s111055_ll_h15_aa.png?w=360&amp;h=270
-[HOLALA].¡HOLA!.TV.uy,[HOLALA] ¡HOLA! TV,http://dtil.tmsimg.com/assets/s82970_ll_h15_aa.png?w=360&amp;h=270
-[IDA].ID.uy,[IDA] ID,http://dtil.tmsimg.com/assets/s25743_ll_h15_ac.png?w=360&amp;h=270
-[IDLE].ID.uy,[IDLE] ID,http://dtil.tmsimg.com/assets/s25743_ll_h15_ac.png?w=360&amp;h=270
-[IDM].ID.uy,[IDM] ID,http://dtil.tmsimg.com/assets/s25743_ll_h15_ac.png?w=360&amp;h=270
-[IVCVENE].IVC.uy,[IVCVENE] IVC,http://dtil.tmsimg.com/assets/s97002_ll_h15_aa.png?w=360&amp;h=270
-[IVNETHD].IVC.Net.HD.uy,[IVNETHD] IVC Net HD,http://dtil.tmsimg.com/assets/s97002_ll_h15_aa.png?w=360&amp;h=270
-[JAZZ].DMX:.Jazz.uy,[JAZZ] DMX: Jazz,http://dtil.tmsimg.com/assets/s50415_ll_h9_aa.png?w=360&amp;h=270
-[JZZVCL].DMX:.Jazz.Vocal.Blends.uy,[JZZVCL] DMX: Jazz Vocal Blends,http://dtil.tmsimg.com/assets/s19799_ll_h9_aa.png?w=360&amp;h=270
-[KZOAR].KZO.uy,[KZOAR] KZO,http://dtil.tmsimg.com/assets/s151525_ll_h15_aa.png?w=360&amp;h=270
-[LIFELC].Lifetime.uy,[LIFELC] Lifetime,http://dtil.tmsimg.com/assets/s89197_ll_h15_ab.png?w=360&amp;h=270
-[MASCHIC].Mas.Chic.uy,[MASCHIC] Mas Chic,http://dtil.tmsimg.com/assets/GNLZZGG002GM3XT.png?w=360&amp;h=270
-[MIX750].DMX.Mix.750.uy,[MIX750] DMX Mix 750,http://dtil.tmsimg.com/assets/s50415_ll_h9_aa.png?w=360&amp;h=270
-[MONTTV].Canal.4.uy,[MONTTV] Canal 4,http://dtil.tmsimg.com/assets/s75990_ll_h15_ac.png?w=360&amp;h=270
-[MTOPHD].Music.Top.uy,[MTOPHD] Music Top,http://dtil.tmsimg.com/assets/s109487_ll_h15_aa.png?w=360&amp;h=270
-[MTVL].MTV.uy,[MTVL] MTV,http://dtil.tmsimg.com/assets/s12712_ll_h15_ab.png?w=360&amp;h=270
-[MUNMEX].HBO.Mundi.uy,[MUNMEX] HBO Mundi,http://dtil.tmsimg.com/assets/s70081_ll_h15_ab.png?w=360&amp;h=270
-[MUSICAM].AUDIO.DLA.MÚSICA.DE.LAS.AMÉRI.uy,[MUSICAM] AUDIO DLA MÚSICA DE LAS AMÉRI,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[MUSTROP].AUDIO.DLA.MÚSICA.TROPICAL.uy,[MUSTROP] AUDIO DLA MÚSICA TROPICAL,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[NACPSD].LN+.uy,[NACPSD] LN+,http://dtil.tmsimg.com/assets/s101238_ll_h15_aa.png?w=360&amp;h=270
-[NEWAGES].AUDIO.DLA.NEW.AGE.uy,[NEWAGES] AUDIO DLA NEW AGE,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[NEWSMIX].DIRECTV.NEWS.MIX.uy,[NEWSMIX] DIRECTV NEWS MIX,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[NGCARG].National.Geographic.uy,[NGCARG] National Geographic,http://dtil.tmsimg.com/assets/s25068_ll_h15_ab.png?w=360&amp;h=270
-[NGCLA].National.Geographic.uy,[NGCLA] National Geographic,http://dtil.tmsimg.com/assets/s25068_ll_h15_ab.png?w=360&amp;h=270
-[NHKL].NHK.TV.World.Premium.uy,[NHKL] NHK TV World Premium,http://dtil.tmsimg.com/assets/s19733_ll_h9_ab.png?w=360&amp;h=270
-[NICKJLM].Nick.Jr..uy,[NICKJLM] Nick Jr.,http://dtil.tmsimg.com/assets/s60295_ll_h15_aa.png?w=360&amp;h=270
-[NICKJMH].Nick.Jr..uy,[NICKJMH] Nick Jr.,http://dtil.tmsimg.com/assets/s60295_ll_h15_aa.png?w=360&amp;h=270
-[NIKL].Nick.uy,[NIKL] Nick,http://dtil.tmsimg.com/assets/s16707_ll_h15_ac.png?w=360&amp;h=270
-[NTN24].NTN24.uy,[NTN24] NTN24,http://dtil.tmsimg.com/assets/s61988_ll_h15_ac.png?w=360&amp;h=270
-[NUEVOPE].NUEVO.TIEMPO.uy,[NUEVOPE] NUEVO TIEMPO,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[ONDTHS].OnDIRECTV.HD.(South).uy,[ONDTHS] OnDIRECTV HD (South),http://dtil.tmsimg.com/assets/s107423_ll_h15_aa.png?w=360&amp;h=270
-[OPERADL].AUDIO.DLA.OPERA.uy,[OPERADL] AUDIO DLA OPERA,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[ORBE21].Canal.Orbe.21.uy,[ORBE21] Canal Orbe 21,http://dtil.tmsimg.com/assets/s94955_ll_h15_aa.png?w=360&amp;h=270
-[ORQUEST].AUDIO.DLA.GRANDES.ORQUESTAS.uy,[ORQUEST] AUDIO DLA GRANDES ORQUESTAS,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[PARAMNT].Paramount.Network.uy,[PARAMNT] Paramount Network,http://dtil.tmsimg.com/assets/s106215_ll_h15_aa.png?w=360&amp;h=270
-[PASNLA].Pasiones.TV.Latin.America.uy,[PASNLA] Pasiones TV Latin America,http://dtil.tmsimg.com/assets/s71621_ll_h15_aa.png?w=360&amp;h=270
-[PLAYL].Playboy.TV.Latin.America.uy,[PLAYL] Playboy TV Latin America,http://dtil.tmsimg.com/assets/s16788_ll_h15_aa.png?w=360&amp;h=270
-[POPLA].HBO.Pop.uy,[POPLA] HBO Pop,http://dtil.tmsimg.com/assets/s68134_ll_h15_ab.png?w=360&amp;h=270
-[POPLEH].HBO.Pop.uy,[POPLEH] HBO Pop,http://dtil.tmsimg.com/assets/s68134_ll_h15_ab.png?w=360&amp;h=270
-[POPMX].HBO.POP.uy,[POPMX] HBO POP,http://dtil.tmsimg.com/assets/s68134_ll_h15_ab.png?w=360&amp;h=270
-[PXSP].PX.Sports.uy,[PXSP] PX Sports,http://dtil.tmsimg.com/assets/s72625_ll_h15_ab.png?w=360&amp;h=270
-[QMMIHD].Quiero.Mi.Musica.en.Mi.Idioma.HD.uy,[QMMIHD] Quiero Mi Musica en Mi Idioma HD,http://dtil.tmsimg.com/assets/s75978_ll_h15_ac.png?w=360&amp;h=270
-[RAIIS].Rai.Italia.uy,[RAIIS] Rai Italia,http://dtil.tmsimg.com/assets/s75785_ll_h15_aa.png?w=360&amp;h=270
-[RCARA].Radio.Caracol.uy,[RCARA] Radio Caracol,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[RCKPESA].AUDIO.DLA.ROCK.PESADO.uy,[RCKPESA] AUDIO DLA ROCK PESADO,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[RDISCO].DMX:.Riviera.Discotheque.uy,[RDISCO] DMX: Riviera Discotheque,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[REDEGL].Globo.uy,[REDEGL] Globo,http://dtil.tmsimg.com/assets/s42206_ll_h15_cc.png?w=360&amp;h=270
-[REGTON].Audio.DLA.Reggaeton.uy,[REGTON] Audio DLA Reggaeton,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[RFIRAD].RFI.uy,[RFIRAD] RFI,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[RGTI2].Rede.Globo.INTL.2.uy,[RGTI2] Rede Globo INTL 2,http://dtil.tmsimg.com/assets/s50798_ll_h15_cc.png?w=360&amp;h=270
-[ROCKCLS].AUDIO.DLA.ROCK.CLÁSICO.uy,[ROCKCLS] AUDIO DLA ROCK CLÁSICO,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[RTPI].RTPi.RadioTV.Portuguesa.Int’l.uy,[RTPI] RTPi RadioTV Portuguesa Int’l,http://dtil.tmsimg.com/assets/GNLZZGG0031EHF2.png?w=360&amp;h=270
-[RURAL].Canal.Rural.uy,[RURAL] Canal Rural,http://dtil.tmsimg.com/assets/s20402_ll_h15_aa.png?w=360&amp;h=270
-[SCNN].SPAN.CNN.uy,[SCNN] SPAN CNN,http://dtil.tmsimg.com/assets/s10142_ll_h15_aa.png?w=360&amp;h=270
-[SETARGE].Canal.Sony.uy,[SETARGE] Canal Sony,http://dtil.tmsimg.com/assets/s58390_ll_h15_aa.png?w=360&amp;h=270
-[SFTHITS].DMX:.Soft.Hits.uy,[SFTHITS] DMX: Soft Hits,http://dtil.tmsimg.com/assets/s50415_ll_h9_aa.png?w=360&amp;h=270
-[SINFON].AUDIO.DLA.SINFONICA.uy,[SINFON] AUDIO DLA SINFONICA,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[SINGERS].AUDIO.DLA.GREAT.STANDARDS.uy,[SINGERS] AUDIO DLA GREAT STANDARDS,http://dtil.tmsimg.com/assets/s38800_ll_h15_aa.png?w=360&amp;h=270
-[SONYHD].Sony.Movie.Channel.HD.uy,[SONYHD] Sony Movie Channel HD,http://dtil.tmsimg.com/assets/s69130_ll_h15_ab.png?w=360&amp;h=270
-[SPACES].Space.uy,[SPACES] Space,http://dtil.tmsimg.com/assets/s16499_ll_h15_aa.png?w=360&amp;h=270
-[SPACMHD].Space.uy,[SPACMHD] Space,http://dtil.tmsimg.com/assets/s68021_ll_h15_aa.png?w=360&amp;h=270
-[SPOARHD].DSports.Argentina.HD.uy,[SPOARHD] DSports Argentina HD,http://dtil.tmsimg.com/assets/s109752_ll_h15_ab.png?w=360&amp;h=270
-[SPOPLH].DSports.+.HD.uy,[SPOPLH] DSports + HD,http://dtil.tmsimg.com/assets/s107455_ll_h15_ad.png?w=360&amp;h=270
-[STARG].Star.Channel.uy,[STARG] Star Channel,http://dtil.tmsimg.com/assets/s75423_ll_h15_ac.png?w=360&amp;h=270
-[STULM].Studio.Universal.uy,[STULM] Studio Universal,http://dtil.tmsimg.com/assets/s29017_ll_h15_aa.png?w=360&amp;h=270
-[TEFEI].Telefe.Internacional.uy,[TEFEI] Telefe Internacional,http://dtil.tmsimg.com/assets/s100066_ll_h15_ad.png?w=360&amp;h=270
-[TELED].TELEDOCE.uy,[TELED] TELEDOCE,http://dtil.tmsimg.com/assets/s81466_ll_h15_ab.png?w=360&amp;h=270
-[TLCLASP].TLC.uy,[TLCLASP] TLC,http://dtil.tmsimg.com/assets/s73822_ll_h15_ae.png?w=360&amp;h=270
-[TLNOVEL].TLNovelas.uy,[TLNOVEL] TLNovelas,http://dtil.tmsimg.com/assets/s37232_ll_h15_ab.png?w=360&amp;h=270
-[TNTLC].TNT.uy,[TNTLC] TNT,http://dtil.tmsimg.com/assets/s71148_ll_h15_ag.png?w=360&amp;h=270
-[TNTSER].TNT.Series.uy,[TNTSER] TNT Series,http://dtil.tmsimg.com/assets/s91993_ll_h15_ab.png?w=360&amp;h=270
-[TODONOT].TODO.NOTICIAS.uy,[TODONOT] TODO NOTICIAS,http://dtil.tmsimg.com/assets/s42507_ll_h15_aa.png?w=360&amp;h=270
-[TOONARG].Cartoon.Network.uy,[TOONARG] Cartoon Network,http://dtil.tmsimg.com/assets/s59562_ll_h15_aa.png?w=360&amp;h=270
-[TVCIUD].Tv.Ciudad.uy,[TVCIUD] Tv Ciudad,http://dtil.tmsimg.com/assets/s82025_ll_h15_ab.png?w=360&amp;h=270
-[TVNI].TV.Chile.uy,[TVNI] TV Chile,http://dtil.tmsimg.com/assets/s16046_ll_h15_ab.png?w=360&amp;h=270
-[TVNUR].Televisión.Nacional.Uruguaya.uy,[TVNUR] Televisión Nacional Uruguaya,http://dtil.tmsimg.com/assets/s81976_ll_h15_ab.png?w=360&amp;h=270
-[TVN].TVN.uy,[TVN] TVN,http://dtil.tmsimg.com/assets/s16526_ll_h15_ab.png?w=360&amp;h=270
-[TYC].TyC.Sports.uy,[TYC] TyC Sports,http://dtil.tmsimg.com/assets/GNLZZGG0034VR6Y.png?w=360&amp;h=270
-[UCLPLAY].UCL.TV.Unión.Continental.Latinoamérica.uy,[UCLPLAY] UCL TV Unión Continental Latinoamérica,http://dtil.tmsimg.com/assets/s116150_ll_h15_aa.png?w=360&amp;h=270
-[UNICIMH].Universal.Cinema.uy,[UNICIMH] Universal Cinema,http://dtil.tmsimg.com/assets/s121869_ll_h15_aa.png?w=360&amp;h=270
-[UNICI].Universal.Cinema.uy,[UNICI] Universal Cinema,http://dtil.tmsimg.com/assets/s121869_ll_h15_aa.png?w=360&amp;h=270
-[UNICO].Universal.Comedy.uy,[UNICO] Universal Comedy,http://dtil.tmsimg.com/assets/s121870_ll_h15_aa.png?w=360&amp;h=270
-[UNICR].Universal.Crime.uy,[UNICR] Universal Crime,http://dtil.tmsimg.com/assets/s121868_ll_h15_aa.png?w=360&amp;h=270
-[UNIPRMH].UNIPRMH.uy,[UNIPRMH] UNIPRMH,http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
-[UNIPR].Universal.Premiere.uy,[UNIPR] Universal Premiere,http://dtil.tmsimg.com/assets/s121866_ll_h15_aa.png?w=360&amp;h=270
-[UNIRE].Universal.Reality.uy,[UNIRE] Universal Reality,http://dtil.tmsimg.com/assets/s121867_ll_h15_aa.png?w=360&amp;h=270
-[UNI].Univision.Network.uy,[UNI] Univision Network,http://dtil.tmsimg.com/assets/s11118_ll_h15_ab.png?w=360&amp;h=270
-[UNTVAR].Universal.TV.uy,[UNTVAR] Universal TV,http://dtil.tmsimg.com/assets/s53218_ll_h15_ab.png?w=360&amp;h=270
-[UNTVM].Universal.TV.uy,[UNTVM] Universal TV,http://dtil.tmsimg.com/assets/s53218_ll_h15_ab.png?w=360&amp;h=270
-[USA].USA.Network.uy,[USA] USA Network,http://dtil.tmsimg.com/assets/s11207_ll_h15_af.png?w=360&amp;h=270
-[VEPTV].Ve.Plus.uy,[VEPTV] Ve Plus,http://dtil.tmsimg.com/assets/s99240_ll_h15_aa.png?w=360&amp;h=270
-[VNUS].Venus.uy,[VNUS] Venus,http://dtil.tmsimg.com/assets/s16498_ll_h15_aa.png?w=360&amp;h=270
-[VTVMUR].VTV.PLUS.uy,[VTVMUR] VTV PLUS,http://dtil.tmsimg.com/assets/s107892_ll_h15_ac.png?w=360&amp;h=270
-[WOLEARG].Warner.Channel.uy,[WOLEARG] Warner Channel,http://dtil.tmsimg.com/assets/GNLZZGG003294GG.png?w=360&amp;h=270
-[XEW].Las.Estrellas.uy,[XEW] Las Estrellas,http://dtil.tmsimg.com/assets/s116151_ll_h15_ac.png?w=360&amp;h=270
-[ZEE].Zee.TV.HD.uy,[ZEE] Zee TV HD,http://dtil.tmsimg.com/assets/GNLZZGG0022HE0M.png?w=360&amp;h=270
-[ZOOMOSH].ZooMoo.uy,[ZOOMOSH] ZooMoo,http://dtil.tmsimg.com/assets/s89920_ll_h15_ab.png?w=360&amp;h=270
+# Fuente: https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz
+Canal.#Vamos.sv,Canal #Vamos,https://imagenes.gatotv.com/logos/canales/oscuros/m_vamos-mediano.png
+Canal.1.(Colombia).sv,Canal 1 (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/1_colombia-mediano.png
+Canal.11.de.Costa.Rica.sv,Canal 11 de Costa Rica,https://imagenes.gatotv.com/logos/canales/oscuros/11_de_costa_rica-mediano.png
+Canal.11.de.Guatemala.sv,Canal 11 de Guatemala,https://imagenes.gatotv.com/logos/canales/oscuros/11_de_guatemala-mediano.png
+Canal.11.de.México.sv,Canal 11 de México,https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico-mediano.png
+Canal.12.de.El.Salvador.sv,Canal 12 de El Salvador,https://imagenes.gatotv.com/logos/canales/oscuros/12_el_salvador-mediano.png
+Canal.13.de.Argentina.(El.Trece).sv,Canal 13 de Argentina (El Trece),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_argentina-mediano.png
+Canal.13.de.Chile.sv,Canal 13 de Chile,https://imagenes.gatotv.com/logos/canales/oscuros/13_de_chile-mediano.png
+Canal.13.de.Colombia.(Trece).sv,Canal 13 de Colombia (Trece),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_colombia-mediano.png
+Canal.13.de.Costa.Rica.sv,Canal 13 de Costa Rica,https://imagenes.gatotv.com/logos/canales/oscuros/13_de_costa_rica-mediano.png
+Canal.13.de.Guatemala.sv,Canal 13 de Guatemala,https://imagenes.gatotv.com/logos/canales/oscuros/13_de_guatemala-mediano.png
+Canal.13.de.Nicaragua.(Viva.Nicaragua).sv,Canal 13 de Nicaragua (Viva Nicaragua),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_nicaragua-mediano.png
+Canal.13.de.Panamá.(Telemetro).sv,Canal 13 de Panamá (Telemetro),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_panama-mediano.png
+Canal.13.de.Paraguay.(Trece).sv,Canal 13 de Paraguay (Trece),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_paraguay-mediano.png
+Canal.13.de.Puerto.Rico.(Teleoro).sv,Canal 13 de Puerto Rico (Teleoro),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_puerto_rico-mediano.png
+Canal.14.de.México.sv,Canal 14 de México,https://imagenes.gatotv.com/logos/canales/oscuros/14_de_mexico-mediano.png
+Canal.15.(Digital.Quince.Telemicro).(República.Dominicana).sv,Canal 15 (Digital Quince Telemicro) (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/15_republica_dominicana-mediano.png
+Canal.2.de.El.Salvador.sv,Canal 2 de El Salvador,https://imagenes.gatotv.com/logos/canales/oscuros/2_el_salvador-mediano.png
+Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).sv,Canal 2 de México (Canal Las Estrellas - XEW),https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png
+Canal.2.de.Nicaragua.(Televicentro).sv,Canal 2 de Nicaragua (Televicentro),https://imagenes.gatotv.com/logos/canales/oscuros/2_de_nicaragua-mediano.png
+Canal.2.de.Panamá.(TVN-2).sv,Canal 2 de Panamá (TVN-2),https://imagenes.gatotv.com/logos/canales/oscuros/2_de_panama-mediano.png
+Canal.2.de.República.Dominicana.(Teleantillas).sv,Canal 2 de República Dominicana (Teleantillas),https://imagenes.gatotv.com/logos/canales/oscuros/2_de_republica_dominicana-mediano.png
+Canal.21.de.El.Salvador.(Megavisión).sv,Canal 21 de El Salvador (Megavisión),https://imagenes.gatotv.com/logos/canales/oscuros/21_el_salvador-mediano.png
+Canal.22.de.México.sv,Canal 22 de México,https://imagenes.gatotv.com/logos/canales/oscuros/22_de_mexico-mediano.png
+Canal.24.Horas.(Chile).sv,Canal 24 Horas (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_chile-mediano.png
+Canal.24.Horas.(TVE).sv,Canal 24 Horas (TVE),https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_tve-mediano.png
+Canal.29.de.TeleUniverso.(República.Dominicana).sv,Canal 29 de TeleUniverso (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/29_republica_dominicana-mediano.png
+Canal.3.de.Guatemala.sv,Canal 3 de Guatemala,https://imagenes.gatotv.com/logos/canales/oscuros/3_de_guatemala-mediano.png
+Canal.37.de.República.Dominicana.(CDN).sv,Canal 37 de República Dominicana (CDN),https://imagenes.gatotv.com/logos/canales/oscuros/37_de_republica_dominicana-mediano.png
+Canal.4.de.Costa.Rica.sv,Canal 4 de Costa Rica,https://imagenes.gatotv.com/logos/canales/oscuros/4_de_costa_rica-mediano.png
+Canal.4.de.El.Salvador.sv,Canal 4 de El Salvador,https://imagenes.gatotv.com/logos/canales/oscuros/4_el_salvador-mediano.png
+Canal.4.de.Guadalajara.(México).sv,Canal 4 de Guadalajara (México),https://imagenes.gatotv.com/logos/canales/oscuros/4_de_guadalajara-mediano.png
+Canal.4.de.Monterrey.(XEFB-TDT).sv,Canal 4 de Monterrey (XEFB-TDT),https://imagenes.gatotv.com/logos/canales/oscuros/4_de_monterrey-mediano.png
+Canal.4.de.Panamá.(RPC.TV).sv,Canal 4 de Panamá (RPC TV),https://imagenes.gatotv.com/logos/canales/oscuros/4_de_panama-mediano.png
+Canal.5.El.Líder.(Honduras).sv,Canal 5 El Líder (Honduras),https://imagenes.gatotv.com/logos/canales/oscuros/5_de_honduras-mediano.png
+Canal.5.de.México.(XHGC).sv,Canal 5 de México (XHGC),https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png
+Canal.5.de.República.Dominicana.(Telemicro).sv,Canal 5 de República Dominicana (Telemicro),https://imagenes.gatotv.com/logos/canales/oscuros/5_republica_dominicana-mediano.png
+Canal.6.de.Costa.Rica.sv,Canal 6 de Costa Rica,https://imagenes.gatotv.com/logos/canales/oscuros/6_de_costa_rica-mediano.png
+Canal.6.de.El.Salvador.sv,Canal 6 de El Salvador,https://imagenes.gatotv.com/logos/canales/oscuros/6_el_salvador-mediano.png
+Canal.6.de.Puerto.Rico.(WIPR-TV).sv,Canal 6 de Puerto Rico (WIPR-TV),https://imagenes.gatotv.com/logos/canales/oscuros/6_de_puerto_rico-mediano.png
+Canal.7.de.Antena.Latina.(República.Dominicana).sv,Canal 7 de Antena Latina (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/7_republica_dominicana-mediano.png
+Canal.7.de.Costa.Rica.(Teletica).sv,Canal 7 de Costa Rica (Teletica),https://imagenes.gatotv.com/logos/canales/oscuros/7_de_costa_rica-mediano.png
+Canal.7.de.Guatemala.sv,Canal 7 de Guatemala,https://imagenes.gatotv.com/logos/canales/oscuros/7_de_guatemala-mediano.png
+Canal.7.de.Puerto.Rico.(teleisla).sv,Canal 7 de Puerto Rico (teleisla),https://imagenes.gatotv.com/logos/canales/oscuros/7_de_puerto_rico-mediano.png
+Canal.9.Noticias.(Paraguay).sv,Canal 9 Noticias (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_paraguay-mediano.png
+Canal.9.de.Color.Visión.(República.Dominicana).sv,Canal 9 de Color Visión (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/9_republica_dominicana-mediano.png
+Canal.9.de.Honduras.(Vica).sv,Canal 9 de Honduras (Vica),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras-mediano.png
+Canal.9.de.México.(XEQ-TDT).sv,Canal 9 de México (XEQ-TDT),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_mexico-mediano.png
+Canal.9.de.Panamá.(TVMax).sv,Canal 9 de Panamá (TVMax),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_panama-mediano.png
+Canal.A&amp;E.(Chile).sv,Canal A&amp;E (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica-mediano.png
+Canal.A&amp;E.(México).sv,Canal A&amp;E (México),https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica-mediano.png
+Canal.A&amp;E.(Panregional).sv,Canal A&amp;E (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica-mediano.png
+Canal.ADN.40.sv,Canal ADN 40,https://imagenes.gatotv.com/logos/canales/oscuros/adn_40-mediano.png
+Canal.AMC.(Colombia).sv,Canal AMC (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica-mediano.png
+Canal.AMC.(España).sv,Canal AMC (España),https://imagenes.gatotv.com/logos/canales/oscuros/amc_espana-mediano.png
+Canal.AMC.(México).sv,Canal AMC (México),https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica-mediano.png
+Canal.AMC.Break.sv,Canal AMC Break,https://imagenes.gatotv.com/logos/canales/oscuros/amc_break-mediano.png
+Canal.AMC.Crime.sv,Canal AMC Crime,https://imagenes.gatotv.com/logos/canales/oscuros/amc_crime-mediano.png
+Canal.ATV.sv,Canal ATV,https://imagenes.gatotv.com/logos/canales/oscuros/atv-mediano.png
+Canal.AXN.(Andes).sv,Canal AXN (Andes),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.AXN.(España).sv,Canal AXN (España),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.AXN.(México).sv,Canal AXN (México),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.AXN.(Sur).sv,Canal AXN (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.AXN.(Venezuela).sv,Canal AXN (Venezuela),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.AYM.Sports.sv,Canal AYM Sports,https://imagenes.gatotv.com/logos/canales/oscuros/aym_sports-mediano.png
+Canal.Adrenalina.Sports.Network.sv,Canal Adrenalina Sports Network,https://imagenes.gatotv.com/logos/canales/oscuros/adrenalina_sports_network-mediano.png
+Canal.Agrotendencia.TV.sv,Canal Agrotendencia TV,https://imagenes.gatotv.com/logos/canales/oscuros/agrotendencia_tv-mediano.png
+Canal.America.TV.(Argentina).sv,Canal America TV (Argentina),https://imagenes.gatotv.com/logos/canales/oscuros/america_tv_argentina-mediano.png
+Canal.América.TeVé.sv,Canal América TeVé,https://imagenes.gatotv.com/logos/canales/oscuros/america_teve-mediano.png
+Canal.América.Televisión.(Perú).sv,Canal América Televisión (Perú),https://imagenes.gatotv.com/logos/canales/oscuros/america_television_peru-mediano.png
+Canal.Animal.Planet.(México).sv,Canal Animal Planet (México),https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica-mediano.png
+Canal.Animal.Planet.(Panregional).sv,Canal Animal Planet (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica-mediano.png
+Canal.Animal.Planet.(Sur).sv,Canal Animal Planet (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica-mediano.png
+Canal.Antena.3.de.España.sv,Canal Antena 3 de España,https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png
+Canal.Antena.3.sv,Canal Antena 3,
+Canal.Antigua.(Guatemala).sv,Canal Antigua (Guatemala),https://imagenes.gatotv.com/logos/canales/oscuros/antigua-mediano.png
+Canal.Aprende.sv,Canal Aprende,https://imagenes.gatotv.com/logos/canales/oscuros/aprende_tv-mediano.png
+Canal.Atreseries.(España).sv,Canal Atreseries (España),https://imagenes.gatotv.com/logos/canales/oscuros/atreseries-mediano.png
+Canal.Atreseries.(Internacional).sv,Canal Atreseries (Internacional),https://imagenes.gatotv.com/logos/canales/oscuros/atreseries-mediano.png
+Canal.Azteca.7..(México).sv,Canal Azteca 7  (México),https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7-mediano.png
+Canal.Azteca.Guatemala.sv,Canal Azteca Guatemala,https://imagenes.gatotv.com/logos/canales/oscuros/azteca_guate-mediano.png
+Canal.Azteca.Uno.-1.Hora.sv,Canal Azteca Uno -1 Hora,https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png
+Canal.Azteca.Uno.-2.Horas.sv,Canal Azteca Uno -2 Horas,https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png
+Canal.Azteca.Uno.sv,Canal Azteca Uno,https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png
+Canal.BBC.World.News.sv,Canal BBC World News,https://imagenes.gatotv.com/logos/canales/oscuros/bbc_world_news-mediano.png
+Canal.BET.Jams.sv,Canal BET Jams,https://imagenes.gatotv.com/logos/canales/oscuros/bet_jams-mediano.png
+Canal.Baby.TV.(Latinoamérica).sv,Canal Baby TV (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/baby_latinoamerica-mediano.png
+Canal.BabyFirst.TV.sv,Canal BabyFirst TV,https://imagenes.gatotv.com/logos/canales/oscuros/babyfirst_tv-mediano.png
+Canal.Bandamax.sv,Canal Bandamax,https://imagenes.gatotv.com/logos/canales/oscuros/bandamax-mediano.png
+Canal.Barça.TV.sv,Canal Barça TV,https://imagenes.gatotv.com/logos/canales/oscuros/barca_tv-mediano.png
+Canal.Be.Mad.sv,Canal Be Mad,https://imagenes.gatotv.com/logos/canales/oscuros/be_mad-mediano.png
+Canal.BitMe.sv,Canal BitMe,https://imagenes.gatotv.com/logos/canales/oscuros/bitme-mediano.png
+Canal.Bloomberg.sv,Canal Bloomberg,https://imagenes.gatotv.com/logos/canales/oscuros/bloomberg-mediano.png
+Canal.CDN.Deportes.sv,Canal CDN Deportes,https://imagenes.gatotv.com/logos/canales/oscuros/cdn_deportes-mediano.png
+Canal.CNN.Chile.sv,Canal CNN Chile,https://imagenes.gatotv.com/logos/canales/oscuros/cnn_chile-mediano.png
+Canal.CNN.Internacional.sv,Canal CNN Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/cnn_internacional-mediano.png
+Canal.CNN.en.Español.sv,Canal CNN en Español,https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol-mediano.png
+Canal.Cablenoticias.sv,Canal Cablenoticias,https://imagenes.gatotv.com/logos/canales/oscuros/cablenoticias-mediano.png
+Canal.Calle.13.sv,Canal Calle 13,https://imagenes.gatotv.com/logos/canales/oscuros/calle_13-mediano.png
+Canal.Capital.(Colombia).sv,Canal Capital (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/capital_colombia-mediano.png
+Canal.Caracol.(Colombia).sv,Canal Caracol (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia-mediano.png
+Canal.Caracol.Internacional.sv,Canal Caracol Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia-mediano.png
+Canal.Cartoon.Network.(Atlántico.Norte).sv,Canal Cartoon Network (Atlántico Norte),https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica-mediano.png
+Canal.Cartoon.Network.(Atlántico.Sur).sv,Canal Cartoon Network (Atlántico Sur),https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica-mediano.png
+Canal.Cartoon.Network.(México).sv,Canal Cartoon Network (México),https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica-mediano.png
+Canal.Cartoon.Network.(Pacífico).sv,Canal Cartoon Network (Pacífico),https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica-mediano.png
+Canal.Cartoonito.(México).sv,Canal Cartoonito (México),https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito-mediano.png
+Canal.Cartoonito.(Panregional).sv,Canal Cartoonito (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito-mediano.png
+Canal.Cartoonito.(Sur).sv,Canal Cartoonito (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito-mediano.png
+Canal.Castilla-La.Mancha.Media.sv,Canal Castilla-La Mancha Media,https://imagenes.gatotv.com/logos/canales/oscuros/castilla_la_mancha_media-mediano.png
+Canal.Chilevisión.(CHV).sv,Canal Chilevisión (CHV),https://imagenes.gatotv.com/logos/canales/oscuros/chilevision-mediano.png
+Canal.Cine.Estelar.sv,Canal Cine Estelar,https://imagenes.gatotv.com/logos/canales/oscuros/cine_estelar-mediano.png
+Canal.Cine.Mexicano.sv,Canal Cine Mexicano,https://imagenes.gatotv.com/logos/canales/oscuros/cine_mexicano-mediano.png
+Canal.Cine.Nostalgia.sv,Canal Cine Nostalgia,https://imagenes.gatotv.com/logos/canales/oscuros/cine_nostalgia-mediano.png
+Canal.Cine.Sony.sv,Canal Cine Sony,https://imagenes.gatotv.com/logos/canales/oscuros/cine_sony-mediano.png
+Canal.CineClick.sv,Canal CineClick,https://imagenes.gatotv.com/logos/canales/oscuros/cineclick-mediano.png
+Canal.Cinecanal.(México).sv,Canal Cinecanal (México),https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal-mediano.png
+Canal.Cinecanal.(Pacífico).sv,Canal Cinecanal (Pacífico),https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal-mediano.png
+Canal.Cinecanal.(Sur).sv,Canal Cinecanal (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal-mediano.png
+Canal.Cinelatino.U.S.A..sv,Canal Cinelatino U.S.A.,https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino-mediano.png
+Canal.Cinelatino.sv,Canal Cinelatino,https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino-mediano.png
+Canal.Cinema.+.sv,Canal Cinema +,https://imagenes.gatotv.com/logos/canales/oscuros/cinema_mas-mediano.png
+Canal.Cinema.Platino.sv,Canal Cinema Platino,https://imagenes.gatotv.com/logos/canales/oscuros/cinema_platino-mediano.png
+Canal.Cinema.sv,Canal Cinema,https://imagenes.gatotv.com/logos/canales/oscuros/cinema-mediano.png
+Canal.Cinemax.(Chile).sv,Canal Cinemax (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica-mediano.png
+Canal.Cinemax.(México).sv,Canal Cinemax (México),https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica-mediano.png
+Canal.Cinemax.(Panregional).sv,Canal Cinemax (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica-mediano.png
+Canal.City.TV.sv,Canal City TV,https://imagenes.gatotv.com/logos/canales/oscuros/city_tv-mediano.png
+Canal.Clan.TVE.sv,Canal Clan TVE,https://imagenes.gatotv.com/logos/canales/oscuros/clan_tve-mediano.png
+Canal.Claro.TV.sv,Canal Claro TV,https://imagenes.gatotv.com/logos/canales/oscuros/claro_tv-mediano.png
+Canal.Clic.sv,Canal Clic,https://imagenes.gatotv.com/logos/canales/oscuros/clic-mediano.png
+Canal.Cocina.sv,Canal Cocina,https://imagenes.gatotv.com/logos/canales/oscuros/canal_cocina-mediano.png
+Canal.Comedy.Central.(Centro).sv,Canal Comedy Central (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica-mediano.png
+Canal.Comedy.Central.(España).sv,Canal Comedy Central (España),https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_espana-mediano.png
+Canal.Comedy.Central.(México).sv,Canal Comedy Central (México),https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica-mediano.png
+Canal.Concert.Channel.sv,Canal Concert Channel,https://imagenes.gatotv.com/logos/canales/oscuros/concert_channel-mediano.png
+Canal.Congreso.(Colombia).sv,Canal Congreso (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/congreso_colombia-mediano.png
+Canal.Cosmopolitan.(España).sv,Canal Cosmopolitan (España),https://imagenes.gatotv.com/logos/canales/oscuros/cosmopolitan_espana-mediano.png
+Canal.Cuatro.de.España.sv,Canal Cuatro de España,https://imagenes.gatotv.com/logos/canales/oscuros/cuatro_de_espana-mediano.png
+Canal.DHE.sv,Canal DHE,https://imagenes.gatotv.com/logos/canales/oscuros/dhe-mediano.png
+Canal.DW.(Latinoamérica).sv,Canal DW (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle-mediano.png
+Canal.De.Película.Clásico.sv,Canal De Película Clásico,https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula_clasico-mediano.png
+Canal.De.Película.sv,Canal De Película,https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula-mediano.png
+Canal.Decasa.sv,Canal Decasa,https://imagenes.gatotv.com/logos/canales/oscuros/decasa-mediano.png
+Canal.Deutsche.Welle.sv,Canal Deutsche Welle,https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle-mediano.png
+Canal.Discovery.Channel.(Chile).sv,Canal Discovery Channel (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel-mediano.png
+Canal.Discovery.Channel.(España).sv,Canal Discovery Channel (España),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel-mediano.png
+Canal.Discovery.Channel.(México).sv,Canal Discovery Channel (México),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel-mediano.png
+Canal.Discovery.Familia.sv,Canal Discovery Familia,https://imagenes.gatotv.com/logos/canales/oscuros/discovery_familia-mediano.png
+Canal.Discovery.Home.&amp;.Health.(Colombia).sv,Canal Discovery Home &amp; Health (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica-mediano.png
+Canal.Discovery.Home.&amp;.Health.(México).sv,Canal Discovery Home &amp; Health (México),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica-mediano.png
+Canal.Discovery.Kids.(Chile).sv,Canal Discovery Kids (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids-mediano.png
+Canal.Discovery.Kids.(Latinoamérica).sv,Canal Discovery Kids (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids-mediano.png
+Canal.Discovery.Kids.(México).sv,Canal Discovery Kids (México),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids-mediano.png
+Canal.Discovery.Science.(Latinoamérica).sv,Canal Discovery Science (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_science-mediano.png
+Canal.Discovery.Theater.(Latinoamérica).sv,Canal Discovery Theater (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_theater-mediano.png
+Canal.Discovery.Turbo.(Latinoamérica).sv,Canal Discovery Turbo (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_turbo-mediano.png
+Canal.Discovery.World.Latinoamérica.sv,Canal Discovery World Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/discovery_world-mediano.png
+Canal.Discovery.en.Español.sv,Canal Discovery en Español,https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel-mediano.png
+Canal.Disney.Channel.(Centro).sv,Canal Disney Channel (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel-mediano.png
+Canal.Disney.Channel.(España).sv,Canal Disney Channel (España),https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel-mediano.png
+Canal.Disney.Channel.(México).sv,Canal Disney Channel (México),https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel-mediano.png
+Canal.Disney.Channel.(Sur).sv,Canal Disney Channel (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel-mediano.png
+Canal.Disney.Junior.(España).sv,Canal Disney Junior (España),https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior-mediano.png
+Canal.Disney.Junior.(Norte).sv,Canal Disney Junior (Norte),https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior-mediano.png
+Canal.Disney.Junior.(Sur).sv,Canal Disney Junior (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior-mediano.png
+Canal.Distrito.Comedia.sv,Canal Distrito Comedia,https://imagenes.gatotv.com/logos/canales/oscuros/distrito_comedia-mediano.png
+Canal.Divinity.sv,Canal Divinity,https://imagenes.gatotv.com/logos/canales/oscuros/divinity-mediano.png
+Canal.E!.Entertainment.Television.(Chile).sv,Canal E! Entertainment Television (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png
+Canal.E!.Entertainment.Television.(Panregional).sv,Canal E! Entertainment Television (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png
+Canal.ESNE.TV.sv,Canal ESNE TV,https://imagenes.gatotv.com/logos/canales/oscuros/esne_tv-mediano.png
+Canal.ESPN.(Chile).sv,Canal ESPN (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.(Colombia).sv,Canal ESPN (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.(México).sv,Canal ESPN (México),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.(Norte).sv,Canal ESPN (Norte),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.(Sur).sv,Canal ESPN (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.2.(Colombia).sv,Canal ESPN 2 (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.2.(Norte).sv,Canal ESPN 2 (Norte),https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.2.(Sur).sv,Canal ESPN 2 (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.2.(Venezuela).sv,Canal ESPN 2 (Venezuela),https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.2.México.sv,Canal ESPN 2 México,https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.3.(Norte).sv,Canal ESPN 3 (Norte),https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte-mediano.png
+Canal.ESPN.3.(Sur).sv,Canal ESPN 3 (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte-mediano.png
+Canal.ESPN.4.(Centroamérica.y.Caribe).sv,Canal ESPN 4 (Centroamérica y Caribe),https://imagenes.gatotv.com/logos/canales/oscuros/espn_4-mediano.png
+Canal.ESPN.4.(México).sv,Canal ESPN 4 (México),https://imagenes.gatotv.com/logos/canales/oscuros/espn_4-mediano.png
+Canal.ESPN.4.(Norte).sv,Canal ESPN 4 (Norte),https://imagenes.gatotv.com/logos/canales/oscuros/espn_4-mediano.png
+Canal.ESPN.4.(Sur).sv,Canal ESPN 4 (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/espn_4-mediano.png
+Canal.ESPN.5.(Centroamérica.y.República.Dominicana).sv,Canal ESPN 5 (Centroamérica y República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/espn_5-mediano.png
+Canal.ESPN.5.(Sudamérica).sv,Canal ESPN 5 (Sudamérica),https://imagenes.gatotv.com/logos/canales/oscuros/espn_5-mediano.png
+Canal.ESPN.6.(Centroamérica.y.República.Dominicana).sv,Canal ESPN 6 (Centroamérica y República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/espn_6-mediano.png
+Canal.ESPN.7.(Bolivia).sv,Canal ESPN 7 (Bolivia),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Chile).sv,Canal ESPN 7 (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Colombia).sv,Canal ESPN 7 (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Ecuador).sv,Canal ESPN 7 (Ecuador),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Paraguay).sv,Canal ESPN 7 (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Perú).sv,Canal ESPN 7 (Perú),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Sudamérica).sv,Canal ESPN 7 (Sudamérica),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Uruguay).sv,Canal ESPN 7 (Uruguay),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.7.(Venezuela).sv,Canal ESPN 7 (Venezuela),https://imagenes.gatotv.com/logos/canales/oscuros/espn_7-mediano.png
+Canal.ESPN.Deportes.sv,Canal ESPN Deportes,https://imagenes.gatotv.com/logos/canales/oscuros/espn_deportes-mediano.png
+Canal.ESPN.Premium.(Chile).sv,Canal ESPN Premium (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/espn_premium-mediano.png
+Canal.ETB.1.sv,Canal ETB 1,https://imagenes.gatotv.com/logos/canales/oscuros/etb_1-mediano.png
+Canal.ETB.2.sv,Canal ETB 2,https://imagenes.gatotv.com/logos/canales/oscuros/etb_2-mediano.png
+Canal.EWTN.en.Español.sv,Canal EWTN en Español,https://imagenes.gatotv.com/logos/canales/oscuros/ewtn_en_espanol-mediano.png
+Canal.Ecuador.TV.sv,Canal Ecuador TV,https://imagenes.gatotv.com/logos/canales/oscuros/ecuador_tv-mediano.png
+Canal.Ecuavisa.(Ecuador).sv,Canal Ecuavisa (Ecuador),https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa-mediano.png
+Canal.Ecuavisa.Internacional.sv,Canal Ecuavisa Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa-mediano.png
+Canal.Efekto.TV.(Efekto.Noticias).sv,Canal Efekto TV (Efekto Noticias),https://imagenes.gatotv.com/logos/canales/oscuros/efekto_tv-mediano.png
+Canal.El.Heraldo.TV.(México).sv,Canal El Heraldo TV (México),https://imagenes.gatotv.com/logos/canales/oscuros/heraldo_tv-mediano.png
+Canal.Elgourmet.sv,Canal Elgourmet,https://imagenes.gatotv.com/logos/canales/oscuros/elgourmet-mediano.png
+Canal.Energy.sv,Canal Energy,https://imagenes.gatotv.com/logos/canales/oscuros/energy-mediano.png
+Canal.Enlace.(TBN).sv,Canal Enlace (TBN),https://imagenes.gatotv.com/logos/canales/oscuros/enlace-mediano.png
+Canal.Estrella.TV.sv,Canal Estrella TV,https://imagenes.gatotv.com/logos/canales/oscuros/estrella_tv-mediano.png
+Canal.Eurochannel.sv,Canal Eurochannel,https://imagenes.gatotv.com/logos/canales/oscuros/eurochannel-mediano.png
+Canal.Euronews.sv,Canal Euronews,https://imagenes.gatotv.com/logos/canales/oscuros/euronews-mediano.png
+Canal.Europa.Europa.sv,Canal Europa Europa,https://imagenes.gatotv.com/logos/canales/oscuros/europa_europa-mediano.png
+Canal.Eurosport.1.(España).sv,Canal Eurosport 1 (España),https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_1-mediano.png
+Canal.Eurosport.2.(España).sv,Canal Eurosport 2 (España),https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_2-mediano.png
+Canal.Exa.TV.sv,Canal Exa TV,https://imagenes.gatotv.com/logos/canales/oscuros/exa_tv-mediano.png
+Canal.Excelsior.TV.sv,Canal Excelsior TV,https://imagenes.gatotv.com/logos/canales/oscuros/excelsior_tv-mediano.png
+Canal.Extra.TV.42.de.Costa.Rica.sv,Canal Extra TV 42 de Costa Rica,https://imagenes.gatotv.com/logos/canales/oscuros/extra_tv-mediano.png
+Canal.FUTV.sv,Canal FUTV,https://imagenes.gatotv.com/logos/canales/oscuros/fut_tv-mediano.png
+Canal.FX.(Centro).sv,Canal FX (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png
+Canal.FX.(Chile).sv,Canal FX (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png
+Canal.FX.(México).sv,Canal FX (México),https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png
+Canal.Film.&amp;.Arts.sv,Canal Film &amp; Arts,https://imagenes.gatotv.com/logos/canales/oscuros/film_and_arts-mediano.png
+Canal.Foro.TV.sv,Canal Foro TV,https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv-mediano.png
+Canal.Fox.Deportes.sv,Canal Fox Deportes,https://imagenes.gatotv.com/logos/canales/oscuros/fox_deportes-mediano.png
+Canal.Fox.News.sv,Canal Fox News,https://imagenes.gatotv.com/logos/canales/oscuros/fox_news-mediano.png
+Canal.Fox.Sports.(Cono.Norte).sv,Canal Fox Sports (Cono Norte),https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports-mediano.png
+Canal.Fox.Sports.(Cono.Sur).sv,Canal Fox Sports (Cono Sur),https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports-mediano.png
+Canal.Fox.Sports.2.(Cono.Norte).sv,Canal Fox Sports 2 (Cono Norte),https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports_2-mediano.png
+Canal.Fox.Sports.3.(Cono.Norte).sv,Canal Fox Sports 3 (Cono Norte),https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports_3-mediano.png
+Canal.Frecuencia.Latina.sv,Canal Frecuencia Latina,https://imagenes.gatotv.com/logos/canales/oscuros/frecuencia_latina-mediano.png
+Canal.GOL.PLAY.(España).sv,Canal GOL PLAY (España),https://imagenes.gatotv.com/logos/canales/oscuros/gol_play_espana-mediano.png
+Canal.Galicia.TV.sv,Canal Galicia TV,https://imagenes.gatotv.com/logos/canales/oscuros/galicia_tv-mediano.png
+Canal.Gamavisión.sv,Canal Gamavisión,https://imagenes.gatotv.com/logos/canales/oscuros/gamavision-mediano.png
+Canal.Gol.TV.Estados.Unidos.sv,Canal Gol TV Estados Unidos,https://imagenes.gatotv.com/logos/canales/oscuros/gol_tv_estados_unidos-mediano.png
+Canal.GolTV.Latinoamérica.sv,Canal GolTV Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/gol_tv_estados_unidos-mediano.png
+Canal.Golden.(México).sv,Canal Golden (México),https://imagenes.gatotv.com/logos/canales/oscuros/golden-mediano.png
+Canal.Golden.(Panregional).sv,Canal Golden (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/golden-mediano.png
+Canal.Golden.Edge.sv,Canal Golden Edge,https://imagenes.gatotv.com/logos/canales/oscuros/golden_edge-mediano.png
+Canal.Golden.Multiplex.sv,Canal Golden Multiplex,https://imagenes.gatotv.com/logos/canales/oscuros/golden-mediano.png
+Canal.Golden.Plus.sv,Canal Golden Plus,https://imagenes.gatotv.com/logos/canales/oscuros/golden_plus-mediano.png
+Canal.Golden.Premier.2.sv,Canal Golden Premier 2,https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier-mediano.png
+Canal.Golden.Premier.sv,Canal Golden Premier,https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier-mediano.png
+Canal.Golf.Channel.(Latinoamérica).sv,Canal Golf Channel (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/golf_channel-mediano.png
+Canal.Guatevisión.sv,Canal Guatevisión,https://imagenes.gatotv.com/logos/canales/oscuros/guatevision-mediano.png
+Canal.HBO.(Chile).sv,Canal HBO (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png
+Canal.HBO.(Latinoamérica).sv,Canal HBO (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png
+Canal.HBO.2.Latinoamérica.sv,Canal HBO 2 Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_2_latinoamerica-mediano.png
+Canal.HBO.Family.Latinoamérica.sv,Canal HBO Family Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_family-mediano.png
+Canal.HBO.Latino.Este.sv,Canal HBO Latino Este,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png
+Canal.HBO.Mundi.sv,Canal HBO Mundi,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_mundi-mediano.png
+Canal.HBO.Plus.sv,Canal HBO Plus,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus-mediano.png
+Canal.HBO.Pop.sv,Canal HBO Pop,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_pop-mediano.png
+Canal.HBO.Signature.Latinoamérica.sv,Canal HBO Signature Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_signature-mediano.png
+Canal.HBO.Xtreme.sv,Canal HBO Xtreme,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_xtreme-mediano.png
+Canal.HITN.sv,Canal HITN,https://imagenes.gatotv.com/logos/canales/oscuros/hitn-mediano.png
+Canal.HLN.sv,Canal HLN,https://imagenes.gatotv.com/logos/canales/oscuros/hln-mediano.png
+Canal.HTV.sv,Canal HTV,https://imagenes.gatotv.com/logos/canales/oscuros/htv-mediano.png
+Canal.History.(Chile).sv,Canal History (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica-mediano.png
+Canal.History.(México).sv,Canal History (México),https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica-mediano.png
+Canal.History.(Panregional).sv,Canal History (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica-mediano.png
+Canal.History.2.(México).sv,Canal History 2 (México),https://imagenes.gatotv.com/logos/canales/oscuros/history_2-mediano.png
+Canal.History.2.(Panregional).sv,Canal History 2 (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/history_2-mediano.png
+Canal.History.en.Español.sv,Canal History en Español,https://imagenes.gatotv.com/logos/canales/oscuros/history_en_espanol-mediano.png
+Canal.Hollywood.(España).sv,Canal Hollywood (España),https://imagenes.gatotv.com/logos/canales/oscuros/hollywood_espana-mediano.png
+Canal.Iberalia.TV.sv,Canal Iberalia TV,https://imagenes.gatotv.com/logos/canales/oscuros/iberalia_tv-mediano.png
+Canal.Ingenio.TV.(México).sv,Canal Ingenio TV (México),https://imagenes.gatotv.com/logos/canales/oscuros/ingenio_tv-mediano.png
+Canal.Institucional.(Colombia).sv,Canal Institucional (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/institucional_colombia-mediano.png
+Canal.Inti.Network.sv,Canal Inti Network,https://imagenes.gatotv.com/logos/canales/oscuros/inti_network-mediano.png
+Canal.Investigation.Discovery.(México).sv,Canal Investigation Discovery (México),https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica-mediano.png
+Canal.Investigation.Discovery.(Panregional).sv,Canal Investigation Discovery (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica-mediano.png
+Canal.Justicia.TV.(México).sv,Canal Justicia TV (México),https://imagenes.gatotv.com/logos/canales/oscuros/justicia_tv-mediano.png
+Canal.La.1.sv,Canal La 1,https://imagenes.gatotv.com/logos/canales/oscuros/la_1-mediano.png
+Canal.La.2.sv,Canal La 2,https://imagenes.gatotv.com/logos/canales/oscuros/la_2-mediano.png
+Canal.La.Red.(Chile).sv,Canal La Red (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/la_red_chile-mediano.png
+Canal.La.Red.TV.(Guatemala).sv,Canal La Red TV (Guatemala),https://imagenes.gatotv.com/logos/canales/oscuros/la_red_tv_guatemala-mediano.png
+Canal.La.Sexta.sv,Canal La Sexta,https://imagenes.gatotv.com/logos/canales/oscuros/la_sexta-mediano.png
+Canal.La.Tele.(Paraguay).sv,Canal La Tele (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/la_tele_paraguay-mediano.png
+Canal.Las.Estrellas.Latinoamérica.sv,Canal Las Estrellas Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png
+Canal.Lifetime.(México).sv,Canal Lifetime (México),https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica-mediano.png
+Canal.Lifetime.(Panregional).sv,Canal Lifetime (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica-mediano.png
+Canal.M+.Acción.sv,Canal M+ Acción,https://imagenes.gatotv.com/logos/canales/oscuros/accion_por_movistar_plus-mediano.png
+Canal.MC.sv,Canal MC,https://imagenes.gatotv.com/logos/canales/oscuros/mc-mediano.png
+Canal.MTV.(Centro).sv,Canal MTV (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/mtv-mediano.png
+Canal.MTV.(España).sv,Canal MTV (España),https://imagenes.gatotv.com/logos/canales/oscuros/mtv-mediano.png
+Canal.MTV.(México).sv,Canal MTV (México),https://imagenes.gatotv.com/logos/canales/oscuros/mtv-mediano.png
+Canal.MTV.(Sur).sv,Canal MTV (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/mtv-mediano.png
+Canal.MTV.00s.sv,Canal MTV 00s,https://imagenes.gatotv.com/logos/canales/oscuros/mtv_00s-mediano.png
+Canal.MTV.80s.sv,Canal MTV 80s,https://imagenes.gatotv.com/logos/canales/oscuros/mtv_80s-mediano.png
+Canal.MTV.Hits.sv,Canal MTV Hits,https://imagenes.gatotv.com/logos/canales/oscuros/mtv_hits-mediano.png
+Canal.MTV.Live.HD.sv,Canal MTV Live HD,https://imagenes.gatotv.com/logos/canales/oscuros/mtv_live_hd-mediano.png
+Canal.María.Visión.sv,Canal María Visión,https://imagenes.gatotv.com/logos/canales/oscuros/maria_vision-mediano.png
+Canal.Mega.(Chile).sv,Canal Mega (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/mega_chile-mediano.png
+Canal.Mega.(España).sv,Canal Mega (España),https://imagenes.gatotv.com/logos/canales/oscuros/mega_espana-mediano.png
+Canal.Meganoticias.MX.sv,Canal Meganoticias MX,https://imagenes.gatotv.com/logos/canales/oscuros/meganoticias_mx-mediano.png
+Canal.Mexiquense.TV.sv,Canal Mexiquense TV,https://imagenes.gatotv.com/logos/canales/oscuros/mexiquense_tv-mediano.png
+Canal.Milenio.TV.sv,Canal Milenio TV,https://imagenes.gatotv.com/logos/canales/oscuros/milenio_tv-mediano.png
+Canal.Movistar.Comedia.sv,Canal Movistar Comedia,https://imagenes.gatotv.com/logos/canales/oscuros/m_comedia-mediano.png
+Canal.Movistar.LaLiga.sv,Canal Movistar LaLiga,https://imagenes.gatotv.com/logos/canales/oscuros/m_laliga-mediano.png
+Canal.Multimedios.(Costa.Rica).sv,Canal Multimedios (Costa Rica),https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_costa_rica-mediano.png
+Canal.Multimedios.Plus.sv,Canal Multimedios Plus,https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_plus-mediano.png
+Canal.Más.Chic.Latinoamérica.sv,Canal Más Chic Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/mas_chic-mediano.png
+Canal.NFL.Network.sv,Canal NFL Network,https://imagenes.gatotv.com/logos/canales/oscuros/nfl_network-mediano.png
+Canal.NHK.World.sv,Canal NHK World,https://imagenes.gatotv.com/logos/canales/oscuros/nhk_world-mediano.png
+Canal.NTN24.(Nuestra.Tele.Noticias.24.Horas).sv,Canal NTN24 (Nuestra Tele Noticias 24 Horas),https://imagenes.gatotv.com/logos/canales/oscuros/ntn24-mediano.png
+Canal.National.Geographic.(Centro).sv,Canal National Geographic (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica-mediano.png
+Canal.National.Geographic.(España).sv,Canal National Geographic (España),https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica-mediano.png
+Canal.National.Geographic.(México).sv,Canal National Geographic (México),https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica-mediano.png
+Canal.Neox.sv,Canal Neox,https://imagenes.gatotv.com/logos/canales/oscuros/neox-mediano.png
+Canal.Nick.Jr..(España).sv,Canal Nick Jr. (España),https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr-mediano.png
+Canal.Nick.Jr..(Latinoamérica).sv,Canal Nick Jr. (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr-mediano.png
+Canal.NickMusic.sv,Canal NickMusic,https://imagenes.gatotv.com/logos/canales/oscuros/nick_music-mediano.png
+Canal.Nickelodeon.(Centro).sv,Canal Nickelodeon (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon-mediano.png
+Canal.Nickelodeon.(España).sv,Canal Nickelodeon (España),https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon-mediano.png
+Canal.Nickelodeon.(México).sv,Canal Nickelodeon (México),https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon-mediano.png
+Canal.Noticias.PY.(Paraguay).sv,Canal Noticias PY (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/noticias_py-mediano.png
+Canal.Nova.sv,Canal Nova,https://imagenes.gatotv.com/logos/canales/oscuros/nova-mediano.png
+Canal.Odisea.sv,Canal Odisea,https://imagenes.gatotv.com/logos/canales/oscuros/odisea-mediano.png
+Canal.PX.Sports.sv,Canal PX Sports,https://imagenes.gatotv.com/logos/canales/oscuros/px_sports-mediano.png
+Canal.Pakapaka.sv,Canal Pakapaka,https://imagenes.gatotv.com/logos/canales/oscuros/paka_paka-mediano.png
+Canal.Panamericana.Televisión.sv,Canal Panamericana Televisión,https://imagenes.gatotv.com/logos/canales/oscuros/panamerikan_television-mediano.png
+Canal.Paraguay.TV.sv,Canal Paraguay TV,https://imagenes.gatotv.com/logos/canales/oscuros/paraguay_tv-mediano.png
+Canal.Paramount.Channel.(México).sv,Canal Paramount Channel (México),https://imagenes.gatotv.com/logos/canales/oscuros/paramount_channel-mediano.png
+Canal.Paramount.Channel.Latinoamérica.sv,Canal Paramount Channel Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/paramount_channel-mediano.png
+Canal.Paravisión.sv,Canal Paravisión,https://imagenes.gatotv.com/logos/canales/oscuros/paravision-mediano.png
+Canal.Pasiones.(Estados.Unidos).sv,Canal Pasiones (Estados Unidos),https://imagenes.gatotv.com/logos/canales/oscuros/pasiones-mediano.png
+Canal.Pasiones.(Latinoamérica).sv,Canal Pasiones (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/pasiones-mediano.png
+Canal.Perú.Mágico.sv,Canal Perú Mágico,https://imagenes.gatotv.com/logos/canales/oscuros/peru_magico-mediano.png
+Canal.Punto.2.Puerto.Rico.sv,Canal Punto 2 Puerto Rico,https://imagenes.gatotv.com/logos/canales/oscuros/punto_2_puerto_rico-mediano.png
+Canal.Pánico.sv,Canal Pánico,https://imagenes.gatotv.com/logos/canales/oscuros/panico-mediano.png
+Canal.RAI.International.sv,Canal RAI International,https://imagenes.gatotv.com/logos/canales/oscuros/rai_italia_international-mediano.png
+Canal.RCN.(Colombia).sv,Canal RCN (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele-mediano.png
+Canal.RCN.Novelas.sv,Canal RCN Novelas,https://imagenes.gatotv.com/logos/canales/oscuros/rcn_novelas-mediano.png
+Canal.RCN.Nuestra.Tele.(Internacional).sv,Canal RCN Nuestra Tele (Internacional),https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele-mediano.png
+Canal.RTS.sv,Canal RTS,https://imagenes.gatotv.com/logos/canales/oscuros/rts-mediano.png
+Canal.Real.Madrid.TV.sv,Canal Real Madrid TV,https://imagenes.gatotv.com/logos/canales/oscuros/real_madrid_tv-mediano.png
+Canal.Región+.sv,Canal Región+,https://imagenes.gatotv.com/logos/canales/oscuros/region_mas-mediano.png
+Canal.SNT.(Paraguay).sv,Canal SNT (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/snt_paraguay-mediano.png
+Canal.Semillitas.sv,Canal Semillitas,https://imagenes.gatotv.com/logos/canales/oscuros/semillitas-mediano.png
+Canal.Señal.Colombia.sv,Canal Señal Colombia,https://imagenes.gatotv.com/logos/canales/oscuros/senal_colombia-mediano.png
+Canal.Sky.One.(México).sv,Canal Sky One (México),https://imagenes.gatotv.com/logos/canales/oscuros/sky_one_mexico-mediano.png
+Canal.Sky.Sports.1.(México).sv,Canal Sky Sports 1 (México),https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_1_mexico-mediano.png
+Canal.Sky.Sports.16.sv,Canal Sky Sports 16,https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_16-mediano.png
+Canal.Sky.Sports.24.sv,Canal Sky Sports 24,https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_24-mediano.png
+Canal.Sony.(Chile).sv,Canal Sony (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel-mediano.png
+Canal.Sony.(México).sv,Canal Sony (México),https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel-mediano.png
+Canal.Sony.Centro.sv,Canal Sony Centro,https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel-mediano.png
+Canal.Sorpresa.sv,Canal Sorpresa,https://imagenes.gatotv.com/logos/canales/oscuros/sorpresa-mediano.png
+Canal.Space.(Chile).sv,Canal Space (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png
+Canal.Space.(México).sv,Canal Space (México),https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png
+Canal.Space.(Panregional).sv,Canal Space (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png
+Canal.Space.(Sur).sv,Canal Space (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png
+Canal.Star.Channel.(Argentina).sv,Canal Star Channel (Argentina),https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png
+Canal.Star.Channel.(Centro).sv,Canal Star Channel (Centro),https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png
+Canal.Star.Channel.(México).sv,Canal Star Channel (México),https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png
+Canal.Star.TVE.sv,Canal Star TVE,https://imagenes.gatotv.com/logos/canales/oscuros/star_tve_hd-mediano.png
+Canal.Starz.Encore.Español.sv,Canal Starz Encore Español,https://imagenes.gatotv.com/logos/canales/oscuros/starz_encore_espanol-mediano.png
+Canal.Studio.Universal.(México).sv,Canal Studio Universal (México),https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal-mediano.png
+Canal.Studio.Universal.(Panregional).sv,Canal Studio Universal (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal-mediano.png
+Canal.Sun.Channel.sv,Canal Sun Channel,https://imagenes.gatotv.com/logos/canales/oscuros/sun_channel-mediano.png
+Canal.Sundance.TV.(España).sv,Canal Sundance TV (España),https://imagenes.gatotv.com/logos/canales/oscuros/sundance_tv_espana-mediano.png
+Canal.Sur.Andalucía.sv,Canal Sur Andalucía,https://imagenes.gatotv.com/logos/canales/oscuros/sur_andalucia-mediano.png
+Canal.Sur.TV.Itapúa.(Paraguay).sv,Canal Sur TV Itapúa (Paraguay),https://imagenes.gatotv.com/logos/canales/oscuros/sur_tv_itapua_paraguay-mediano.png
+Canal.Sur.sv,Canal Sur,https://imagenes.gatotv.com/logos/canales/oscuros/sur-mediano.png
+Canal.Syfy.(España).sv,Canal Syfy (España),https://imagenes.gatotv.com/logos/canales/oscuros/syfy-mediano.png
+Canal.TC.Televisión.sv,Canal TC Televisión,https://imagenes.gatotv.com/logos/canales/oscuros/tc_television-mediano.png
+Canal.TCM.(España).sv,Canal TCM (España),https://imagenes.gatotv.com/logos/canales/oscuros/tcm_espana-mediano.png
+Canal.TCM.(Panregional).sv,Canal TCM (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/tcm-mediano.png
+Canal.TLC.(México).sv,Canal TLC (México),https://imagenes.gatotv.com/logos/canales/oscuros/tlc-mediano.png
+Canal.TLC.(Panregional).sv,Canal TLC (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/tlc-mediano.png
+Canal.TLNovelas.(Latinoamérica).sv,Canal TLNovelas (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png
+Canal.TLNovelas.(México).sv,Canal TLNovelas (México),https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png
+Canal.TN23.sv,Canal TN23,https://imagenes.gatotv.com/logos/canales/oscuros/tn_23-mediano.png
+Canal.TNT.(Centroamérica.y.Caribe).sv,Canal TNT (Centroamérica y Caribe),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica-mediano.png
+Canal.TNT.(México).sv,Canal TNT (México),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica-mediano.png
+Canal.TNT.(Pacífico).sv,Canal TNT (Pacífico),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica-mediano.png
+Canal.TNT.(Sur).sv,Canal TNT (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica-mediano.png
+Canal.TNT.Novelas.(Guatemala).sv,Canal TNT Novelas (Guatemala),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png
+Canal.TNT.Novelas.(Latinoamérica).sv,Canal TNT Novelas (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png
+Canal.TNT.Series.sv,Canal TNT Series,https://imagenes.gatotv.com/logos/canales/oscuros/tnt_series-mediano.png
+Canal.TUDN.(Centroamérica).sv,Canal TUDN (Centroamérica),https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png
+Canal.TUDN.(Estados.Unidos).sv,Canal TUDN (Estados Unidos),https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png
+Canal.TUDN.(México).sv,Canal TUDN (México),https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png
+Canal.TV.Agro.Centroamérica.sv,Canal TV Agro Centroamérica,https://imagenes.gatotv.com/logos/canales/oscuros/tv_agro_centroamerica-mediano.png
+Canal.TV.Azteca.Corazón.sv,Canal TV Azteca Corazón,https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_corazon-mediano.png
+Canal.TV.Azteca.Mundo.sv,Canal TV Azteca Mundo,https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_mundo-mediano.png
+Canal.TV.Chile.sv,Canal TV Chile,https://imagenes.gatotv.com/logos/canales/oscuros/tv_chile-mediano.png
+Canal.TV.Globo.Internacional.sv,Canal TV Globo Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/tv_globo_internacional-mediano.png
+Canal.TV5MONDE.sv,Canal TV5MONDE,https://imagenes.gatotv.com/logos/canales/oscuros/tv5monde-mediano.png
+Canal.TVC.Deportes.sv,Canal TVC Deportes,https://imagenes.gatotv.com/logos/canales/oscuros/tvc_deportes-mediano.png
+Canal.TVE.Internacional.(Televisión.Española).sv,Canal TVE Internacional (Televisión Española),https://imagenes.gatotv.com/logos/canales/oscuros/tve_internacional-mediano.png
+Canal.TVN.(Chile).sv,Canal TVN (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile-mediano.png
+Canal.TVUNAM.sv,Canal TVUNAM,https://imagenes.gatotv.com/logos/canales/oscuros/tvunam-mediano.png
+Canal.TeenNick.sv,Canal TeenNick,https://imagenes.gatotv.com/logos/canales/oscuros/teen_nick-mediano.png
+Canal.TeleMadrid.sv,Canal TeleMadrid,https://imagenes.gatotv.com/logos/canales/oscuros/telemadrid-mediano.png
+Canal.Teleamazonas.sv,Canal Teleamazonas,https://imagenes.gatotv.com/logos/canales/oscuros/teleamazonas-mediano.png
+Canal.Teleantioquia.sv,Canal Teleantioquia,https://imagenes.gatotv.com/logos/canales/oscuros/teleantioquia-mediano.png
+Canal.Telecafé.sv,Canal Telecafé,https://imagenes.gatotv.com/logos/canales/oscuros/telecafe-mediano.png
+Canal.Telecaribe.sv,Canal Telecaribe,https://imagenes.gatotv.com/logos/canales/oscuros/telecaribe-mediano.png
+Canal.Telecentro.(13.de.República.Dominicana).sv,Canal Telecentro (13 de República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_republica_dominicana-mediano.png
+Canal.Telecentro.TV.sv,Canal Telecentro TV,https://imagenes.gatotv.com/logos/canales/oscuros/telecentro_tv-mediano.png
+Canal.Telecinco.sv,Canal Telecinco,https://imagenes.gatotv.com/logos/canales/oscuros/telecinco-mediano.png
+Canal.Teledeporte.sv,Canal Teledeporte,https://imagenes.gatotv.com/logos/canales/oscuros/teledeporte-mediano.png
+Canal.Telefe.Internacional.sv,Canal Telefe Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/telefe_internacional-mediano.png
+Canal.Telefuturo.sv,Canal Telefuturo,https://imagenes.gatotv.com/logos/canales/oscuros/telefuturo-mediano.png
+Canal.Telefé.(Argentina).sv,Canal Telefé (Argentina),https://imagenes.gatotv.com/logos/canales/oscuros/telefe_argentina-mediano.png
+Canal.Telefórmula.sv,Canal Telefórmula,https://imagenes.gatotv.com/logos/canales/oscuros/teleformula-mediano.png
+Canal.Telehit.Música.Plus.sv,Canal Telehit Música Plus,https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica_plus-mediano.png
+Canal.Telehit.Música.sv,Canal Telehit Música,https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica-mediano.png
+Canal.Telehit.sv,Canal Telehit,https://imagenes.gatotv.com/logos/canales/oscuros/telehit-mediano.png
+Canal.Teleislas.sv,Canal Teleislas,https://imagenes.gatotv.com/logos/canales/oscuros/teleislas-mediano.png
+Canal.Telemundo.(México).sv,Canal Telemundo (México),https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png
+Canal.Telemundo.(Panregional).sv,Canal Telemundo (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png
+Canal.Telemundo.Puerto.Rico.sv,Canal Telemundo Puerto Rico,https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png
+Canal.Telenostalgia.sv,Canal Telenostalgia,https://imagenes.gatotv.com/logos/canales/oscuros/telenostalgia-mediano.png
+Canal.Telepacífico.sv,Canal Telepacífico,https://imagenes.gatotv.com/logos/canales/oscuros/telepacifico-mediano.png
+Canal.Telesistema.11.(República.Dominicana).sv,Canal Telesistema 11 (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/telesistemas_11-mediano.png
+Canal.Telesistema.Informativo.(TSI).(Honduras).sv,Canal Telesistema Informativo (TSI) (Honduras),https://imagenes.gatotv.com/logos/canales/oscuros/telesistema_hondureno-mediano.png
+Canal.Teleunion.(República.Dominicana).sv,Canal Teleunion (República Dominicana),https://imagenes.gatotv.com/logos/canales/oscuros/teleunion-mediano.png
+Canal.Televisión.Canaria.sv,Canal Televisión Canaria,https://imagenes.gatotv.com/logos/canales/oscuros/television_canaria-mediano.png
+Canal.Televisión.Dominicana.sv,Canal Televisión Dominicana,https://imagenes.gatotv.com/logos/canales/oscuros/tv_dominicana-mediano.png
+Canal.Televisión.Pública.(Argentina).sv,Canal Televisión Pública (Argentina),https://imagenes.gatotv.com/logos/canales/oscuros/television_publica_argentina-mediano.png
+Canal.Tigo.Sports.(Costa.Rica).sv,Canal Tigo Sports (Costa Rica),https://imagenes.gatotv.com/logos/canales/oscuros/tigo_sports-mediano.png
+Canal.Tigo.Sports.(El.Salvador).sv,Canal Tigo Sports (El Salvador),https://imagenes.gatotv.com/logos/canales/oscuros/tigo_sports-mediano.png
+Canal.Tigo.Sports.(Guatemala).sv,Canal Tigo Sports (Guatemala),https://imagenes.gatotv.com/logos/canales/oscuros/tigo_sports-mediano.png
+Canal.Tooncast.sv,Canal Tooncast,https://imagenes.gatotv.com/logos/canales/oscuros/tooncast-mediano.png
+Canal.Tr3s.sv,Canal Tr3s,https://imagenes.gatotv.com/logos/canales/oscuros/tres-mediano.png
+Canal.Tro.sv,Canal Tro,https://imagenes.gatotv.com/logos/canales/oscuros/tro-mediano.png
+Canal.TyC.Sports.sv,Canal TyC Sports,https://imagenes.gatotv.com/logos/canales/oscuros/tyc_sports-mediano.png
+Canal.USA.Network.(Latinoamérica).sv,Canal USA Network (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/usa_network_latinoamerica-mediano.png
+Canal.Ultra.Cine.sv,Canal Ultra Cine,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Ultra.Docu.sv,Canal Ultra Docu,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Ultra.Fiesta.sv,Canal Ultra Fiesta,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Ultra.Film.sv,Canal Ultra Film,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Ultra.Kidz.sv,Canal Ultra Kidz,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Ultra.Tainment.sv,Canal Ultra Tainment,https://imagenes.gatotv.com/logos/canales/oscuros/ultra-mediano.png
+Canal.Unicable.(México).sv,Canal Unicable (México),https://imagenes.gatotv.com/logos/canales/oscuros/unicable-mediano.png
+Canal.Unicanal.sv,Canal Unicanal,https://imagenes.gatotv.com/logos/canales/oscuros/unicanal-mediano.png
+Canal.Universal.Cinema.sv,Canal Universal Cinema,https://imagenes.gatotv.com/logos/canales/oscuros/universal_cinema-mediano.png
+Canal.Universal.Comedy.sv,Canal Universal Comedy,https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy-mediano.png
+Canal.Universal.Crime.sv,Canal Universal Crime,https://imagenes.gatotv.com/logos/canales/oscuros/universal_crime-mediano.png
+Canal.Universal.Premiere.sv,Canal Universal Premiere,https://imagenes.gatotv.com/logos/canales/oscuros/universal_premiere-mediano.png
+Canal.Universal.Reality.sv,Canal Universal Reality,https://imagenes.gatotv.com/logos/canales/oscuros/universal_reality-mediano.png
+Canal.Universal.TV.(México).sv,Canal Universal TV (México),https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png
+Canal.Universal.TV.(Panregional).sv,Canal Universal TV (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png
+Canal.Universo.sv,Canal Universo,https://imagenes.gatotv.com/logos/canales/oscuros/universo-mediano.png
+Canal.Univision.TLNovelas.sv,Canal Univision TLNovelas,https://imagenes.gatotv.com/logos/canales/oscuros/univision_tlnovelas-mediano.png
+Canal.Univisión.(Latinoamérica).sv,Canal Univisión (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/univision-mediano.png
+Canal.VTV.Honduras.(Vica.TV).sv,Canal VTV Honduras (Vica TV),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras-mediano.png
+Canal.Ve.Plus.(Estados.Unidos).sv,Canal Ve Plus (Estados Unidos),https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus-mediano.png
+Canal.Ve.Plus.(Latinoamérica).sv,Canal Ve Plus (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus-mediano.png
+Canal.Vibra.TV.sv,Canal Vibra TV,https://imagenes.gatotv.com/logos/canales/oscuros/vibra_tv-mediano.png
+Canal.Video.Rola.sv,Canal Video Rola,https://imagenes.gatotv.com/logos/canales/oscuros/video_rola-mediano.png
+Canal.ViendoMovies.sv,Canal ViendoMovies,https://imagenes.gatotv.com/logos/canales/oscuros/viendomovies-mediano.png
+Canal.Vía.X.sv,Canal Vía X,https://imagenes.gatotv.com/logos/canales/oscuros/via_x-mediano.png
+Canal.WAPA-TV.sv,Canal WAPA-TV,https://imagenes.gatotv.com/logos/canales/oscuros/wapa_tv-mediano.png
+Canal.WAPA.2.Deportes.sv,Canal WAPA 2 Deportes,https://imagenes.gatotv.com/logos/canales/oscuros/wapa_2_deportes-mediano.png
+Canal.WOBI.sv,Canal WOBI,https://imagenes.gatotv.com/logos/canales/oscuros/wobi-mediano.png
+Canal.Warner.TV.(Chile).sv,Canal Warner TV (Chile),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png
+Canal.Warner.TV.(México).sv,Canal Warner TV (México),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png
+Canal.Warner.TV.(Panregional).sv,Canal Warner TV (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png
+Canal.Warner.TV.(Sur).sv,Canal Warner TV (Sur),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png
+Canal.Warner.TV..(España).sv,Canal Warner TV  (España),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv_espana-mediano.png
+Canal.Willax.TV.sv,Canal Willax TV,https://imagenes.gatotv.com/logos/canales/oscuros/willax_tv-mediano.png
+Canal.ZOOM.(Colombia).sv,Canal ZOOM (Colombia),https://imagenes.gatotv.com/logos/canales/oscuros/zoom_colombia-mediano.png
+Canal.Zona.Latina.sv,Canal Zona Latina,https://imagenes.gatotv.com/logos/canales/oscuros/zona_latina-mediano.png
+Canal.ZooMoo.Latinoamérica.sv,Canal ZooMoo Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/zoomoo-mediano.png
+Canal.a+.sv,Canal a+,https://imagenes.gatotv.com/logos/canales/oscuros/a_mas-mediano.png
+Canal.beIN.Sport.en.Español.sv,Canal beIN Sport en Español,https://imagenes.gatotv.com/logos/canales/oscuros/being_sports_en_espanol-mediano.png
+Canal.de.las.Estrellas.-1.Hora.-.México.(XEW).sv,Canal de las Estrellas -1 Hora - México (XEW),https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png
+Canal.de.las.Estrellas.-2.Horas.-.México.(XEW).sv,Canal de las Estrellas -2 Horas - México (XEW),https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png
+Canal.laOtra.sv,Canal laOtra,https://imagenes.gatotv.com/logos/canales/oscuros/laotra-mediano.png
+Canal.¡HOLA!.TV.sv,Canal ¡HOLA! TV,https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv-mediano.png
