@@ -1,96 +1,107 @@
-# Fuente: https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz
-AYE.pe,AYE,http://media.gvp.telefonica.com/storagearea0/IMAGES/IMA23812306
-ALFONDOHAYSITIO.pe,ALFONDOHAYSITIO,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812306_35C3133ED2A2F917.png
-ALACOCINA.TV.HD.pe,ALACOCINA TV HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/83/23834857_ADC449E84AC661A4.png
-America.HD.pe,America HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/21/30/21302933_C70401AD835976ED.png
-ANTENA.3.OTT.pe,ANTENA 3 OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/60/7603588_DDA3D54A42268071.png
-ARIRANG.pe,ARIRANG,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/51/6518949_E921DB62227C95EB.png
-ATRES.SERIES.HD.pe,ATRES SERIES HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/68/23681666_214CC75B94F103E7.png
-ATV.MAS.OTT.pe,ATV MAS OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/26/7265848_80A656F053F25772.png
-AXN.pe,AXN,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/52/7527792_BF2E0C49C3375349.png
-BABY.TV.OTT.pe,BABY TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812317_693DB48B7E396CB8.png
-BBC.WORLD.NEWS.HD.pe,BBC WORLD NEWS HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/10/51/10512382_CF130F993393D633.png
-BETHEL.pe,BETHEL,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/15/70/15709742_98A5E1CBEE58E33C.png
-Canal.N.HD.pe,Canal N HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812327_59ADD3FB681E8304.png
-CCTV.OTT.pe,CCTV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/01/9011681_A247F551B1E0C588.png
-CLAN.HD.pe,CLAN HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016382_689C7C872EA9915D.png
-CLOVER.HD.pe,CLOVER HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523533_CC46CD5F609E71B7.png
-CNBC.pe,CNBC,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/10/68/10684292_F4E599C946AF6746.png
-CONGRESO.OTT.pe,CONGRESO OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/65/23651309_91122D4A708A6515.png
-DAYSTAR.HD.pe,DAYSTAR HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282425_56A2CD197E0402E4.png
-DEUTSCHE.WELLE.OTT.pe,DEUTSCHE WELLE OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/37/18379888_E38CBE94D50CAFF3.png
-DisneyJunior.pe,DisneyJunior,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016381_E5F82F6F1F15B170.png
-DREAMWORKS.pe,DREAMWORKS,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/20/54/20544322_46CF07E33866A645.png
-ENTERTAINMENT.pe,ENTERTAINMENT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/65/23651308_7416553F7A7EE3B0.png
-ENLACE.TBN.OTT.pe,ENLACE TBN OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647699_8F834446D686A7DD.png
-ESPN.2.HD.pe,ESPN 2 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/72/6726444_D21DDB643F3506E9.png
-ESPN.3.HD.pe,ESPN 3 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282629_B8A77E0044ACCA4F.png
-ESPN.4.HD.pe,ESPN 4 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/29/9299313_B186880DB208D591.png
-ESPN.5.HD.pe,ESPN 5 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/12/18120553_3F72D79C84E760F5.png
-ESPN.6.HD.pe,ESPN 6 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/12/18120539_C879B6958D9AC767.png
-ESPN.7.HD.pe,ESPN 7 HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/12/18120541_B7604BB1E7F6FE82.png
-ESPN.HD.pe,ESPN HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/12/18120543_D5E98ACC166EE489.png
-EWTN.OTT.pe,EWTN OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/29/9299314_DC5022FE1CBB1D9B.png
-EXITOSA.TV.OTT.pe,EXITOSA TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/72/6726450_4EBE76F722C3BA5D.png
-FOX_NEWS.pe,FOX_NEWS,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/10/60/10602426_705E3FA995A2C27E.png
-FRANCE24.OTT.pe,FRANCE24 OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/13/74/13747262_6F87C9749925CA33.png
-GLOBAL.TV.OTT.pe,GLOBAL TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/52/7527701_F4464E37646C28E3.png
-HISTORY.pe,HISTORY,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812318_7FBDA164A34ADA43.png
-HISTORY2.pe,HISTORY2,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812313_9D959737EACFD7EA.png
-IPE.OTT.pe,IPE OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/04/16047163_90FCCBF578016F53.png
-JN19.TELEJUAN.OTT.pe,JN19 TELEJUAN OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/02/16027098_02686820F805AC4B.png
-Canal.J.pe,Canal J,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/22/56/22564884_6365E09D0F85B01B.png
-JUSTICIA.TV.OTT.pe,JUSTICIA TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/53/7532839_5E54BF3940A306D6.png
-K.DRAMA.OTT.pe,K DRAMA OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/13/74/13746993_EE49B5649945B466.png
-KARIBENA.pe,KARIBENA,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/83/23834858_E68AEAD6CDA510A2.png
-KIDS.STARS.pe,KIDS STARS,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/21/17/21177177_CA21FCF82F16878A.png
-LIGA.1.MAX.pe,LIGA 1 MAX,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/85/23851072_91DCE2E9596EEECE.png
-LA.TELE.OTT.pe,LA TELE OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016363_15FA546B4541CFE2.png
-LAS.ESTRELLAS.OTT.pe,LAS ESTRELLAS OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/51/6519093_F212660D9AB85B44.png
-Latina.HD.pe,Latina HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/21/27/21277547_2C3F0A56CDD14A15.png
-LIFETIME.pe,LIFETIME,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812315_CFFD53E191FF41F0.png
-LOVE.NATURE.HD.pe,LOVE NATURE HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/12/15/12150344_821AD915A3F00935.png
-MAGELLANTV.pe,MAGELLANTV,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647705_32E17408055FCBC6.png
-MONITOR.pe,MONITOR,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/65/23651307_D458F631E714EAC5.png
-MOVISTAR_EVENTOS.pe,MOVISTAR_EVENTOS,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/08/00/8005554_950265F10D883D1D.png
-PLUS.LIFE.pe,PLUS LIFE,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/84/23846300_27FE857CA34F8A8A.png
-MTVHD.pe,MTVHD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/55/6551565_C12AECCD0D7A425E.png
-NATIVA.TV.OTT.pe,NATIVA TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/75/16752657_C4F57737D864FBFF.png
-NEOTV.pe,NEOTV,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/68/23681663_633F3F0ED93D2302.png
-NickHD.pe,NickHD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282737_D07D90446DABAF1C.png
-NUEVO.TIEMPO.OTT.pe,NUEVO TIEMPO OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016372_F2FF1F5E1DDA0340.png
-Panamericana.HD.pe,Panamericana HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/84/7847902_7F82E3F48B905CB7.png
-PASIONES.HD.pe,PASIONES HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/11/90/11907189_F058AE987554F62B.png
-PAXTV.OTT.pe,PAXTV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016373_8920A05EF9B5EBAB.png
-PBO.HD.pe,PBO HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/21/30/21302941_59BA9E528F4735C6.png
-PLIM.PLIM.HD.pe,PLIM PLIM HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282738_34C3E2764743C39C.png
-RAI.ITALIA.OTT.pe,RAI ITALIA OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/84/7847943_805AC3336E6752E2.png
-RPP.HD.pe,RPP HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/24/74/24742821_B3D49AE1C54A8800.png
-RUMBOMINERO.pe,RUMBOMINERO,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812312_EFB32EDF197CFC24.png
-RUSIATODAY.pe,RUSIATODAY,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016368_3AB0DE0C5DF69D89.png
-SOL.TV.OTT.pe,SOL TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812316_005E619638D13BDE.png
-SONY.pe,SONY,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282335_5AB88C4406531D59.png
-STAR.Channel.pe,STAR Channel,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/12/15/12150615_1B9156A572E70D77.png
-STAR.TVE.HD.pe,STAR TVE HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647701_94861419AE555FC8.png
-STUDIOUNIVERSAL.pe,STUDIOUNIVERSAL,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647694_B8920A0CC879CC08.png
-SUNCHANNEL.pe,SUNCHANNEL,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/10/51/10512378_13A103ED9D95265E.png
-TELEFE.INT.OTT.pe,TELEFE INT OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647698_D6309674FB6ECA1F.png
-TELEMUNDO.pe,TELEMUNDO,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/51/6519096_E5ED49F867BCB387.png
-TL.NOVELAS.OTT.pe,TL NOVELAS OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/21/30/21302937_9ACE67084D9B9B80.png
-TOP.LATINO.HD.pe,TOP LATINO HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/22/04/22048092_FE5367BCFA1B97EF.png
-TRIVU.pe,TRIVU,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/13/74/13747549_95FD9491EE0F55F1.png
-TV.GLOBO.OTT.pe,TV GLOBO OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/52/7527623_1EA0CA88BC53B77E.png
-TVPERU73.pe,TVPERU73,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/29/9299317_44EA9B72B7AD871D.png
-TV.Peru.HD.pe,TV Peru HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/09/28/9282620_6E6153BBE1D14BD1.png
-TV5.OTT.pe,TV5 OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/55/6553039_6509FCDD9F33F387.png
-TVE.OTT.pe,TVE OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/18/48/18485396_2113DEE4CBDA1BE9.png
-TVLIBERTAD.HD.pe,TVLIBERTAD HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/70/6702214_83C7F9CAB707C9A1.png
-TVN.CHILE.OTT.pe,TVN CHILE OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/10/68/10684289_7A431A330568D48F.png
-UCL.HD.pe,UCL HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/64/23647695_8BF77F05853929D6.png
-UNIVERSAL.pe,UNIVERSAL,
-USANETWORK.pe,USANETWORK,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/26/7269600_72EE309DF28FB4D3.png
-USMP.TV.pe,USMP TV,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/12/15/12150416_E47C5DC7231D05B4.png
-VIA.X.ESPORTS.HD.pe,VIA X ESPORTS HD,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/16/01/16016361_FB7D9F8727469231.png
-VIVA.TV.OTT.pe,VIVA TV OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/07/53/7532746_A665F074DD8726E8.png
-VOA.OTT.pe,VOA OTT,http://media.gvp.telefonica.com/storagearea0/IMAGES/00/23/81/23812319_21950455D41A96F6.png
-ZOOMOO.pe,ZOOMOO,
+# Fuente: https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz
+Canal.2.de.Panamá.(TVN-2).pa,Canal 2 de Panamá (TVN-2),https://imagenes.gatotv.com/logos/canales/oscuros/2_de_panama-mediano.png
+Canal.4.de.Panamá.(RPC.TV).pa,Canal 4 de Panamá (RPC TV),https://imagenes.gatotv.com/logos/canales/oscuros/4_de_panama-mediano.png
+Canal.9.de.Panamá.(TVMax).pa,Canal 9 de Panamá (TVMax),https://imagenes.gatotv.com/logos/canales/oscuros/9_de_panama-mediano.png
+Canal.13.de.Panamá.(Telemetro).pa,Canal 13 de Panamá (Telemetro),https://imagenes.gatotv.com/logos/canales/oscuros/13_de_panama-mediano.png
+Canal.TLC.(Panamá).pa,Canal TLC (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tlc-mediano.png
+Canal.TV5MONDE.pa,Canal TV5MONDE,https://imagenes.gatotv.com/logos/canales/oscuros/tv5monde-mediano.png
+Canal.HBO.2.Latinoamérica.pa,Canal HBO 2 Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_2_latinoamerica-mediano.png
+Canal.HBO.Signature.Latinoamérica.pa,Canal HBO Signature Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_signature-mediano.png
+Canal.HBO.Plus.pa,Canal HBO Plus,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus-mediano.png
+Canal.HBO.Family.Latinoamérica.pa,Canal HBO Family Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_family-mediano.png
+Canal.HBO.Xtreme.pa,Canal HBO Xtreme,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_xtreme-mediano.png
+Canal.HBO.Mundi.pa,Canal HBO Mundi,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_mundi-mediano.png
+Canal.TNT.(Panamá).pa,Canal TNT (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica-mediano.png
+Canal.Space.(Panamá).pa,Canal Space (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png
+Canal.Cinemax.(Panamá).pa,Canal Cinemax (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica-mediano.png
+Canal.Cinecanal.(Panamá).pa,Canal Cinecanal (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal-mediano.png
+Canal.TCM.(Panamá).pa,Canal TCM (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tcm-mediano.png
+Canal.Studio.Universal.(Panamá).pa,Canal Studio Universal (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal-mediano.png
+Canal.Multipremier.pa,Canal Multipremier,https://imagenes.gatotv.com/logos/canales/oscuros/multipremier-mediano.png
+Canal.Cinelatino.pa,Canal Cinelatino,https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino-mediano.png
+Canal.DHE.pa,Canal DHE,https://imagenes.gatotv.com/logos/canales/oscuros/dhe-mediano.png
+Canal.Golden.(Panamá).pa,Canal Golden (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/golden-mediano.png
+Canal.Paramount.Channel.(Panamá).pa,Canal Paramount Channel (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/paramount_channel-mediano.png
+Canal.Golden.Edge.pa,Canal Golden Edge,https://imagenes.gatotv.com/logos/canales/oscuros/golden_edge-mediano.png
+Canal.Golden.Premier.pa,Canal Golden Premier,https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier-mediano.png
+Canal.Golden.Premier.2.pa,Canal Golden Premier 2,https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier-mediano.png
+Canal.Star.Channel.(Panamá).pa,Canal Star Channel (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png
+Canal.Warner.TV.(Panamá).pa,Canal Warner TV (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png
+Canal.AXN.(Panamá).pa,Canal AXN (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/axn-mediano.png
+Canal.Universal.TV.(Panamá).pa,Canal Universal TV (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png
+Canal.FX.(Panamá).pa,Canal FX (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png
+Canal.Sony.(Panamá).pa,Canal Sony (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel-mediano.png
+Canal.MTV.(Panamá).pa,Canal MTV (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/mtv-mediano.png
+Canal.USA.Network.(Panamá).pa,Canal USA Network (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/usa_network_latinoamerica-mediano.png
+Canal.Atreseries.(Internacional).pa,Canal Atreseries (Internacional),https://imagenes.gatotv.com/logos/canales/oscuros/atreseries-mediano.png
+Canal.Lifetime.(Panamá).pa,Canal Lifetime (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica-mediano.png
+Canal.Investigation.Discovery.(Panregional).pa,Canal Investigation Discovery (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica-mediano.png
+Canal.TNT.Novelas.(Panamá).pa,Canal TNT Novelas (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png
+Canal.TNT.Series.(Panamá).pa,Canal TNT Series (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tnt_series-mediano.png
+Canal.Comedy.Central.(Panamá).pa,Canal Comedy Central (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica-mediano.png
+Canal.CNN.en.Español.pa,Canal CNN en Español,https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol-mediano.png
+Canal.NTN24.(Nuestra.Tele.Noticias.24.Horas).pa,Canal NTN24 (Nuestra Tele Noticias 24 Horas),https://imagenes.gatotv.com/logos/canales/oscuros/ntn24-mediano.png
+Canal.Fox.News.pa,Canal Fox News,https://imagenes.gatotv.com/logos/canales/oscuros/fox_news-mediano.png
+Canal.24.Horas.(TVE).pa,Canal 24 Horas (TVE),https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_tve-mediano.png
+Canal.BBC.World.News.pa,Canal BBC World News,https://imagenes.gatotv.com/logos/canales/oscuros/bbc_world_news-mediano.png
+Canal.CNN.Internacional.pa,Canal CNN Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/cnn_internacional-mediano.png
+Canal.Bloomberg.pa,Canal Bloomberg,https://imagenes.gatotv.com/logos/canales/oscuros/bloomberg-mediano.png
+Canal.Disney.Channel.(Panamá).pa,Canal Disney Channel (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel-mediano.png
+Canal.Cartoon.Network.(Panamá).pa,Canal Cartoon Network (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica-mediano.png
+Canal.Discovery.Kids.(Panamá).pa,Canal Discovery Kids (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids-mediano.png
+Canal.Nickelodeon.(Panamá).pa,Canal Nickelodeon (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon-mediano.png
+Canal.Baby.TV.(Latinoamérica).pa,Canal Baby TV (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/baby_latinoamerica-mediano.png
+Canal.Disney.Junior.(Panamá).pa,Canal Disney Junior (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior-mediano.png
+Canal.Nick.Jr..(Panamá).pa,Canal Nick Jr. (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr-mediano.png
+Canal.BabyFirst.TV.pa,Canal BabyFirst TV,https://imagenes.gatotv.com/logos/canales/oscuros/babyfirst_tv-mediano.png
+Canal.Tooncast.pa,Canal Tooncast,https://imagenes.gatotv.com/logos/canales/oscuros/tooncast-mediano.png
+Canal.Cartoonito.(Panamá).pa,Canal Cartoonito (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito-mediano.png
+Canal.BitMe.pa,Canal BitMe,https://imagenes.gatotv.com/logos/canales/oscuros/bitme-mediano.png
+Canal.ESPN.(Panamá).pa,Canal ESPN (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte-mediano.png
+Canal.ESPN.2.(Panamá).pa,Canal ESPN 2 (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte-mediano.png
+Canal.ESPN.4.(Panamá).pa,Canal ESPN 4 (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/espn_4-mediano.png
+Canal.TyC.Sports.pa,Canal TyC Sports,https://imagenes.gatotv.com/logos/canales/oscuros/tyc_sports-mediano.png
+Canal.Real.Madrid.TV.pa,Canal Real Madrid TV,https://imagenes.gatotv.com/logos/canales/oscuros/real_madrid_tv-mediano.png
+Canal.NFL.Network.pa,Canal NFL Network,https://imagenes.gatotv.com/logos/canales/oscuros/nfl_network-mediano.png
+Canal.Discovery.Turbo.(Latinoamérica).pa,Canal Discovery Turbo (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_turbo-mediano.png
+Canal.TUDN.(Panamá).pa,Canal TUDN (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tudn-mediano.png
+Canal.ESPN.3.(Panamá).pa,Canal ESPN 3 (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte-mediano.png
+Canal.Golf.Channel.(Latinoamérica).pa,Canal Golf Channel (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/golf_channel-mediano.png
+Canal.Discovery.Channel.(Panamá).pa,Canal Discovery Channel (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel-mediano.png
+Canal.TLNovelas.(Panamá).pa,Canal TLNovelas (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png
+Canal.National.Geographic.(Panamá).pa,Canal National Geographic (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica-mediano.png
+Canal.History.(Panamá).pa,Canal History (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica-mediano.png
+Canal.Las.Estrellas.(Panamá).pa,Canal Las Estrellas (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png
+Canal.Animal.Planet.(Panamá).pa,Canal Animal Planet (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica-mediano.png
+Canal.E!.Entertainment.Television.(Panamá).pa,Canal E! Entertainment Television (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png
+Canal.A&amp;E.(Panamá).pa,Canal A&amp;E (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica-mediano.png
+Canal.Antena.3.pa,Canal Antena 3,https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png
+Canal.TVE.Internacional.(Televisión.Española).pa,Canal TVE Internacional (Televisión Española),https://imagenes.gatotv.com/logos/canales/oscuros/tve_internacional-mediano.png
+Canal.Pasiones.(Panregional).pa,Canal Pasiones (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/pasiones-mediano.png
+Canal.¡HOLA!.TV.pa,Canal ¡HOLA! TV,https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv-mediano.png
+Canal.Caracol.Internacional.pa,Canal Caracol Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia-mediano.png
+Canal.RCN.Novelas.pa,Canal RCN Novelas,https://imagenes.gatotv.com/logos/canales/oscuros/rcn_novelas-mediano.png
+Canal.DW.(Latinoamérica).pa,Canal DW (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle-mediano.png
+Canal.WOBI.pa,Canal WOBI,https://imagenes.gatotv.com/logos/canales/oscuros/wobi-mediano.png
+Canal.Discovery.Home.&amp;.Health.(Panamá).pa,Canal Discovery Home &amp; Health (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica-mediano.png
+Canal.Telemundo.(Panamá).pa,Canal Telemundo (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png
+Canal.Discovery.Science.(Latinoamérica).pa,Canal Discovery Science (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_science-mediano.png
+Canal.TV.Chile.pa,Canal TV Chile,https://imagenes.gatotv.com/logos/canales/oscuros/tv_chile-mediano.png
+Canal.Galicia.TV.pa,Canal Galicia TV,https://imagenes.gatotv.com/logos/canales/oscuros/galicia_tv-mediano.png
+Canal.History.2.(Panregional).pa,Canal History 2 (Panregional),https://imagenes.gatotv.com/logos/canales/oscuros/history_2-mediano.png
+Canal.HTV.pa,Canal HTV,https://imagenes.gatotv.com/logos/canales/oscuros/htv-mediano.png
+Canal.RAI.International.pa,Canal RAI International,https://imagenes.gatotv.com/logos/canales/oscuros/rai_italia_international-mediano.png
+Canal.Sun.Channel.pa,Canal Sun Channel,https://imagenes.gatotv.com/logos/canales/oscuros/sun_channel-mediano.png
+Canal.Enlace.(TBN).pa,Canal Enlace (TBN),https://imagenes.gatotv.com/logos/canales/oscuros/enlace-mediano.png
+Canal.EWTN.en.Español.pa,Canal EWTN en Español,https://imagenes.gatotv.com/logos/canales/oscuros/ewtn_en_espanol-mediano.png
+Canal.María.Visión.pa,Canal María Visión,https://imagenes.gatotv.com/logos/canales/oscuros/maria_vision-mediano.png
+Canal.7.de.Costa.Rica.(Teletica).pa,Canal 7 de Costa Rica (Teletica),https://imagenes.gatotv.com/logos/canales/oscuros/7_de_costa_rica-mediano.png
+Canal.TV.Agro.Centroamérica.pa,Canal TV Agro Centroamérica,https://imagenes.gatotv.com/logos/canales/oscuros/tv_agro_centroamerica-mediano.png
+Canal.TV.Globo.Internacional.pa,Canal TV Globo Internacional,https://imagenes.gatotv.com/logos/canales/oscuros/tv_globo_internacional-mediano.png
+Canal.NHK.World.pa,Canal NHK World,https://imagenes.gatotv.com/logos/canales/oscuros/nhk_world-mediano.png
+Canal.HBO.Pop.pa,Canal HBO Pop,https://imagenes.gatotv.com/logos/canales/oscuros/hbo_pop-mediano.png
+Canal.MTV.Live.HD.pa,Canal MTV Live HD,https://imagenes.gatotv.com/logos/canales/oscuros/mtv_live_hd-mediano.png
+Canal.GolTV.Latinoamérica.pa,Canal GolTV Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/gol_tv_estados_unidos-mediano.png
+Canal.Discovery.World.Latinoamérica.pa,Canal Discovery World Latinoamérica,https://imagenes.gatotv.com/logos/canales/oscuros/discovery_world-mediano.png
+Canal.History.2.(Panamá).pa,Canal History 2 (Panamá),https://imagenes.gatotv.com/logos/canales/oscuros/history_2-mediano.png
+Canal.Discovery.Theater.(Latinoamérica).pa,Canal Discovery Theater (Latinoamérica),https://imagenes.gatotv.com/logos/canales/oscuros/discovery_theater-mediano.png
